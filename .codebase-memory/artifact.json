@@ -1,12 +1,12 @@
 {
     "schema_version": 2,
-    "commit": "8c3f9fa2939c441e16db6b54fbe9ba45c43b42f1",
-    "indexed_at": "2026-11-24T21:37:07Z",
+    "commit": "0d68c0ad269d8b7928786833c374b353af076d30",
+    "indexed_at": "2026-11-29T10:34:43Z",
     "project": "VettedSaaSBlueprint",
-    "nodes": 20571,
-    "edges": 35427,
-    "original_size": 72941568,
-    "compressed_size": 6025258,
+    "nodes": 23687,
+    "edges": 43693,
+    "original_size": 83623936,
+    "compressed_size": 6939955,
     "compression_level": 9,
     "reconcile_basis": "git-clean-head"
 }
