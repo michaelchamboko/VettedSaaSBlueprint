@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "WebCatalogPostIndependentRefinementV1",
+  "status": "awaiting_independent_re_review",
+  "writerContextId": "/root/research_and_draft",
+  "reviewerContextId": "/root/independent_editorial_design",
+  "completedAt": "2026-11-29T11:15:16.1191040Z",
+  "baseArtifact": {
+    "path": "pass3-wording-rhythm.json",
+    "byteSha256": "4038cdb5e097f21fc4ec6180ebea054f20c34dcf053c456932b8ec9e9a436b49",
+    "editorialFingerprint": "fd77e70d8562d923b9621486be0fb0cc3164a0289c9ead18600a3c1ab51bf0a1"
+  },
+  "refinedArtifact": {
+    "path": "post-review-refinement.json",
+    "byteSha256": "3e7d3508fabb9211a24c8c5830ce6b6859b7d9a43ba0b9e7bbb0a271ba378916",
+    "editorialFingerprint": "ea42a10f797fcd04cdd51829f59f8d33fb1f322218756ece46450403f6f08656"
+  },
+  "reviewFindingsAddressed": [
+    {
+      "path": "problem_solution.agitation",
+      "finding": "The comparative phrase better than is repository-blocked and less precise than the buyer-run clarity criterion.",
+      "judgment": "Changed the sentence to a conditional requirement that the finished setup make the recurring context clearer than the browser does."
+    },
+    {
+      "path": "benefits.3.benefit_title",
+      "finding": "The tested setup wording could read as publisher testing when isolated from the documentation boundary.",
+      "judgment": "Named the concrete decision inputs: app, profile and space counts."
+    }
+  ],
+  "verification": {
+    "changedPathsFromPass3": ["problem_solution.agitation", "benefits.3.benefit_title"],
+    "changedPathCount": 2,
+    "protectedFieldsPreservedFromPass3": true,
+    "scoresPreservedFromPass3": true,
+    "sourceBindingsPreservedFromPass3": true,
+    "checkerPath": "checker-post-review.txt",
+    "checkerResult": "score 5/5 CLEAN",
+    "repositoryCounterCommand": "npx tsx -e \"import fs from 'node:fs'; import {countVisibleArticleWords} from './src/lib/editorial/article-visible-word-count.ts'; const x=JSON.parse(fs.readFileSync('./build-pack/repairs/webcatalog-correction-1129/editorial/revision3/post-review-refinement.json','utf8')); const r=countVisibleArticleWords('direct-review',x); console.log(JSON.stringify({wordCount:r.wordCount,visibleProsePathCount:r.visibleProsePaths.length},null,2));\"",
+    "repositoryCounterOutput": {"wordCount":1996,"visibleProsePathCount":66},
+    "wordCountExplanation": "The original revision-3 trace recorded 2000 using a manual all-reader-string whitespace counter. The repository authority counts the exact renderable direct-review paths, deduplicates repeated blocks, excludes non-rendered disclosures and CTA controls, and tokenizes punctuation. Its 1996 result supersedes that stale manual count and remains within 1800-2300."
+  },
+  "attestations": {
+    "independentReReviewCompleted": false,
+    "finalFidelityReviewCompleted": false,
+    "editorialEvidenceV2Issued": false,
+    "releaseApproved": false
+  }
+}

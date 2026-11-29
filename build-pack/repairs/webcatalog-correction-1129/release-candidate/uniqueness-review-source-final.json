@@ -1,0 +1,68 @@
+{
+  "schema_version": "LandingUniquenessReviewV1",
+  "reviewed_at": "2026-11-29",
+  "reviewer_context_id": "/root/independent_editorial_design",
+  "status": "pass",
+  "publish_readiness": "eligible_for_next_gate",
+  "reason_codes": [],
+  "hard_gate_failures": [],
+  "required_changes": [],
+  "recommended_action": "pass",
+  "page_slug": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces",
+  "artifact_sha256": "3e7d3508fabb9211a24c8c5830ce6b6859b7d9a43ba0b9e7bbb0a271ba378916",
+  "artifact_fingerprint": "ea42a10f797fcd04cdd51829f59f8d33fb1f322218756ece46450403f6f08656",
+  "renderer_sha256": "82838b4faf7890b37924aba0059bcb42ecb592e14c43577deb2dd7648259852f",
+  "buyer_decision": "Whether WebCatalog's apps, account profiles, and spaces provide enough separation for a specific multi-account workflow, and which documented plan or browser alternative fits that workflow.",
+  "distinctive_elements": [
+    "A concrete app, profile, and space setup sequence replaces a generic productivity feature list.",
+    "The plan decision separates Basic capacity, Pro individual scale, and Business shared-space administration.",
+    "The ordinary browser remains an explicit lower-change alternative when separate desktop contexts are unnecessary.",
+    "The evidence and limitations are documentation-led and do not claim publisher hands-on testing."
+  ],
+  "scanner_evidence": {
+    "path": "build-pack/repairs/webcatalog-correction-1129/quality-source-final/landing-scanner-uniqueness.json",
+    "sha256": "20f920e16259c798ff019fdaec2d04c8c18ac4bf0f724808023c9ad895bd49d7",
+    "status": "pass",
+    "scanned_count": 9,
+    "hard_findings": 0,
+    "textual_or_semantic_groups": 0,
+    "exact_score_signature_groups": 0,
+    "score_delta_groups": 0
+  },
+  "retained_advisory": {
+    "reason_code": "score_proximity_requires_rationale",
+    "count": 1,
+    "comparators": [
+      {"file":"carepatron-ai-clinical-documentation.json","max_delta":5,"average_delta":2.71},
+      {"file":"getresponse-marketing-automation.json","max_delta":5,"average_delta":2.14}
+    ],
+    "group_average_delta": 2.42,
+    "disposition": "Retained, not suppressed. Numeric proximity has no textual, composite, semantic-pattern, or exact-score-signature corroboration."
+  },
+  "score_rationale_chain": {
+    "original_assessment": {
+      "path": "build-pack/repairs/webcatalog-correction-1129/quality/page-specific-quality-assessment.json",
+      "sha256": "f608c74865466ba66a578317c815f0ccf37b748951dd3d2d92284b67639d0e10",
+      "bound_artifact_sha256": "ba812527a856c5677d1e4db0dbf7ed438faf9c6486417ba9dee3d649cd7ef2ea"
+    },
+    "accuracy_correction": {
+      "path": "build-pack/repairs/webcatalog-correction-1129/quality/page-specific-quality-assessment-correction.json",
+      "sha256": "b5aadc2e674aa52a1a231d0ba23e4e336b49ac2bd6f70dd0360c99b288ee61e7",
+      "scores_changed": false
+    },
+    "exact_final_reassessment": {
+      "path": "build-pack/repairs/webcatalog-correction-1129/editorial/revision3/independent-review.json",
+      "sha256": "7aac53cd65011d18bc6fb477edec018880bd7efae6dc3bfc59f65582c21efc09",
+      "bound_artifact_sha256": "3e7d3508fabb9211a24c8c5830ce6b6859b7d9a43ba0b9e7bbb0a271ba378916",
+      "scores_confirmed": {"evidence_score":84,"originality_score":89,"conversion_score":84,"compliance_score":88,"readability_score":84,"seo_safety_score":89,"overall_score":86}
+    },
+    "applicability": "Revision 3 changed editable prose while preserving the assessed score fields. The independent exact-final review re-read the resulting page and confirmed that the same conservative page-specific judgments remained justified; they were not selected to resemble another page."
+  },
+  "independent_copy_assessment": "The final page is specific to WebCatalog's documented app/profile/space model, plan capacities, multi-account setup decision, and browser fallback. Carepatron clinical documentation and GetResponse marketing automation address different buyers, jobs, evidence, and decisions.",
+  "supersedes_for_final_source": {
+    "path": "build-pack/repairs/webcatalog-correction-1129/release-candidate/uniqueness-review.json",
+    "sha256": "aaba6a08795027e2907c762782d3ca1aefd13544db5b925d15154f774a73a3f5",
+    "reason": "The earlier genuine review is preserved, but its scanner binding predates the final source-scoped quality rerun."
+  },
+  "release_boundary": "This review establishes uniqueness eligibility for the next local gate only. It does not attest build, current-head integrity, HTTPS preview, deployment, or publication."
+}

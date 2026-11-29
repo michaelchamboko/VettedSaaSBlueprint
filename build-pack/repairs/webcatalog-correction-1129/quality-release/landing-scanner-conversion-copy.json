@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "tool": "summarize-conversion-copy-risks",
+  "input_mode": "draft",
+  "status": "pass",
+  "report_only": false,
+  "target_dir": "D:\\Backup 4 November 2026\\Antigravity Applications Created\\Vetted SaaS B - Content Strategy and Growth Strategy\\.worktrees\\webcatalog-correction-1129\\src\\generated\\landing-pages",
+  "target": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+  "scanned_count": 9,
+  "summary": {
+    "issue_count": 0,
+    "duplicate_group_count": 0,
+    "high_severity_issue_count": 0,
+    "finding_count": 0
+  },
+  "duplicate_groups": [],
+  "issues": []
+}

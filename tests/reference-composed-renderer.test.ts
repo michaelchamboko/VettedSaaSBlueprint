@@ -1,8 +1,13 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
 import test from "node:test";
 
+import { ReferenceComposedReviewPage } from "../src/components/landing/ReferenceComposedReviewPage";
+import diginiusBlueprint from "../src/generated/landing-pages/how-can-agencies-consolidate-cross-channel-ppc-data-and-lead-scoring.json";
+import { pageBlueprintSchema } from "../src/lib/schemas/contracts";
 import type { PageBlueprint } from "../src/lib/schemas/contracts";
 import { samplePageBlueprint } from "./fixtures/sample-page-blueprint";
 
@@ -150,6 +155,10 @@ test("motion variants are root-scoped, reduced-motion safe, and cleanup GSAP con
   assert.match(motion, /context\.revert\(\)/);
   assert.match(motion, /root\.querySelector/);
   assert.doesNotMatch(motion, /window\.addEventListener\(["']scroll/);
+  const splitReveal = motion.slice(motion.indexOf('variant === "split_reveal"'), motion.indexOf('variant === "media_parallax"'));
+  assert.doesNotMatch(splitReveal, /opacity:\s*0/);
+  assert.match(splitReveal, /clipPath:/);
+  assert.match(splitReveal, /scaleX:\s*0/);
 });
 
 test("reference renderer uses the approved font, concise hero, and private visual metadata", () => {
@@ -217,7 +226,8 @@ test("proof strips and 320px CTAs preserve content and icon integrity", () => {
   const css = source(cssPath);
   const scoped = css.slice(css.indexOf("  --font-reference-fraunces:"));
 
-  assert.match(scoped, /data-section-family="proof_strip"[^}]*scroll-snap-type:\s*x mandatory/);
+  assert.match(scoped, /data-section-family="proof_strip"[^}]*overflow-x:\s*auto[^}]*scroll-snap-type:\s*x mandatory/);
+  assert.match(scoped, /data-page-context="webcatalog-workspaces"[^}]*proof_strip[^}]*grid-template-columns:\s*repeat\(auto-fit/);
   assert.match(scoped, /landing-reference-composed__cta\s*\{[^}]*max-width:\s*100%[^}]*min-width:\s*0/);
   assert.match(scoped, /landing-reference-composed__cta-label\s*\{[^}]*flex:\s*1 1 auto[^}]*min-width:\s*0/);
   const labelRule = scoped.match(/\.landing-reference-composed__cta-label\s*\{([^}]*)\}/);
@@ -225,5 +235,73 @@ test("proof strips and 320px CTAs preserve content and icon integrity", () => {
   assert.doesNotMatch(labelRule[1], /overflow:\s*hidden|text-overflow:\s*ellipsis/);
   assert.match(labelRule[1], /white-space:\s*nowrap/);
   assert.match(scoped, /@media \(max-width: 320px\)\s*\{[\s\S]*?landing-reference-composed__cta\s*\{[^}]*width:\s*100%/);
+  assert.match(scoped, /@media \(max-width: 320px\)\s*\{[\s\S]*?data-page-context="webcatalog-workspaces"[^}]*landing-reference-composed__cta\s*\{[^}]*font-size:\s*14px/);
   assert.doesNotMatch(scoped, /@media \(max-width: 320px\)[\s\S]*?landing-reference-composed__cta-arrow\s*\{[^}]*display:\s*none/);
+});
+
+test("reference review surfaces explain scope, destination, and productivity context before action", () => {
+  const renderer = source(referenceComposedPath);
+
+  assert.match(renderer, /aria-label="Breadcrumb"/);
+  assert.match(renderer, /href="\/#reviews"/);
+  assert.match(renderer, />Productivity</);
+  assert.match(renderer, /Documentation review/);
+  assert.match(renderer, /No hands-on performance or security testing/);
+  assert.match(renderer, /landing-reference-composed__cta-destination/);
+  assert.match(renderer, /destinationLabel="Vendor site"/);
+  assert.match(renderer, /isWebCatalogWorkspaceGuide[\s\S]*?Source type:[\s\S]*?:\s*<><span>\{proof\.proof_type\}<\/span>[\s\S]*?Confidence \{Math\.round/);
+});
+
+test("non-WebCatalog reviews preserve supplied proof labels and classifications", () => {
+  const html = renderToStaticMarkup(createElement(ReferenceComposedReviewPage, {
+    blueprint: pageBlueprintSchema.parse(diginiusBlueprint),
+    mode: "production",
+  }));
+
+  assert.match(html, /Buyer intent adds context/);
+  assert.match(html, /Agency scope and USD seat pricing/);
+  assert.doesNotMatch(html, /Source type: Buyer intent adds context/);
+  assert.doesNotMatch(html, /Agency scope and usd seat pricing/);
+  assert.match(html, /Buyer decision brief/);
+});
+
+test("reference styles remove fake single-item sequences and expose accordion state", () => {
+  const css = source(cssPath);
+  const scoped = css.slice(css.indexOf("  --font-reference-fraunces:"));
+
+  assert.match(scoped, /landing-reference-composed__entry > summary span[^}]*transition:\s*transform/);
+  assert.match(scoped, /landing-reference-composed__entry > summary[^}]*min-height:\s*44px[^}]*align-items:\s*center/);
+  assert.match(scoped, /landing-reference-composed__entry\[open\] > summary span[^}]*transform:\s*rotate\(45deg\)/);
+  assert.match(scoped, /numbered_ledger[^}]*items:has\(> \.landing-reference-composed__entry:only-child\)/);
+  assert.match(scoped, /process_timeline[^}]*items:has\(> \.landing-reference-composed__entry:only-child\)/);
+  assert.match(scoped, /data-page-context="webcatalog-workspaces"[^}]*section h2[^}]*letter-spacing:\s*-.04em/);
+  assert.match(scoped, /data-page-context="webcatalog-workspaces"[^}]*items h3[^}]*font-size:\s*clamp\(/);
+});
+
+test("WebCatalog first-view styles keep the action before full-width media at every supported viewport", () => {
+  const css = source(cssPath);
+  const scoped = css.slice(css.indexOf("  --font-reference-fraunces:"));
+
+  assert.match(scoped, /data-page-context="webcatalog-workspaces"[^}]*hero[^}]*grid-template-columns:\s*minmax\(0, 1\.05fr\)/);
+  assert.match(scoped, /data-page-context="webcatalog-workspaces"[^}]*hero-media img[^}]*aspect-ratio:\s*16 \/ 9[^}]*object-fit:\s*contain/);
+  assert.match(scoped, /data-page-context="webcatalog-workspaces"[^}]*cta-cluster[^}]*order:\s*2/);
+  assert.match(scoped, /data-page-context="webcatalog-workspaces"[^}]*hero-media[^}]*order:\s*3/);
+  assert.match(scoped, /data-page-context="webcatalog-workspaces"[^}]*decision-copy[^}]*order:\s*4/);
+  assert.match(scoped, /landing-reference-composed__nav a, \.landing-reference-composed__footer a[^}]*min-height:\s*44px/);
+  assert.match(scoped, /landing-reference-composed__cta-destination[^}]*color:\s*var\(--paper-strong\)[^}]*font-size:\s*12px/);
+  assert.match(scoped, /landing-reference-composed__review-scope[^}]*border-left:\s*1px/);
+  assert.match(scoped, /data-page-context="webcatalog-workspaces"[^}]*items small[^}]*text-transform:\s*none/);
+  assert.match(scoped, /data-section-family="decision_matrix"[^}]*grid-template-columns:\s*repeat\(2,/);
+  assert.match(scoped, /data-page-context="webcatalog-workspaces"[^}]*decision_matrix[^}]*grid-template-columns:\s*repeat\(auto-fit/);
+  assert.match(scoped, /data-hero-variant="media_first_offset"[^}]*hero-decision[^}]*display:\s*block/);
+  assert.doesNotMatch(scoped, /data-hero-variant="media_first_offset"[^}]*cta-cluster[^}]*order:\s*-1/);
+});
+
+test("WebCatalog objections do not inherit process timeline semantics", () => {
+  const css = source(cssPath);
+  const scoped = css.slice(css.indexOf("  --font-reference-fraunces:"));
+
+  assert.match(scoped, /data-page-context="webcatalog-workspaces"[^}]*data-section-key="objection_handling"[^}]*process_timeline[^}]*items[^}]*border-left:\s*0/);
+  assert.match(scoped, /data-page-context="webcatalog-workspaces"[^}]*data-section-key="objection_handling"[^}]*process_timeline[^}]*entry::before[^}]*display:\s*none/);
+  assert.match(scoped, /numbered_ledger[^}]*items:has\(> \.landing-reference-composed__entry:only-child\)[^}]*border-top:\s*0/);
 });

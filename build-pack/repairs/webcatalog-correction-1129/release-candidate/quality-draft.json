@@ -1,0 +1,10 @@
+{
+  "schema_version": "LandingReleaseQualityCandidateV1",
+  "candidate_status": "not_a_release_gate_result",
+  "artifact_sha256": "3e7d3508fabb9211a24c8c5830ce6b6859b7d9a43ba0b9e7bbb0a271ba378916",
+  "artifact_fingerprint": "ea42a10f797fcd04cdd51829f59f8d33fb1f322218756ece46450403f6f08656",
+  "documented_quality_scores": {"evidence":84,"originality":89,"conversion":84,"compliance":88,"readability":84,"seo_safety":89,"overall":86},
+  "verified_inputs": ["ResearchEvidenceV2 valid with eight snapshot hashes","Editorial checker 5/5 CLEAN","Repository visible-word counter 1996","Navigation-only destination check observed 302 to 307 to 200 on webcatalog.io"],
+  "pending_inputs": ["Independent revision-3 cleanse and final fidelity receipt","Independent uniqueness adjudication","Current-head preview and responsive visual confirmation for the final fingerprint","Required build, lint, typecheck, workflow and public-site gates","Final schema-valid compliance and conversion reviews"],
+  "status": "blocked"
+}

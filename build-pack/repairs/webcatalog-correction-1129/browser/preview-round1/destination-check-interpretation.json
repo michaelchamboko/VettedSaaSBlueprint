@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "DestinationEvidenceInterpretationV1",
+  "recordedAt": "2026-11-29T10:52:57.2832753Z",
+  "source": "browser/preview-round1/destination-check.json",
+  "clarification": "The capture field initialResponseStatus contains the response returned by Playwright page.goto after redirects (200), not the first redirect response. Use the ordered documentResponses array for hop statuses: 302, 307, 200. The original captured record is retained unchanged.",
+  "expectedApprovedUrl": "https://try.webcatalog.io/vettedsaasblueprint",
+  "firstHopStatus": 302,
+  "finalStatus": 200,
+  "finalOrigin": "https://webcatalog.io"
+}

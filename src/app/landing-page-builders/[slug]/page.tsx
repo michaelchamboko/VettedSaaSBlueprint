@@ -2,8 +2,8 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { DirectReviewPage } from "@/components/landing/DirectReviewPage";
 import { getPublishedLandingPageRecord, listPublishedLandingPageParams } from "@/lib/generated/landing-pages";
-import { loadPublicSiteConfig } from "@/lib/site/public-site";
 import { loadArticleHeroForArtifact } from "@/lib/article-heroes";
+import { buildLandingPageMetadata } from "@/lib/landing/landing-page-metadata";
 
 export const dynamic = "force-static";
 
@@ -16,19 +16,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const published = getPublishedLandingPageRecord(slug);
   if (!published) return { title: "Page not found" };
   const { blueprint } = published;
-  const config = loadPublicSiteConfig();
-  const robotsValue = blueprint.metadata.robots.toLowerCase().split(",").map((value) => value.trim()).join(",");
-  const canIndex = robotsValue === "index,follow";
-  let canonical = `${config.canonicalOrigin}/landing-page-builders/${slug}`;
-  try {
-    const candidate = new URL(blueprint.metadata.canonical_url ?? "");
-    if (candidate.protocol === "https:" && candidate.origin === config.canonicalOrigin) canonical = candidate.toString();
-  } catch {}
   return {
+    ...buildLandingPageMetadata(blueprint, slug),
     title: blueprint.metadata.title_tag,
     description: blueprint.metadata.meta_description,
-    robots: { index: canIndex, follow: canIndex },
-    alternates: { canonical },
   };
 }
 

@@ -1,0 +1,27 @@
+{
+  "source": "customized",
+  "working_directory": ".",
+  "timeout_seconds": 900,
+  "checks": [
+    {
+      "name": "agent workflow",
+      "command": "node C:/Users/micha/AppData/Local/npm-cache/_npx/7c49414caf231b7c/node_modules/npm/bin/npm-cli.js run verify:agent-workflow",
+      "required": true
+    },
+    {
+      "name": "lint",
+      "command": "node C:/Users/micha/AppData/Local/npm-cache/_npx/7c49414caf231b7c/node_modules/npm/bin/npm-cli.js run lint",
+      "required": true
+    },
+    {
+      "name": "types",
+      "command": "node C:/Users/micha/AppData/Local/npm-cache/_npx/7c49414caf231b7c/node_modules/npm/bin/npm-cli.js run typecheck",
+      "required": true
+    },
+    {
+      "name": "affected page regressions",
+      "command": "node --import tsx --test --test-concurrency=2 tests/reference-composed-renderer.test.ts tests/review-source-metadata.test.ts tests/landing-page-metadata.test.ts tests/article-hero-renderers.test.ts tests/codex-batch-preview.test.ts tests/approved-article-preview.test.ts tests/scanner-negated-guarantee.test.ts tests/landing-uniqueness-score-advisories.test.ts tests/stage2-pre-review-gate.test.ts",
+      "required": true
+    }
+  ]
+}

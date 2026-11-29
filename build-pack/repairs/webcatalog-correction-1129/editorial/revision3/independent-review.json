@@ -1,0 +1,35 @@
+{
+  "schema_version": "WebCatalogIndependentEditorialReviewV1",
+  "reviewer_context_id": "/root/independent_editorial_design",
+  "writer_context_id": "/root/research_and_draft",
+  "model_family": "OpenAI Codex GPT-5.6",
+  "status": "pass_after_bounded_post_review_repair",
+  "artifact": "post-review-refinement.json",
+  "artifact_sha256": "3e7d3508fabb9211a24c8c5830ce6b6859b7d9a43ba0b9e7bbb0a271ba378916",
+  "editorial_fingerprint": "ea42a10f797fcd04cdd51829f59f8d33fb1f322218756ece46450403f6f08656",
+  "research_evidence_sha256": "0d715cc28c3312a9a0c86f6bf5128a6142992d55e56b0c0c459535559e09472a",
+  "renderer_sha256": "9127c12939fee09214dace07e35e6f3ede2a124a8621063e452b98186210ceca",
+  "initial_findings": [
+    {"path":"problem_solution.agitation","issue":"Repository-hard-blocked comparative phrase and imprecise clarity criterion.","resolved":true},
+    {"path":"benefits.3.benefit_title","issue":"Standalone tested-setup wording could imply publisher testing.","resolved":true}
+  ],
+  "post_review_changed_paths": ["problem_solution.agitation", "benefits.3.benefit_title"],
+  "verification": {
+    "pass_changed_path_counts": [32, 8, 13],
+    "eligible_paths": 32,
+    "before_to_final_changed_paths": 32,
+    "protected_path_changes": 0,
+    "source_count": 8,
+    "claim_count": 10,
+    "proof_claim_count": 7,
+    "missing_source_ids": [],
+    "missing_claim_ids": [],
+    "numeric_price_in_page": false,
+    "reader_visible_word_count": 1996,
+    "reader_visible_path_count": 66,
+    "checker_result": "5/5 CLEAN"
+  },
+  "quality_scores_confirmed": {"evidence_score":84,"originality_score":89,"conversion_score":84,"compliance_score":88,"readability_score":84,"seo_safety_score":89,"overall_score":86},
+  "remaining_editorial_issues": [],
+  "publication_attested": false
+}

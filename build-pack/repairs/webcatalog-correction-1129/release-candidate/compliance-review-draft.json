@@ -1,0 +1,16 @@
+{
+  "schema_version": "ComplianceReviewCandidateV1",
+  "candidate_status": "draft_specialist_assessment_not_gate_result",
+  "artifact_sha256": "3e7d3508fabb9211a24c8c5830ce6b6859b7d9a43ba0b9e7bbb0a271ba378916",
+  "publish_readiness": "blocked_pending_final_schema_review",
+  "disclosure_review": "Short disclosure precedes the first CTA in the blueprint; the full disclosure states the commission relationship and independence boundary.",
+  "claim_review": "Claims bind to eight retained first-party sources and ten validated ResearchEvidenceV2 claims. The page states that no installation, benchmark or notification test occurred and preserves dated plan language.",
+  "link_review": {
+    "exact_url": "https://try.webcatalog.io/vettedsaasblueprint",
+    "checked_at": "2026-11-29T10:47:06.601Z",
+    "observed_document_statuses": [302,307,200],
+    "final_origin": "https://webcatalog.io",
+    "interaction_boundary": "Navigation only; no conversion action."
+  },
+  "remaining_gate": "Issue the repository-schema compliance review only after the exact final artifact, design trace and required independent reviews are bound."
+}

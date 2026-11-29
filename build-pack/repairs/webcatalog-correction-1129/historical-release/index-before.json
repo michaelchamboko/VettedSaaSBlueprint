@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-10-14T07:32:21.215Z",
+  "pages": [
+    {
+      "slug": "how-can-content-creators-and-brands-stream-live-multi-camera-video",
+      "title": "Switcher Studio for iPhone and iPad Multi-Camera Streaming",
+      "artifact": "how-can-content-creators-and-brands-stream-live-multi-camera-video.json",
+      "path": "/landing-page-builders/how-can-content-creators-and-brands-stream-live-multi-camera-video",
+      "status": "published",
+      "publication_source": "agent_verified_release",
+      "published_at": "2026-10-22T07:35:00.000Z",
+      "current_version_id": "agent-release-switcher-fqvgdx9-r2",
+      "release_receipt": "releases/how-can-content-creators-and-brands-stream-live-multi-camera-video/release-receipt.json"
+    },
+    {
+      "slug": "how-can-agencies-consolidate-cross-channel-ppc-data-and-lead-scoring",
+      "title": "Diginius: Consolidate PPC Reporting and B2B Lead Signals",
+      "artifact": "how-can-agencies-consolidate-cross-channel-ppc-data-and-lead-scoring.json",
+      "path": "/landing-page-builders/how-can-agencies-consolidate-cross-channel-ppc-data-and-lead-scoring",
+      "status": "published",
+      "publication_source": "agent_verified_release",
+      "published_at": "2026-11-02T10:14:57.048Z",
+      "current_version_id": "agent-release-ba86ffaf",
+      "release_receipt": "releases/how-can-agencies-consolidate-cross-channel-ppc-data-and-lead-scoring/release-receipt.json"
+    },
+    {
+      "slug": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces",
+      "title": "WebCatalog: Organize Apps Without Losing Account Context",
+      "artifact": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+      "path": "/landing-page-builders/how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces",
+      "status": "published",
+      "publication_source": "agent_verified_release",
+      "published_at": "2026-10-13T08:10:53.050Z",
+      "current_version_id": "agent-release-525b21c",
+      "release_receipt": "releases/how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces/release-receipt.json"
+    },
+    {
+      "slug": "how-can-growing-brands-automate-on-brand-email-marketing-journeys",
+      "title": "Campaign Monitor: Check Brand Control and Email Journey Fit",
+      "artifact": "how-can-growing-brands-automate-on-brand-email-marketing-journeys.json",
+      "path": "/landing-page-builders/how-can-growing-brands-automate-on-brand-email-marketing-journeys",
+      "status": "published",
+      "publication_source": "agent_verified_release",
+      "published_at": "2026-10-13T08:10:53.050Z",
+      "current_version_id": "agent-release-525b21c",
+      "release_receipt": "releases/how-can-growing-brands-automate-on-brand-email-marketing-journeys/release-receipt.json"
+    },
+    {
+      "slug": "elevenlabs-ai-voice-generator",
+      "title": "ElevenLabs AI Voice Generator: A Practical Fit Check",
+      "artifact": "elevenlabs-ai-voice-generator.json",
+      "path": "/landing-page-builders/elevenlabs-ai-voice-generator",
+      "status": "published",
+      "publication_source": "agent_verified_release",
+      "published_at": "2026-07-24T22:04:46.778Z",
+      "current_version_id": "agent-release-73acf1f",
+      "release_receipt": "releases/elevenlabs-ai-voice-generator/release-receipt.json"
+    },
+    {
+      "slug": "moosend-email-marketing-automation",
+      "title": "Moosend Email Marketing Automation: A Practical Fit Check",
+      "artifact": "moosend-email-marketing-automation.json",
+      "path": "/landing-page-builders/moosend-email-marketing-automation",
+      "status": "published",
+      "publication_source": "agent_verified_release",
+      "published_at": "2026-07-26T00:00:00.000Z",
+      "current_version_id": "agent-release-pending",
+      "release_receipt": "releases/moosend-email-marketing-automation/release-receipt.json"
+    }
+  ]
+}

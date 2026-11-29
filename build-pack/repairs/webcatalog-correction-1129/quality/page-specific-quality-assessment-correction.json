@@ -1,0 +1,26 @@
+{
+  "schema_version": "PageSpecificQualityAssessmentCorrectionV1",
+  "reviewer_context": "/root/independent_editorial_design",
+  "corrected_at": "2026-11-29",
+  "original_report": {
+    "markdown_sha256": "bda0d8dd62962b977e619136fae39f83196c5a76547090164928569f384613e7",
+    "json_sha256": "f608c74865466ba66a578317c815f0ccf37b748951dd3d2d92284b67639d0e10",
+    "preserved_unchanged": true
+  },
+  "correction": {
+    "section": "Compliance — 88",
+    "replace": "presents dated prices rather than timeless current-price claims",
+    "with": "presents dated plan details and instructs the reader to recheck current prices",
+    "clarification": "The page contains no numeric price. The research set retains an official pricing-page snapshot, but the page only states dated plan details and directs the reader to verify current pricing."
+  },
+  "scores_changed": false,
+  "quality_scores": {
+    "evidence_score": 84,
+    "originality_score": 89,
+    "conversion_score": 84,
+    "compliance_score": 88,
+    "readability_score": 84,
+    "seo_safety_score": 89,
+    "overall_score": 86
+  }
+}

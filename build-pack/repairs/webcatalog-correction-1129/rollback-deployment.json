@@ -1,0 +1,10 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"result\": {\n    \"deployment\": {\n      \"id\": \"dpl_C9hx6HM2iibgn5YzXvZfFzDKUDDX\",\n      \"name\": \"vetted-saa-s-blueprint\",\n      \"url\": \"vetted-saa-s-blueprint-hay9gdf7f-michaelchamboko-gravityclaw.vercel.app\",\n      \"type\": \"LAMBDAS\",\n      \"state\": \"READY\",\n      \"createdAt\": 1795864705398,\n      \"creator\": {\n        \"uid\": \"luSpwUVJUAjMcsicT3w7l9u7\",\n        \"username\": \"michaelchamboko-8191\"\n      },\n      \"project\": {\n        \"id\": \"prj_6ymKeAz0lqMs8LYvplkn4AKMya7J\",\n        \"name\": \"vetted-saa-s-blueprint\",\n        \"framework\": \"nextjs\"\n      },\n      \"meta\": {\n        \"githubCommitRef\": \"main\",\n        \"githubCommitSha\": \"0d68c0ad269d8b7928786833c374b353af076d30\",\n        \"githubCommitMessage\": \"Investigate article orchestrator recovery and publication evidence (#110)\\n\\n* Document WebCatalog finding traceability\\n\\n* test: prepare blinded reviewer cases for issue 107\\n\\n* test: freeze six blinded reviewer judgments\\n\\n* Document lost-response release recovery evidence\\n\\n* docs: report reviewer e...\",\n        \"githubRepo\": \"VettedSaaSBlueprint\",\n        \"githubOrg\": \"michaelchamboko\"\n      },\n      \"alias\": [\n        \"vettedsaasblueprint.online\",\n        \"vetted-saa-s-blueprint.vercel.app\",\n        \"www.vettedsaasblueprint.online\",\n        \"vetted-saa-s-blueprint-michaelchamboko-gravityclaw.vercel.app\",\n        \"vetted-saa-s-blueprint-git-main-michaelchamboko-gravityclaw.vercel.app\"\n      ],\n      \"target\": \"production\",\n      \"regions\": [\n        \"cpt1\"\n      ],\n      \"buildingAt\": 1795864707383,\n      \"ready\": 1795864812732,\n      \"readyState\": \"READY\",\n      \"source\": \"git\",\n      \"aliasError\": null\n    }\n  }\n}"
+    }
+  ],
+  "structuredContent": null,
+  "isError": false
+}

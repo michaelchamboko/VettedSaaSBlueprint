@@ -1,0 +1,6 @@
+command: python .agents/skills/eleanor-editorial/tools/deslop.py --text <editorialProse(before.json)>
+exit: 0
+1310 words of visible copy
+
+
+  score 5/5  CLEAN

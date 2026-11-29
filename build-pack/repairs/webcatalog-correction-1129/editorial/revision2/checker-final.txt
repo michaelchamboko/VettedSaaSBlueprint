@@ -1,0 +1,6 @@
+command: python .agents/skills/eleanor-editorial/tools/deslop.py --text <editorialProse(pass3-wording-rhythm.json)>
+exit: 0
+1292 words of visible copy
+
+
+  score 5/5  CLEAN

@@ -1,0 +1,1019 @@
+[
+  {
+    "name": "desktop-normal",
+    "firstViewport": [
+      {
+        "top": 978,
+        "bottom": 1051,
+        "withinFirstViewport": false
+      },
+      {
+        "top": 10064,
+        "bottom": 10137,
+        "withinFirstViewport": false
+      }
+    ],
+    "title": "WebCatalog Review: Apps, Profiles, Spaces and Plan Fit | VettedSaaSBlueprint",
+    "bodyWidth": 1440,
+    "viewportWidth": 1440,
+    "scrollHeight": 10402,
+    "reduced": false,
+    "ctas": [
+      {
+        "text": "Open WebCatalog's vendor siteVendor site↗",
+        "top": 972,
+        "bottom": 1045,
+        "visible": true
+      },
+      {
+        "text": "Open WebCatalog's vendor siteVendor site↗",
+        "top": 10058,
+        "bottom": 10131,
+        "visible": true
+      }
+    ],
+    "image": {
+      "src": "/images/direct-review-how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces-hero.webp",
+      "natural": [
+        1600,
+        900
+      ],
+      "rect": [
+        484,
+        605
+      ]
+    },
+    "caption": "Generated illustration, not a WebCatalog screenshot.",
+    "headings": [
+      {
+        "level": "H1",
+        "text": "WebCatalog review for separate apps, account profiles and project spaces"
+      },
+      {
+        "level": "H2",
+        "text": "The decision in context"
+      },
+      {
+        "level": "H2",
+        "text": "What changes in the work"
+      },
+      {
+        "level": "H3",
+        "text": "Know what each layer controls"
+      },
+      {
+        "level": "H3",
+        "text": "Name accounts by the mistake they prevent"
+      },
+      {
+        "level": "H3",
+        "text": "Make every space answer one working question"
+      },
+      {
+        "level": "H3",
+        "text": "Let the working setup choose the plan"
+      },
+      {
+        "level": "H2",
+        "text": "Evidence to weigh"
+      },
+      {
+        "level": "H2",
+        "text": "How it fits the workflow"
+      },
+      {
+        "level": "H3",
+        "text": "Start with one consequential context"
+      },
+      {
+        "level": "H3",
+        "text": "Install only services that merit their own window"
+      },
+      {
+        "level": "H3",
+        "text": "Turn each persistent sign-in into a named profile"
+      },
+      {
+        "level": "H3",
+        "text": "Assemble the space, then narrow its exceptions"
+      },
+      {
+        "level": "H3",
+        "text": "Test the interruptions that expose a weak setup"
+      },
+      {
+        "level": "H2",
+        "text": "Where it may not fit"
+      },
+      {
+        "level": "H3",
+        "text": "This review is based on documentation, not a hands-on test"
+      },
+      {
+        "level": "H3",
+        "text": "Another desktop layer may duplicate a browser that already works"
+      },
+      {
+        "level": "H3",
+        "text": "Installation and account storage remain an IT decision"
+      },
+      {
+        "level": "H3",
+        "text": "Linux support carries a vendor warning"
+      },
+      {
+        "level": "H2",
+        "text": "Common objections, answered plainly"
+      },
+      {
+        "level": "H2",
+        "text": "Questions before the click"
+      },
+      {
+        "level": "H2",
+        "text": "Verdict: test Basic when one service holds several accounts or a project spans several web apps. Pro fits an individual whose setup exceeds two apps, two profiles or one space. Bus"
+      }
+    ],
+    "details": {
+      "count": 5,
+      "open": 0
+    },
+    "focusables": [
+      "VettedSaaSBlueprint",
+      "Disclosure",
+      "Reviews",
+      "Open WebCatalog's vendor siteVendor site↗",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "What would make WebCatalog a poor fit?+",
+      "Will WebCatalog fix noisy or missing notifications?+",
+      "Should I use WebCatalog or keep browser profiles?+",
+      "Which plan should I choose?+",
+      "Will WebCatalog use less memory than my browser?+",
+      "Open WebCatalog's vendor siteVendor site↗",
+      "Affiliate disclosure",
+      "Editorial policy",
+      "Privacy",
+      "Terms",
+      "Contact"
+    ],
+    "main": 1,
+    "nav": 3,
+    "animations": [
+      {
+        "state": "finished",
+        "duration": 720
+      }
+    ]
+  },
+  {
+    "name": "desktop-reduced",
+    "firstViewport": [
+      {
+        "top": 978,
+        "bottom": 1051,
+        "withinFirstViewport": false
+      },
+      {
+        "top": 10040,
+        "bottom": 10113,
+        "withinFirstViewport": false
+      }
+    ],
+    "title": "WebCatalog Review: Apps, Profiles, Spaces and Plan Fit | VettedSaaSBlueprint",
+    "bodyWidth": 1440,
+    "viewportWidth": 1440,
+    "scrollHeight": 10402,
+    "reduced": true,
+    "ctas": [
+      {
+        "text": "Open WebCatalog's vendor siteVendor site↗",
+        "top": 978,
+        "bottom": 1051,
+        "visible": true
+      },
+      {
+        "text": "Open WebCatalog's vendor siteVendor site↗",
+        "top": 10040,
+        "bottom": 10113,
+        "visible": true
+      }
+    ],
+    "image": {
+      "src": "/images/direct-review-how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces-hero.webp",
+      "natural": [
+        1600,
+        900
+      ],
+      "rect": [
+        484,
+        605
+      ]
+    },
+    "caption": "Generated illustration, not a WebCatalog screenshot.",
+    "headings": [
+      {
+        "level": "H1",
+        "text": "WebCatalog review for separate apps, account profiles and project spaces"
+      },
+      {
+        "level": "H2",
+        "text": "The decision in context"
+      },
+      {
+        "level": "H2",
+        "text": "What changes in the work"
+      },
+      {
+        "level": "H3",
+        "text": "Know what each layer controls"
+      },
+      {
+        "level": "H3",
+        "text": "Name accounts by the mistake they prevent"
+      },
+      {
+        "level": "H3",
+        "text": "Make every space answer one working question"
+      },
+      {
+        "level": "H3",
+        "text": "Let the working setup choose the plan"
+      },
+      {
+        "level": "H2",
+        "text": "Evidence to weigh"
+      },
+      {
+        "level": "H2",
+        "text": "How it fits the workflow"
+      },
+      {
+        "level": "H3",
+        "text": "Start with one consequential context"
+      },
+      {
+        "level": "H3",
+        "text": "Install only services that merit their own window"
+      },
+      {
+        "level": "H3",
+        "text": "Turn each persistent sign-in into a named profile"
+      },
+      {
+        "level": "H3",
+        "text": "Assemble the space, then narrow its exceptions"
+      },
+      {
+        "level": "H3",
+        "text": "Test the interruptions that expose a weak setup"
+      },
+      {
+        "level": "H2",
+        "text": "Where it may not fit"
+      },
+      {
+        "level": "H3",
+        "text": "This review is based on documentation, not a hands-on test"
+      },
+      {
+        "level": "H3",
+        "text": "Another desktop layer may duplicate a browser that already works"
+      },
+      {
+        "level": "H3",
+        "text": "Installation and account storage remain an IT decision"
+      },
+      {
+        "level": "H3",
+        "text": "Linux support carries a vendor warning"
+      },
+      {
+        "level": "H2",
+        "text": "Common objections, answered plainly"
+      },
+      {
+        "level": "H2",
+        "text": "Questions before the click"
+      },
+      {
+        "level": "H2",
+        "text": "Verdict: test Basic when one service holds several accounts or a project spans several web apps. Pro fits an individual whose setup exceeds two apps, two profiles or one space. Bus"
+      }
+    ],
+    "details": {
+      "count": 5,
+      "open": 0
+    },
+    "focusables": [
+      "VettedSaaSBlueprint",
+      "Disclosure",
+      "Reviews",
+      "Open WebCatalog's vendor siteVendor site↗",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "What would make WebCatalog a poor fit?+",
+      "Will WebCatalog fix noisy or missing notifications?+",
+      "Should I use WebCatalog or keep browser profiles?+",
+      "Which plan should I choose?+",
+      "Will WebCatalog use less memory than my browser?+",
+      "Open WebCatalog's vendor siteVendor site↗",
+      "Affiliate disclosure",
+      "Editorial policy",
+      "Privacy",
+      "Terms",
+      "Contact"
+    ],
+    "main": 1,
+    "nav": 3,
+    "animations": []
+  },
+  {
+    "name": "mobile390-normal",
+    "firstViewport": [
+      {
+        "top": 1342,
+        "bottom": 1415,
+        "withinFirstViewport": false
+      },
+      {
+        "top": 13848,
+        "bottom": 13921,
+        "withinFirstViewport": false
+      }
+    ],
+    "title": "WebCatalog Review: Apps, Profiles, Spaces and Plan Fit | VettedSaaSBlueprint",
+    "bodyWidth": 390,
+    "viewportWidth": 390,
+    "scrollHeight": 14219,
+    "reduced": false,
+    "ctas": [
+      {
+        "text": "Open WebCatalog's vendor siteVendor site↗",
+        "top": 1342,
+        "bottom": 1415,
+        "visible": true
+      },
+      {
+        "text": "Open WebCatalog's vendor siteVendor site↗",
+        "top": 13848,
+        "bottom": 13921,
+        "visible": true
+      }
+    ],
+    "image": {
+      "src": "/images/direct-review-how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces-hero.webp",
+      "natural": [
+        1600,
+        900
+      ],
+      "rect": [
+        356,
+        445
+      ]
+    },
+    "caption": "Generated illustration, not a WebCatalog screenshot.",
+    "headings": [
+      {
+        "level": "H1",
+        "text": "WebCatalog review for separate apps, account profiles and project spaces"
+      },
+      {
+        "level": "H2",
+        "text": "The decision in context"
+      },
+      {
+        "level": "H2",
+        "text": "What changes in the work"
+      },
+      {
+        "level": "H3",
+        "text": "Know what each layer controls"
+      },
+      {
+        "level": "H3",
+        "text": "Name accounts by the mistake they prevent"
+      },
+      {
+        "level": "H3",
+        "text": "Make every space answer one working question"
+      },
+      {
+        "level": "H3",
+        "text": "Let the working setup choose the plan"
+      },
+      {
+        "level": "H2",
+        "text": "Evidence to weigh"
+      },
+      {
+        "level": "H2",
+        "text": "How it fits the workflow"
+      },
+      {
+        "level": "H3",
+        "text": "Start with one consequential context"
+      },
+      {
+        "level": "H3",
+        "text": "Install only services that merit their own window"
+      },
+      {
+        "level": "H3",
+        "text": "Turn each persistent sign-in into a named profile"
+      },
+      {
+        "level": "H3",
+        "text": "Assemble the space, then narrow its exceptions"
+      },
+      {
+        "level": "H3",
+        "text": "Test the interruptions that expose a weak setup"
+      },
+      {
+        "level": "H2",
+        "text": "Where it may not fit"
+      },
+      {
+        "level": "H3",
+        "text": "This review is based on documentation, not a hands-on test"
+      },
+      {
+        "level": "H3",
+        "text": "Another desktop layer may duplicate a browser that already works"
+      },
+      {
+        "level": "H3",
+        "text": "Installation and account storage remain an IT decision"
+      },
+      {
+        "level": "H3",
+        "text": "Linux support carries a vendor warning"
+      },
+      {
+        "level": "H2",
+        "text": "Common objections, answered plainly"
+      },
+      {
+        "level": "H2",
+        "text": "Questions before the click"
+      },
+      {
+        "level": "H2",
+        "text": "Verdict: test Basic when one service holds several accounts or a project spans several web apps. Pro fits an individual whose setup exceeds two apps, two profiles or one space. Bus"
+      }
+    ],
+    "details": {
+      "count": 5,
+      "open": 0
+    },
+    "focusables": [
+      "VettedSaaSBlueprint",
+      "Disclosure",
+      "Reviews",
+      "Open WebCatalog's vendor siteVendor site↗",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "What would make WebCatalog a poor fit?+",
+      "Will WebCatalog fix noisy or missing notifications?+",
+      "Should I use WebCatalog or keep browser profiles?+",
+      "Which plan should I choose?+",
+      "Will WebCatalog use less memory than my browser?+",
+      "Open WebCatalog's vendor siteVendor site↗",
+      "Affiliate disclosure",
+      "Editorial policy",
+      "Privacy",
+      "Terms",
+      "Contact"
+    ],
+    "main": 1,
+    "nav": 3,
+    "animations": [
+      {
+        "state": "finished",
+        "duration": 720
+      }
+    ]
+  },
+  {
+    "name": "mobile390-reduced",
+    "firstViewport": [
+      {
+        "top": 1342,
+        "bottom": 1415,
+        "withinFirstViewport": false
+      },
+      {
+        "top": 13824,
+        "bottom": 13897,
+        "withinFirstViewport": false
+      }
+    ],
+    "title": "WebCatalog Review: Apps, Profiles, Spaces and Plan Fit | VettedSaaSBlueprint",
+    "bodyWidth": 390,
+    "viewportWidth": 390,
+    "scrollHeight": 14219,
+    "reduced": true,
+    "ctas": [
+      {
+        "text": "Open WebCatalog's vendor siteVendor site↗",
+        "top": 1342,
+        "bottom": 1415,
+        "visible": true
+      },
+      {
+        "text": "Open WebCatalog's vendor siteVendor site↗",
+        "top": 13824,
+        "bottom": 13897,
+        "visible": true
+      }
+    ],
+    "image": {
+      "src": "/images/direct-review-how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces-hero.webp",
+      "natural": [
+        1600,
+        900
+      ],
+      "rect": [
+        356,
+        445
+      ]
+    },
+    "caption": "Generated illustration, not a WebCatalog screenshot.",
+    "headings": [
+      {
+        "level": "H1",
+        "text": "WebCatalog review for separate apps, account profiles and project spaces"
+      },
+      {
+        "level": "H2",
+        "text": "The decision in context"
+      },
+      {
+        "level": "H2",
+        "text": "What changes in the work"
+      },
+      {
+        "level": "H3",
+        "text": "Know what each layer controls"
+      },
+      {
+        "level": "H3",
+        "text": "Name accounts by the mistake they prevent"
+      },
+      {
+        "level": "H3",
+        "text": "Make every space answer one working question"
+      },
+      {
+        "level": "H3",
+        "text": "Let the working setup choose the plan"
+      },
+      {
+        "level": "H2",
+        "text": "Evidence to weigh"
+      },
+      {
+        "level": "H2",
+        "text": "How it fits the workflow"
+      },
+      {
+        "level": "H3",
+        "text": "Start with one consequential context"
+      },
+      {
+        "level": "H3",
+        "text": "Install only services that merit their own window"
+      },
+      {
+        "level": "H3",
+        "text": "Turn each persistent sign-in into a named profile"
+      },
+      {
+        "level": "H3",
+        "text": "Assemble the space, then narrow its exceptions"
+      },
+      {
+        "level": "H3",
+        "text": "Test the interruptions that expose a weak setup"
+      },
+      {
+        "level": "H2",
+        "text": "Where it may not fit"
+      },
+      {
+        "level": "H3",
+        "text": "This review is based on documentation, not a hands-on test"
+      },
+      {
+        "level": "H3",
+        "text": "Another desktop layer may duplicate a browser that already works"
+      },
+      {
+        "level": "H3",
+        "text": "Installation and account storage remain an IT decision"
+      },
+      {
+        "level": "H3",
+        "text": "Linux support carries a vendor warning"
+      },
+      {
+        "level": "H2",
+        "text": "Common objections, answered plainly"
+      },
+      {
+        "level": "H2",
+        "text": "Questions before the click"
+      },
+      {
+        "level": "H2",
+        "text": "Verdict: test Basic when one service holds several accounts or a project spans several web apps. Pro fits an individual whose setup exceeds two apps, two profiles or one space. Bus"
+      }
+    ],
+    "details": {
+      "count": 5,
+      "open": 0
+    },
+    "focusables": [
+      "VettedSaaSBlueprint",
+      "Disclosure",
+      "Reviews",
+      "Open WebCatalog's vendor siteVendor site↗",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "What would make WebCatalog a poor fit?+",
+      "Will WebCatalog fix noisy or missing notifications?+",
+      "Should I use WebCatalog or keep browser profiles?+",
+      "Which plan should I choose?+",
+      "Will WebCatalog use less memory than my browser?+",
+      "Open WebCatalog's vendor siteVendor site↗",
+      "Affiliate disclosure",
+      "Editorial policy",
+      "Privacy",
+      "Terms",
+      "Contact"
+    ],
+    "main": 1,
+    "nav": 3,
+    "animations": []
+  },
+  {
+    "name": "mobile320-normal",
+    "firstViewport": [
+      {
+        "top": 1346,
+        "bottom": 1407,
+        "withinFirstViewport": false
+      },
+      {
+        "top": 15978,
+        "bottom": 16039,
+        "withinFirstViewport": false
+      }
+    ],
+    "title": "WebCatalog Review: Apps, Profiles, Spaces and Plan Fit | VettedSaaSBlueprint",
+    "bodyWidth": 320,
+    "viewportWidth": 320,
+    "scrollHeight": 16357,
+    "reduced": false,
+    "ctas": [
+      {
+        "text": "Open WebCatalog's vendor siteVendor site↗",
+        "top": 1346,
+        "bottom": 1407,
+        "visible": true
+      },
+      {
+        "text": "Open WebCatalog's vendor siteVendor site↗",
+        "top": 15978,
+        "bottom": 16039,
+        "visible": true
+      }
+    ],
+    "image": {
+      "src": "/images/direct-review-how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces-hero.webp",
+      "natural": [
+        1600,
+        900
+      ],
+      "rect": [
+        294,
+        368
+      ]
+    },
+    "caption": "Generated illustration, not a WebCatalog screenshot.",
+    "headings": [
+      {
+        "level": "H1",
+        "text": "WebCatalog review for separate apps, account profiles and project spaces"
+      },
+      {
+        "level": "H2",
+        "text": "The decision in context"
+      },
+      {
+        "level": "H2",
+        "text": "What changes in the work"
+      },
+      {
+        "level": "H3",
+        "text": "Know what each layer controls"
+      },
+      {
+        "level": "H3",
+        "text": "Name accounts by the mistake they prevent"
+      },
+      {
+        "level": "H3",
+        "text": "Make every space answer one working question"
+      },
+      {
+        "level": "H3",
+        "text": "Let the working setup choose the plan"
+      },
+      {
+        "level": "H2",
+        "text": "Evidence to weigh"
+      },
+      {
+        "level": "H2",
+        "text": "How it fits the workflow"
+      },
+      {
+        "level": "H3",
+        "text": "Start with one consequential context"
+      },
+      {
+        "level": "H3",
+        "text": "Install only services that merit their own window"
+      },
+      {
+        "level": "H3",
+        "text": "Turn each persistent sign-in into a named profile"
+      },
+      {
+        "level": "H3",
+        "text": "Assemble the space, then narrow its exceptions"
+      },
+      {
+        "level": "H3",
+        "text": "Test the interruptions that expose a weak setup"
+      },
+      {
+        "level": "H2",
+        "text": "Where it may not fit"
+      },
+      {
+        "level": "H3",
+        "text": "This review is based on documentation, not a hands-on test"
+      },
+      {
+        "level": "H3",
+        "text": "Another desktop layer may duplicate a browser that already works"
+      },
+      {
+        "level": "H3",
+        "text": "Installation and account storage remain an IT decision"
+      },
+      {
+        "level": "H3",
+        "text": "Linux support carries a vendor warning"
+      },
+      {
+        "level": "H2",
+        "text": "Common objections, answered plainly"
+      },
+      {
+        "level": "H2",
+        "text": "Questions before the click"
+      },
+      {
+        "level": "H2",
+        "text": "Verdict: test Basic when one service holds several accounts or a project spans several web apps. Pro fits an individual whose setup exceeds two apps, two profiles or one space. Bus"
+      }
+    ],
+    "details": {
+      "count": 5,
+      "open": 0
+    },
+    "focusables": [
+      "VettedSaaSBlueprint",
+      "Disclosure",
+      "Reviews",
+      "Open WebCatalog's vendor siteVendor site↗",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "What would make WebCatalog a poor fit?+",
+      "Will WebCatalog fix noisy or missing notifications?+",
+      "Should I use WebCatalog or keep browser profiles?+",
+      "Which plan should I choose?+",
+      "Will WebCatalog use less memory than my browser?+",
+      "Open WebCatalog's vendor siteVendor site↗",
+      "Affiliate disclosure",
+      "Editorial policy",
+      "Privacy",
+      "Terms",
+      "Contact"
+    ],
+    "main": 1,
+    "nav": 3,
+    "animations": [
+      {
+        "state": "finished",
+        "duration": 720
+      }
+    ]
+  },
+  {
+    "name": "mobile320-reduced",
+    "firstViewport": [
+      {
+        "top": 1346,
+        "bottom": 1407,
+        "withinFirstViewport": false
+      },
+      {
+        "top": 15954,
+        "bottom": 16015,
+        "withinFirstViewport": false
+      }
+    ],
+    "title": "WebCatalog Review: Apps, Profiles, Spaces and Plan Fit | VettedSaaSBlueprint",
+    "bodyWidth": 320,
+    "viewportWidth": 320,
+    "scrollHeight": 16357,
+    "reduced": true,
+    "ctas": [
+      {
+        "text": "Open WebCatalog's vendor siteVendor site↗",
+        "top": 1346,
+        "bottom": 1407,
+        "visible": true
+      },
+      {
+        "text": "Open WebCatalog's vendor siteVendor site↗",
+        "top": 15954,
+        "bottom": 16015,
+        "visible": true
+      }
+    ],
+    "image": {
+      "src": "/images/direct-review-how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces-hero.webp",
+      "natural": [
+        1600,
+        900
+      ],
+      "rect": [
+        294,
+        368
+      ]
+    },
+    "caption": "Generated illustration, not a WebCatalog screenshot.",
+    "headings": [
+      {
+        "level": "H1",
+        "text": "WebCatalog review for separate apps, account profiles and project spaces"
+      },
+      {
+        "level": "H2",
+        "text": "The decision in context"
+      },
+      {
+        "level": "H2",
+        "text": "What changes in the work"
+      },
+      {
+        "level": "H3",
+        "text": "Know what each layer controls"
+      },
+      {
+        "level": "H3",
+        "text": "Name accounts by the mistake they prevent"
+      },
+      {
+        "level": "H3",
+        "text": "Make every space answer one working question"
+      },
+      {
+        "level": "H3",
+        "text": "Let the working setup choose the plan"
+      },
+      {
+        "level": "H2",
+        "text": "Evidence to weigh"
+      },
+      {
+        "level": "H2",
+        "text": "How it fits the workflow"
+      },
+      {
+        "level": "H3",
+        "text": "Start with one consequential context"
+      },
+      {
+        "level": "H3",
+        "text": "Install only services that merit their own window"
+      },
+      {
+        "level": "H3",
+        "text": "Turn each persistent sign-in into a named profile"
+      },
+      {
+        "level": "H3",
+        "text": "Assemble the space, then narrow its exceptions"
+      },
+      {
+        "level": "H3",
+        "text": "Test the interruptions that expose a weak setup"
+      },
+      {
+        "level": "H2",
+        "text": "Where it may not fit"
+      },
+      {
+        "level": "H3",
+        "text": "This review is based on documentation, not a hands-on test"
+      },
+      {
+        "level": "H3",
+        "text": "Another desktop layer may duplicate a browser that already works"
+      },
+      {
+        "level": "H3",
+        "text": "Installation and account storage remain an IT decision"
+      },
+      {
+        "level": "H3",
+        "text": "Linux support carries a vendor warning"
+      },
+      {
+        "level": "H2",
+        "text": "Common objections, answered plainly"
+      },
+      {
+        "level": "H2",
+        "text": "Questions before the click"
+      },
+      {
+        "level": "H2",
+        "text": "Verdict: test Basic when one service holds several accounts or a project spans several web apps. Pro fits an individual whose setup exceeds two apps, two profiles or one space. Bus"
+      }
+    ],
+    "details": {
+      "count": 5,
+      "open": 0
+    },
+    "focusables": [
+      "VettedSaaSBlueprint",
+      "Disclosure",
+      "Reviews",
+      "Open WebCatalog's vendor siteVendor site↗",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "Read official source",
+      "What would make WebCatalog a poor fit?+",
+      "Will WebCatalog fix noisy or missing notifications?+",
+      "Should I use WebCatalog or keep browser profiles?+",
+      "Which plan should I choose?+",
+      "Will WebCatalog use less memory than my browser?+",
+      "Open WebCatalog's vendor siteVendor site↗",
+      "Affiliate disclosure",
+      "Editorial policy",
+      "Privacy",
+      "Terms",
+      "Contact"
+    ],
+    "main": 1,
+    "nav": 3,
+    "animations": []
+  }
+]

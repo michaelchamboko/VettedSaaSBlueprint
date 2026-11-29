@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "WebCatalogEditorialRevisionTraceV1",
+  "status": "ready_for_independent_review",
+  "contextId": "/root/research_and_draft",
+  "completedAt": "2026-11-29T10:43:28.6811180Z",
+  "candidatePath": "src/generated/landing-pages/how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+  "supersedes": "../supersession.json",
+  "revision": "slopmonster-full-rewrite-v2:8bf609edfaeed844f1d03bb6b69f80dc21728c8b",
+  "rewriteMode": "full_article",
+  "researchEvidence": {
+    "path": "../../research/research-evidence.json",
+    "byteSha256": "12638862b055ac93c4e1834d15e394f377cb1fb93b129a6245dc93f85611a90c"
+  },
+  "productEvidenceCandidate": {
+    "path": "../../research/product-evidence-candidate.json",
+    "byteSha256": "fcb77a569364948938a589633d47bf31b5b3537b0a4f003e3247f1930058c789",
+    "status": "candidate",
+    "destinationState": "unknown"
+  },
+  "artifacts": [
+    {"stage":"before","path":"before.json","byteSha256":"5c8e5e211e576d3815b8774fd666ecce7d01342de49966193c166c595ae33e36","editorialFingerprint":"26e8dadaf7898873b91a695b1a4ac03be85e9cabec437851774204072f0925e7"},
+    {"stage":"purposeAndStructure","path":"pass1-purpose-structure.json","byteSha256":"a613b40d70829eb9d47dea22ae1b968fb2093df81bd77fb3407aeb5423b6f3cf","editorialFingerprint":"7d7bd8b94b6badfc2aa4a8ee2fb370f29d137fdc0a4af790df35f3ed0bcb7cad"},
+    {"stage":"meaningAndEvidence","path":"pass2-meaning-evidence.json","byteSha256":"7d9a59ced0e9f4faca7304dc2ba0ce8ab67811bbc33568bea64a200b6177f770","editorialFingerprint":"e46c56d6d0195a264c17de472a672ef91f3ea768e224e154a6b26c3f782c88d4"},
+    {"stage":"wordingAndRhythm","path":"pass3-wording-rhythm.json","byteSha256":"ea452dd39e3decef3a4c4d0f9e3158fd47e8606bd64e50693d30094d44b33e62","editorialFingerprint":"cd740fdc8aa554b3bbc2e3ad75e1c90307cde2230fe5f6f0326784167d09e9ec"}
+  ],
+  "passes": {
+    "purposeAndStructure": {
+      "completed": true,
+      "input": "before.json",
+      "output": "pass1-purpose-structure.json",
+      "changedEligiblePaths": 32,
+      "findings": ["The opening repeated plan detail without first distinguishing the account-separation problem from tab volume.","Several section titles described topics but did not tell the reader what decision or action followed.","The setup sequence needed an explicit bounded trial before plan selection."],
+      "judgment": "Rewrote every eligible field so the page gives the conditional verdict first, defines the three organizing layers, walks one bounded setup, and closes with plan and browser decisions. No protected field or array order changed."
+    },
+    "meaningAndEvidence": {
+      "completed": true,
+      "input": "pass1-purpose-structure.json",
+      "output": "pass2-meaning-evidence.json",
+      "changedEligiblePaths": 8,
+      "findings": ["The hero answer still repeated the full plan verdict instead of defining the product's organizing layers.","Profile deletion needed the website-account boundary stated without implying a hands-on observation.","Notification and Linux wording needed to retain the documented limits rather than imply a tested outcome."],
+      "judgment": "Tightened evidence boundaries for profile deletion, notification behavior, Linux support, captured plan contents, and the browser comparison. The pass preserved the documentation-only review basis and did not introduce testing."
+    },
+    "wordingAndRhythm": {
+      "completed": true,
+      "input": "pass2-meaning-evidence.json",
+      "output": "pass3-wording-rhythm.json",
+      "changedEligiblePaths": 21,
+      "findings": ["The checker found semicolon-heavy cadence, one em-dash construction, and a rule-of-three phrase.","The CTA implied a pricing destination that the exact affiliate URL does not establish.","The phrase 'isolate services' could overstate the documented separate-window behavior."],
+      "judgment": "Recast the flagged sentences with shorter declarative units, changed both CTA labels to the destination-honest 'Visit WebCatalog', and described desktop apps as opening services in separate windows. The final checker reports 5/5 CLEAN."
+    }
+  },
+  "verification": {
+    "eligibleProsePaths": 32,
+    "beforeToFinalChangedPaths": 32,
+    "arrayOrderPreserved": true,
+    "protectedFieldsPreserved": true,
+    "meaningPreserved": true,
+    "readerVisibleWordCount": 2105,
+    "wordCountMethod": "All reader-visible blueprint strings: disclosures, hero, problem/solution, benefits, proof labels and summaries, setup, limitations, objections, CTA, and FAQ.",
+    "finalCheckerPath": "checker-final.txt",
+    "finalCheckerResult": "score 5/5 CLEAN"
+  },
+  "reviewState": {
+    "independentReviewCompleted": false,
+    "finalFidelityReviewCompleted": false,
+    "editorialEvidenceV2Issued": false,
+    "releaseApproved": false
+  },
+  "exceptions": [
+    "Proof summaries, limitation fields, questions, feature labels, disclosures, metadata, identifiers, destinations, source bindings, scores and presentation fields are protected by the landing refinement contract and were not stylistically rewritten.",
+    "The final checker was clean before and after; the substantive requirement was a full rewrite of every eligible prose field, not merely a score improvement."
+  ]
+}

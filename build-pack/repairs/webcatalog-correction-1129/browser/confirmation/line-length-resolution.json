@@ -1,0 +1,415 @@
+{
+  "schemaVersion": "ImpeccableVisibleLineLengthResolutionV1",
+  "capturedAt": "2026-11-29T11:04:39.586Z",
+  "target": "http://localhost:3001/landing-page-previews/how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces",
+  "detectorSource": "D:\\Backup 4 November 2026\\Antigravity Applications Created\\Vetted SaaS B - Content Strategy and Growth Strategy\\.worktrees\\webcatalog-correction-1129\\build-pack\\repairs\\webcatalog-correction-1129\\browser\\confirmation\\impeccable-overlay.json",
+  "hitCount": 7,
+  "hits": [
+    {
+      "detectorGeometry": {
+        "index": 0,
+        "top": 1220.38,
+        "left": 118,
+        "width": 771.219,
+        "height": 265.156
+      },
+      "matchScore": 0.005500000000154159,
+      "selector": "div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(2) > div.landing-reference-composed__section-content:nth-of-type(2) > div.landing-reference-composed__items.landing-reference-composed__prose > p.landing-reference-composed__entry:nth-of-type(1)",
+      "tag": "p",
+      "text": "Too many tabs are annoying. Choosing the wrong identity inside a client account can be costly. One mail, store or social service may contain several identities, while a client workflow crosses several services. Browser profiles divide broad contexts, but the active account can still be unclear inside an individual app.",
+      "textCharacters": 320,
+      "widthPx": 767.21875,
+      "heightPx": 261.15625,
+      "oneChPx": 10.640625,
+      "renderedWidthCh": 72.10279001468429,
+      "computed": {
+        "fontFamily": "\"Instrument Sans Variable\", ui-sans-serif, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "maxWidth": "none"
+      },
+      "ancestors": [
+        {
+          "selector": "div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(2) > div.landing-reference-composed__section-content:nth-of-type(2) > div.landing-reference-composed__items.landing-reference-composed__prose > p.landing-reference-composed__entry:nth-of-type(1)",
+          "widthPx": 767.21875,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(2) > div.landing-reference-composed__section-content:nth-of-type(2) > div.landing-reference-composed__items.landing-reference-composed__prose",
+          "widthPx": 767.21875,
+          "maxWidth": "767.232px",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(2) > div.landing-reference-composed__section-content:nth-of-type(2)",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(2)",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        }
+      ]
+    },
+    {
+      "detectorGeometry": {
+        "index": 1,
+        "top": 1497.53,
+        "left": 118,
+        "width": 771.219,
+        "height": 290.75
+      },
+      "matchScore": 0.0015000000000782165,
+      "selector": "div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(2) > div.landing-reference-composed__section-content:nth-of-type(2) > div.landing-reference-composed__items.landing-reference-composed__prose > p.landing-reference-composed__entry:nth-of-type(2)",
+      "tag": "p",
+      "text": "Installation alone changes nothing. Without a context plan, the confusion moves into another desktop application, joined by saved sessions, notification settings and another update cycle. Managed-device policy may prohibit WebCatalog, and its vendor labels Linux support experimental and limited. The finished setup must make a recurring context clearer than the browser does.",
+      "textCharacters": 376,
+      "widthPx": 767.21875,
+      "heightPx": 286.75,
+      "oneChPx": 10.640625,
+      "renderedWidthCh": 72.10279001468429,
+      "computed": {
+        "fontFamily": "\"Instrument Sans Variable\", ui-sans-serif, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "maxWidth": "none"
+      },
+      "ancestors": [
+        {
+          "selector": "div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(2) > div.landing-reference-composed__section-content:nth-of-type(2) > div.landing-reference-composed__items.landing-reference-composed__prose > p.landing-reference-composed__entry:nth-of-type(2)",
+          "widthPx": 767.21875,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(2) > div.landing-reference-composed__section-content:nth-of-type(2) > div.landing-reference-composed__items.landing-reference-composed__prose",
+          "widthPx": 767.21875,
+          "maxWidth": "767.232px",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(2) > div.landing-reference-composed__section-content:nth-of-type(2)",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(2)",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        }
+      ]
+    },
+    {
+      "detectorGeometry": {
+        "index": 2,
+        "top": 1800.28,
+        "left": 118,
+        "width": 771.219,
+        "height": 341.938
+      },
+      "matchScore": 0.002000000000066393,
+      "selector": "div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(2) > div.landing-reference-composed__section-content:nth-of-type(2) > div.landing-reference-composed__items.landing-reference-composed__prose > p.landing-reference-composed__entry:nth-of-type(3)",
+      "tag": "p",
+      "text": "Prove one context before migrating the rest. Add only its required services, give every account profile an unmistakable name, and group the necessary app-profile pairs in one space. Try the setup in normal work and after an interruption. Return to the browser if the active identity remains unclear or the added layer creates friction. Choose a plan only after the test shows how many apps, profiles and spaces you need and whether colleagues need a shared space.",
+      "textCharacters": 463,
+      "widthPx": 767.21875,
+      "heightPx": 337.9375,
+      "oneChPx": 10.640625,
+      "renderedWidthCh": 72.10279001468429,
+      "computed": {
+        "fontFamily": "\"Instrument Sans Variable\", ui-sans-serif, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "maxWidth": "none"
+      },
+      "ancestors": [
+        {
+          "selector": "div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(2) > div.landing-reference-composed__section-content:nth-of-type(2) > div.landing-reference-composed__items.landing-reference-composed__prose > p.landing-reference-composed__entry:nth-of-type(3)",
+          "widthPx": 767.21875,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(2) > div.landing-reference-composed__section-content:nth-of-type(2) > div.landing-reference-composed__items.landing-reference-composed__prose",
+          "widthPx": 767.21875,
+          "maxWidth": "767.232px",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(2) > div.landing-reference-composed__section-content:nth-of-type(2)",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(2)",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        }
+      ]
+    },
+    {
+      "detectorGeometry": {
+        "index": 3,
+        "top": 3782.12,
+        "left": 118,
+        "width": 771.219,
+        "height": 28
+      },
+      "matchScore": 0.005250000000160071,
+      "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(4) > div.landing-reference-composed__section-content:nth-of-type(2) > p",
+      "tag": "p",
+      "text": "Sources reviewed 2026-11-29. Based on vendor documentation, not hands-on testing.",
+      "textCharacters": 81,
+      "widthPx": 767.21875,
+      "heightPx": 24,
+      "oneChPx": 10.640625,
+      "renderedWidthCh": 72.10279001468429,
+      "computed": {
+        "fontFamily": "\"Instrument Sans Variable\", ui-sans-serif, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "maxWidth": "767.232px"
+      },
+      "ancestors": [
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(4) > div.landing-reference-composed__section-content:nth-of-type(2) > p",
+          "widthPx": 767.21875,
+          "maxWidth": "767.232px",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(4) > div.landing-reference-composed__section-content:nth-of-type(2)",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(4)",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed",
+          "widthPx": 1440,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        }
+      ]
+    },
+    {
+      "detectorGeometry": {
+        "index": 4,
+        "top": 8405.66,
+        "left": 118,
+        "width": 771.219,
+        "height": 157.562
+      },
+      "matchScore": 0.004499999999893589,
+      "selector": "div.landing-reference-composed__section-content:nth-of-type(2) > div.landing-reference-composed__items > div.landing-reference-composed__entry.landing-reference-composed__closing-entry > div.landing-reference-composed__closing-copy > p:nth-of-type(1)",
+      "tag": "p",
+      "text": "Verdict: test Basic when one service contains several active accounts or one project repeatedly spans several web apps. Pro suits an individual whose tested setup needs more than two apps, two profiles or one space. Business suits a team that needs shared spaces and administration. Keep the browser for a smaller task. Confirm current limits, prices, downloads and system support on the vendor site. A purchase through this affiliate link may earn us a commission. The documentation-only boundary and reasons to decline do not change.",
+      "textCharacters": 535,
+      "widthPx": 767.21875,
+      "heightPx": 153.5625,
+      "oneChPx": 10.640625,
+      "renderedWidthCh": 72.10279001468429,
+      "computed": {
+        "fontFamily": "\"Instrument Sans Variable\", ui-sans-serif, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "maxWidth": "none"
+      },
+      "ancestors": [
+        {
+          "selector": "div.landing-reference-composed__section-content:nth-of-type(2) > div.landing-reference-composed__items > div.landing-reference-composed__entry.landing-reference-composed__closing-entry > div.landing-reference-composed__closing-copy > p:nth-of-type(1)",
+          "widthPx": 767.21875,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "section.landing-reference-composed__section:nth-of-type(9) > div.landing-reference-composed__section-content:nth-of-type(2) > div.landing-reference-composed__items > div.landing-reference-composed__entry.landing-reference-composed__closing-entry > div.landing-reference-composed__closing-copy",
+          "widthPx": 767.21875,
+          "maxWidth": "767.232px",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(9) > div.landing-reference-composed__section-content:nth-of-type(2) > div.landing-reference-composed__items > div.landing-reference-composed__entry.landing-reference-composed__closing-entry",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(9) > div.landing-reference-composed__section-content:nth-of-type(2) > div.landing-reference-composed__items",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(9) > div.landing-reference-composed__section-content:nth-of-type(2)",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        }
+      ]
+    },
+    {
+      "detectorGeometry": {
+        "index": 5,
+        "top": 8571.22,
+        "left": 118,
+        "width": 771.219,
+        "height": 55.1875
+      },
+      "matchScore": 0.0014999999993960955,
+      "selector": "div.landing-reference-composed__section-content:nth-of-type(2) > div.landing-reference-composed__items > div.landing-reference-composed__entry.landing-reference-composed__closing-entry > div.landing-reference-composed__closing-copy > p:nth-of-type(2)",
+      "tag": "p",
+      "text": "The affiliate link opens the vendor website. Check current plan and download details before you install or pay.",
+      "textCharacters": 111,
+      "widthPx": 767.21875,
+      "heightPx": 51.1875,
+      "oneChPx": 10.640625,
+      "renderedWidthCh": 72.10279001468429,
+      "computed": {
+        "fontFamily": "\"Instrument Sans Variable\", ui-sans-serif, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "maxWidth": "none"
+      },
+      "ancestors": [
+        {
+          "selector": "div.landing-reference-composed__section-content:nth-of-type(2) > div.landing-reference-composed__items > div.landing-reference-composed__entry.landing-reference-composed__closing-entry > div.landing-reference-composed__closing-copy > p:nth-of-type(2)",
+          "widthPx": 767.21875,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "section.landing-reference-composed__section:nth-of-type(9) > div.landing-reference-composed__section-content:nth-of-type(2) > div.landing-reference-composed__items > div.landing-reference-composed__entry.landing-reference-composed__closing-entry > div.landing-reference-composed__closing-copy",
+          "widthPx": 767.21875,
+          "maxWidth": "767.232px",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(9) > div.landing-reference-composed__section-content:nth-of-type(2) > div.landing-reference-composed__items > div.landing-reference-composed__entry.landing-reference-composed__closing-entry",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(9) > div.landing-reference-composed__section-content:nth-of-type(2) > div.landing-reference-composed__items",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > section.landing-reference-composed__section:nth-of-type(9) > div.landing-reference-composed__section-content:nth-of-type(2)",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        }
+      ]
+    },
+    {
+      "detectorGeometry": {
+        "index": 6,
+        "top": 8860.41,
+        "left": 118,
+        "width": 604,
+        "height": 48
+      },
+      "matchScore": 0.003749999999854481,
+      "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > footer.landing-reference-composed__footer > p",
+      "tag": "p",
+      "text": "This page contains an affiliate link to WebCatalog. We may earn a commission if you purchase through it. The relationship does not change our evaluation questions or limitations.",
+      "textCharacters": 178,
+      "widthPx": 600,
+      "heightPx": 44,
+      "oneChPx": 7.984375,
+      "renderedWidthCh": 75.14677103718199,
+      "computed": {
+        "fontFamily": "\"Instrument Sans Variable\", ui-sans-serif, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "19.2px",
+        "letterSpacing": "normal",
+        "maxWidth": "600px"
+      },
+      "ancestors": [
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > footer.landing-reference-composed__footer > p",
+          "widthPx": 600,
+          "maxWidth": "600px",
+          "fontSize": "12px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame > footer.landing-reference-composed__footer",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "12px"
+        },
+        {
+          "selector": "main.landing-reference-composed > div.landing-reference-composed__frame",
+          "widthPx": 1200,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "main.landing-reference-composed",
+          "widthPx": 1440,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "",
+          "widthPx": 1440,
+          "maxWidth": "none",
+          "fontSize": "16px"
+        }
+      ]
+    }
+  ]
+}

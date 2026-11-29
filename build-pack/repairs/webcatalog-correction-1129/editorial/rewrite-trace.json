@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "ManualEditorialRewriteTraceV1",
+  "status": "ready_for_independent_review",
+  "createdAt": "2026-11-29T10:24:57.0717390Z",
+  "contextId": "/root/research_and_draft",
+  "modelFamily": "OpenAI Codex GPT-5.6",
+  "reasoningEffort": "medium",
+  "format": "landing",
+  "rewriteMode": "full_article",
+  "editorialRevision": "slopmonster-full-rewrite-v2:8bf609edfaeed844f1d03bb6b69f80dc21728c8b",
+  "candidatePath": "src/generated/landing-pages/how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+  "candidateEditorialFingerprint": "2318e7bac7cde1161ab6e16a934b231d915e1c313e1a3dd204bb146fa2f41477",
+  "readerVisibleWordCount": {
+    "counter": "src/lib/editorial/article-visible-word-count.ts",
+    "scope": "Reference-composed direct-review article body; excludes navigation, metadata, URLs, repeated buttons and boilerplate disclosure.",
+    "before": 2273,
+    "after": 2141,
+    "requiredRange": {"minimum": 1800, "maximum": 2300}
+  },
+  "artifacts": [
+    {
+      "role": "before",
+      "path": "build-pack/repairs/webcatalog-correction-1129/editorial/before.json",
+      "fileSha256": "afd5410a14b69d1b2ca7d06cb2c4d7f019c508d4781d74556bfc7704393e5680",
+      "editorialFingerprint": "50d5e405c42a6506acc47ad4c86be8d3ac1eba2c4518a15398b3fceb67028573"
+    },
+    {
+      "role": "purposeAndStructure",
+      "path": "build-pack/repairs/webcatalog-correction-1129/editorial/pass1-purpose-structure.json",
+      "fileSha256": "2caf90b5c047bcc64689907aa2e3c320feb0a03f8bdd6a8132969e96e58e4c60",
+      "editorialFingerprint": "072f201841859a460bac1722d14869dd4f12dccbcbfa353ba597be3a16909211"
+    },
+    {
+      "role": "meaningAndEvidence",
+      "path": "build-pack/repairs/webcatalog-correction-1129/editorial/pass2-meaning-evidence.json",
+      "fileSha256": "6b2b6ba41cbb637d95e0e18d5cb604dd41ba6c8b0e6cc775fef52f1ae52ce455",
+      "editorialFingerprint": "7a9d74f0bb94bfd061523ec932e84d2b9f6556a75887121547f3f239f4039ff5"
+    },
+    {
+      "role": "wordingAndRhythm",
+      "path": "build-pack/repairs/webcatalog-correction-1129/editorial/pass3-wording-rhythm.json",
+      "fileSha256": "29f1d451453e3ad4d59ed429e0fcff38093a486b15a31bdb0122a659f6153b60",
+      "editorialFingerprint": "2318e7bac7cde1161ab6e16a934b231d915e1c313e1a3dd204bb146fa2f41477"
+    }
+  ],
+  "passes": [
+    {
+      "name": "purposeAndStructure",
+      "contextId": "/root/research_and_draft",
+      "input": "build-pack/repairs/webcatalog-correction-1129/editorial/before.json",
+      "output": "build-pack/repairs/webcatalog-correction-1129/editorial/pass1-purpose-structure.json",
+      "changedEligiblePaths": 32,
+      "findings": [
+        "The opening answered the product question but repeated the same plan and browser verdict in two hero fields.",
+        "Product concepts, setup instructions and plan selection were accurate but scattered, forcing the reader to assemble the decision path.",
+        "Several section titles described editorial tasks rather than the buyer's next decision."
+      ],
+      "judgment": "Rewrote every eligible path. The revised order gives the fit verdict first, defines the three product layers, walks one bounded setup, then moves through limits, objections and the final vendor action. Array order and all protected fields remained unchanged during the prose pass."
+    },
+    {
+      "name": "meaningAndEvidence",
+      "contextId": "/root/research_and_draft",
+      "input": "build-pack/repairs/webcatalog-correction-1129/editorial/pass1-purpose-structure.json",
+      "output": "build-pack/repairs/webcatalog-correction-1129/editorial/pass2-meaning-evidence.json",
+      "changedEligiblePaths": 17,
+      "findings": [
+        "The plan recommendation needed the 29 November 2026 capture date and a direct instruction to recheck volatile commercial details.",
+        "Several setup sentences could be read as our observed behavior rather than a paraphrase of vendor documentation.",
+        "Notification controls and switching shortcuts needed an immediate no-testing qualification.",
+        "The browser alternative was a conditional editorial recommendation, not an independent comparison result."
+      ],
+      "judgment": "Added vendor attribution and evidence boundaries at the point of each material claim. Preserved exact plan limits, price conditions, operating-system caveats, affiliate disclosure and the browser alternative. The pass makes no hands-on, performance, security or notification-reliability claim."
+    },
+    {
+      "name": "wordingAndRhythm",
+      "contextId": "/root/research_and_draft",
+      "input": "build-pack/repairs/webcatalog-correction-1129/editorial/pass2-meaning-evidence.json",
+      "output": "build-pack/repairs/webcatalog-correction-1129/editorial/pass3-wording-rhythm.json",
+      "changedEligiblePaths": 18,
+      "findings": [
+        "Evidence qualifiers were correct but sometimes repeated the same boundary in adjacent sentences.",
+        "Several long sentences carried both a recommendation and its exception, weakening the verdict.",
+        "The closing verdict used more process language than the reader needed before the vendor action."
+      ],
+      "judgment": "Shortened repeated qualifications without removing them, split dense sentences, and kept the verdict conditional but decisive. The final copy retains the documentation-only boundary, source dates, plan distinctions, browser disqualifier and explicit affiliate destination."
+    }
+  ],
+  "protectedDraftRepair": {
+    "reason": "A combined system-requirements and browser-alternative proof exposed only the system-requirements link, and downstream source references pointed at that composite claim.",
+    "action": "Split the proof into two independently linked records; bound the browser alternative to source f5b4610c-f31b-4619-92b8-012f785ccf5f and claim a985ade0-6a15-42b8-a9a8-e9389c9152c2; corrected the browser and notification source-reference arrays in the baseline and every pass artifact.",
+    "verification": "All retained artifacts have identical object keys, array lengths and protected values after the repair. Source IDs in final proof blocks resolve to the validated ResearchEvidenceV2 source list."
+  },
+  "checker": {
+    "command": "python .agents/skills/eleanor-editorial/tools/deslop.py --text <editorialProse>",
+    "before": "1526 words of visible copy\n\n  rule-of-three rhythm:\n    replacement-character rule-of-three list (arrive, close and reopen the context,)\n    replacement-character rule-of-three list (cookies, sessions and browsing data separate,)\n    replacement-character rule-of-three list (window, badge and sound behavior,)\n\n  score 4/5  needs a cleanse",
+    "beforeExitCode": 1,
+    "after": "1319 words of visible copy\n\n\n  score 5/5  CLEAN",
+    "afterExitCode": 0
+  },
+  "research": {
+    "path": "build-pack/repairs/webcatalog-correction-1129/research/research-evidence.json",
+    "fileSha256": "413986b159c11e98b8693b683d5fa72b0fdbf48cf61afb45cb5c0707b6ad2f45",
+    "schema": "ResearchEvidenceV2",
+    "sourceCount": 8,
+    "claimCount": 10,
+    "snapshotHashesVerified": true,
+    "retrievalTimes": "Each source retains the actual per-file UTC retrieval timestamp reported by the capture command."
+  },
+  "semanticNotes": "The recommendation remains conditional: WebCatalog fits recurring multi-account work or repeatable project contexts; Basic is the proof-of-fit plan, Pro is the larger individual plan, Business is for shared spaces and administration, and browser profiles remain the preferred lower-change option for smaller jobs. No testing or customer experience was invented.",
+  "exceptions": [
+    "Proof summaries, limitations, questions, feature-support labels, disclosures, URLs, source bindings, metadata and presentation fields are protected from the Eleanor prose comparison and were not stylistically rewritten.",
+    "The protected source-binding repair was applied identically to the baseline and every pass before the candidate was frozen."
+  ],
+  "meaningPreserved": true,
+  "arrayOrderPreserved": true,
+  "independentReview": {
+    "completed": false,
+    "requiredNext": true,
+    "requiredContext": "A verified context distinct from /root/research_and_draft"
+  },
+  "finalFidelityReview": {
+    "completed": false,
+    "requiredAfterIndependentReview": true
+  }
+}

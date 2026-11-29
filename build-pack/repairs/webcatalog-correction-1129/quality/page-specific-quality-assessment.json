@@ -1,0 +1,51 @@
+{
+  "schema_version": "PageSpecificQualityAssessmentV1",
+  "reviewer_context": "/root/independent_editorial_design",
+  "assessed_at": "2026-11-29",
+  "artifact": "src/generated/landing-pages/how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+  "artifact_sha256": "ba812527a856c5677d1e4db0dbf7ed438faf9c6486417ba9dee3d649cd7ef2ea",
+  "research_evidence_sha256": "0d715cc28c3312a9a0c86f6bf5128a6142992d55e56b0c0c459535559e09472a",
+  "score_semantics": "Conservative page-specific evaluative judgments, not empirical percentages or gate-targeted values.",
+  "quality_scores": {
+    "evidence_score": 84,
+    "originality_score": 89,
+    "conversion_score": 84,
+    "compliance_score": 88,
+    "readability_score": 84,
+    "seo_safety_score": 89,
+    "overall_score": 86
+  },
+  "overall_calculation": "round((84+89+84+88+84+89)/6)=86",
+  "threshold_adjudication": {
+    "evidence_minimum": 70,
+    "evidence_supported": true,
+    "compliance_minimum": 80,
+    "compliance_supported": true
+  },
+  "observations": {
+    "source_count": 8,
+    "structured_claim_count": 10,
+    "proof_block_count": 7,
+    "limitation_count": 4,
+    "disclosure_placement": "above_first_cta",
+    "editorial_checker": "5/5 CLEAN",
+    "seo_after_metadata": "pass with zero blockers and one canonical warning",
+    "actual_duplicate_groups": 0,
+    "review_basis": "documentation-led; no hands-on, performance, security-assessment, or comparative benchmark claim"
+  },
+  "authority": [
+    {"heading": "Claim-Type Verification Rules", "stable_id": "D05-S-55abba19db2e"},
+    {"heading": "Ranking Independence", "stable_id": "D05-S-8b31a6de2a36"},
+    {"heading": "Disclosure", "stable_id": "D05-S-5f4ed2cdc87a"},
+    {"heading": "Conversion means informed progress", "stable_id": "D04-S-b993de145122"},
+    {"heading": "Editorial Quality Standard", "stable_id": "D07-S-761a1d533ac1"},
+    {"heading": "Content and editorial quality", "stable_id": "D10-S-574481d73201"},
+    {"heading": "Public Page Requirements", "stable_id": "D05-S-5151b43d272f"},
+    {"heading": "Responsive and Accessibility Standards", "stable_id": "D04-S-62f9ae869475"}
+  ],
+  "limits": [
+    "Does not establish affiliate-program authorization or link ownership.",
+    "Does not replace current destination, rel-attribute, runtime, accessibility, or design gates.",
+    "Any score mutation creates a changed artifact requiring a fresh editorial chain and matching receipt."
+  ]
+}

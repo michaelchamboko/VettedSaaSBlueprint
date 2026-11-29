@@ -14,6 +14,85 @@
   },
   "tasks": [
     {
+      "id": "MANUAL-WEBCATALOG-1129",
+      "title": "Correct and publish the WebCatalog desktop-workspaces guide",
+      "status": "in_progress",
+      "dependencies": [],
+      "risk": "high",
+      "risk_assessment": {
+        "blast_radius": 2,
+        "reversibility": 2,
+        "authority": 2,
+        "sensitive_data": 0,
+        "external_impact": 2
+      },
+      "source_changes": false,
+      "requirement_ids": [
+        "OWNER-2026-11-29-MANUAL-WEBCATALOG"
+      ],
+      "context_files": [
+        "planning.md",
+        "src/generated/landing-pages/how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+        "src/components/landing/ReferenceComposedReviewPage.tsx",
+        "src/app/landing-page-builders/[slug]/page.tsx",
+        "src/app/globals.css",
+        "src/lib/article-heroes.ts",
+        "src/lib/generated/landing-pages.ts"
+      ],
+      "validation": [
+        {
+          "name": "Focused WebCatalog renderer and metadata tests",
+          "tier": "task",
+          "kind": "command",
+          "location": "local",
+          "argv": [
+            "node",
+            "--import",
+            "tsx",
+            "--test",
+            "tests/reference-composed-renderer.test.ts",
+            "tests/review-source-metadata.test.ts",
+            "tests/landing-page-metadata.test.ts"
+          ],
+          "timeout_seconds": 300
+        },
+        {
+          "name": "Repository and public-site release gates",
+          "tier": "repository",
+          "kind": "command",
+          "location": "local",
+          "argv": [
+            "npm",
+            "run",
+            "verify:agent-workflow"
+          ],
+          "timeout_seconds": 300
+        }
+      ],
+      "evidence": [],
+      "evidence_refs": [
+        "build-pack/repairs/webcatalog-correction-1129/"
+      ],
+      "model_route": {
+        "worker": "codex-gpt-5.6-medium-owner-authorized",
+        "verifier": "independent-current-head-codex"
+      },
+      "context_packet": {
+        "retrieval": "targeted"
+      },
+      "operation_phase": "implementing",
+      "publication": {
+        "enabled": true,
+        "destinations": [
+          "github-pr",
+          "vercel"
+        ]
+      },
+      "extensions": {
+        "authority": "Explicit user directive for this manual page correction through verified publication; headless Playwright authorized; no automated article run or workflow-adapter change."
+      }
+    },
+    {
       "id": "IMPROVE-PUBLICATION-1126",
       "title": "Assess each new verified publication once",
       "status": "in_progress",

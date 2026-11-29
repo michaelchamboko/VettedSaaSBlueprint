@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "tool": "summarize-compliance-risks",
+  "input_mode": "draft",
+  "status": "fail",
+  "publish_readiness": "blocked",
+  "target_dir": "D:\\Backup 4 November 2026\\Antigravity Applications Created\\Vetted SaaS B - Content Strategy and Growth Strategy\\.worktrees\\webcatalog-correction-1129\\src\\generated\\landing-pages",
+  "target": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+  "report_only": false,
+  "scanned_count": 9,
+  "reason_codes": [
+    "claim_evidence_unresolved",
+    "fake_review_or_social_proof_risk",
+    "inflated_or_copied_scores",
+    "review_basis_overclaim",
+    "unsupported_sensitive_claim"
+  ],
+  "issue_arrays": {
+    "disclosure_issues": [],
+    "claim_issues": [
+      {
+        "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+        "input_path": "hero.risk_reversal",
+        "category": "claim_issues",
+        "severity": "blocker",
+        "reason_code": "fake_review_or_social_proof_risk",
+        "message": "hero.risk_reversal contains social_proof claim language requiring claim-level evidence.",
+        "required_fix": "Remove social-proof language or attach genuine, usage-allowed, claim-level proof.",
+        "evidence": {
+          "value": "Documentation boundary: we did not install or benchmark WebCatalog. The product behavior and plan details below come from WebCatalog's public documentation captured on 29 November 2026. Verify current plans, operating-system support and your organization's installation rules before changing a working setup.",
+          "matched_pattern": "(?:\\b[1-5](?:\\.\\d)?\\s*stars?\\b|ratings?|review counts?|reviews say|users love|trusted by|customers?|case stud(?:y|ies)|testimonial|happy users?|happy customers?)"
+        }
+      },
+      {
+        "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+        "input_path": "problem_solution.solution",
+        "category": "claim_issues",
+        "severity": "blocker",
+        "reason_code": "fake_review_or_social_proof_risk",
+        "message": "problem_solution.solution contains social_proof claim language requiring claim-level evidence.",
+        "required_fix": "Remove social-proof language or attach genuine, usage-allowed, claim-level proof.",
+        "evidence": {
+          "value": "Prove one context before migrating the rest. Add only its required services, give every account profile an unmistakable name, and group the necessary app-profile pairs in one space. Try the setup in normal work and after an interruption. Return to the browser if the active identity remains unclear or the added layer creates friction. Choose a plan only after the test shows how many apps, profiles and spaces you need and whether colleagues need a shared space.",
+          "matched_pattern": "(?:\\b[1-5](?:\\.\\d)?\\s*stars?\\b|ratings?|review counts?|reviews say|users love|trusted by|customers?|case stud(?:y|ies)|testimonial|happy users?|happy customers?)"
+        }
+      },
+      {
+        "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+        "input_path": "benefits.3.benefit_description",
+        "category": "claim_issues",
+        "severity": "blocker",
+        "reason_code": "unsupported_sensitive_claim",
+        "message": "benefits.3.benefit_description contains ranking_comparison claim language requiring claim-level evidence.",
+        "required_fix": "Remove ranking/comparison language or provide approved methodology and claim-level evidence.",
+        "evidence": {
+          "value": "The plan table captured on 29 November 2026 gave Basic two desktop apps, two profiles and one space. Pro removed all three limits. Business added shared spaces, team management and centralized billing. That top tier answers a collaboration requirement, not a desire for a higher tier. When colleagues do not need shared structure, it adds administration without solving a new problem. Recheck the current table before buying.",
+          "matched_pattern": "(?:#\\s*1|no\\.?\\s*1|number one|\\bbest\\b|\\btop\\b|\\bleading\\b|better than|beats\\b|outperform|superior|winner|alternative to|\\bvs\\.?\\b|versus|direct comparison)"
+        }
+      },
+      {
+        "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+        "input_path": "how_it_works.2.description",
+        "category": "claim_issues",
+        "severity": "blocker",
+        "reason_code": "review_basis_overclaim",
+        "message": "how_it_works.2.description contains review_basis claim language requiring claim-level evidence.",
+        "required_fix": "Rewrite review-basis language or attach an audited review-basis/evidence record.",
+        "evidence": {
+          "value": "Open Profiles, add a profile, name it plainly, launch an app with it and sign in. Repeat only for identities that must remain available. Vendor material describes click selection and a Cmd or Ctrl plus number shortcut for switching. We tested neither method. Before any consequential action, verify the active profile.",
+          "matched_pattern": "(?:independent|trusted|verified|tested|hands[-\\s]?on|recommended|evidence[-\\s]?backed|proven|our tests?|we tested|our experience|unbiased)"
+        }
+      },
+      {
+        "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+        "input_path": "limitations.0.limitation",
+        "category": "claim_issues",
+        "severity": "blocker",
+        "reason_code": "review_basis_overclaim",
+        "message": "limitations.0.limitation contains review_basis claim language requiring claim-level evidence.",
+        "required_fix": "Rewrite review-basis language or attach an audited review-basis/evidence record.",
+        "evidence": {
+          "value": "This review is based on documentation, not a hands-on test",
+          "matched_pattern": "(?:independent|trusted|verified|tested|hands[-\\s]?on|recommended|evidence[-\\s]?backed|proven|our tests?|we tested|our experience|unbiased)"
+        }
+      },
+      {
+        "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+        "input_path": "limitations.0.who_it_affects",
+        "category": "claim_issues",
+        "severity": "blocker",
+        "reason_code": "unsupported_sensitive_claim",
+        "message": "limitations.0.who_it_affects contains security_privacy claim language requiring claim-level evidence.",
+        "required_fix": "Remove security/privacy/compliance claims or attach current approved source evidence.",
+        "evidence": {
+          "value": "Anyone who needs measured performance, notification reliability or independent security assurance",
+          "matched_pattern": "(?:SOC\\s*2|ISO\\s*27001|GDPR|HIPAA|CCPA|\\bsecure\\b|security|privacy|encrypted|compliant|compliance|audit|SSO|data residency)"
+        }
+      },
+      {
+        "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+        "input_path": "limitations.2.mitigation",
+        "category": "claim_issues",
+        "severity": "blocker",
+        "reason_code": "unsupported_sensitive_claim",
+        "message": "limitations.2.mitigation contains security_privacy claim language requiring claim-level evidence.",
+        "required_fix": "Remove security/privacy/compliance claims or attach current approved source evidence.",
+        "evidence": {
+          "value": "The vendor's session-separation description is not a security assessment. Ask the responsible administrator to review installation, updates, extensions, local browsing data, password-manager behavior, link handling and offboarding. Shared spaces distribute structure rather than saved logins, but that does not settle whether the organization permits those accounts in a third-party desktop container.",
+          "matched_pattern": "(?:SOC\\s*2|ISO\\s*27001|GDPR|HIPAA|CCPA|\\bsecure\\b|security|privacy|encrypted|compliant|compliance|audit|SSO|data residency)"
+        }
+      },
+      {
+        "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+        "input_path": "cta_blocks.0.supporting_text",
+        "category": "claim_issues",
+        "severity": "blocker",
+        "reason_code": "review_basis_overclaim",
+        "message": "cta_blocks.0.supporting_text contains review_basis claim language requiring claim-level evidence.",
+        "required_fix": "Rewrite review-basis language or attach an audited review-basis/evidence record.",
+        "evidence": {
+          "value": "Verdict: test Basic when one service contains several active accounts or one project repeatedly spans several web apps. Pro suits an individual whose tested setup needs more than two apps, two profiles or one space. Business suits a team that needs shared spaces and administration. Keep the browser for a smaller task. Confirm current limits, prices, downloads and system support on the vendor site. A purchase through this affiliate link may earn us a commission. The documentation-only boundary and reasons to decline do not change.",
+          "matched_pattern": "(?:independent|trusted|verified|tested|hands[-\\s]?on|recommended|evidence[-\\s]?backed|proven|our tests?|we tested|our experience|unbiased)"
+        }
+      },
+      {
+        "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+        "input_path": "faq.1.answer",
+        "category": "claim_issues",
+        "severity": "blocker",
+        "reason_code": "review_basis_overclaim",
+        "message": "faq.1.answer contains review_basis claim language requiring claim-level evidence.",
+        "required_fix": "Rewrite review-basis language or attach an audited review-basis/evidence record.",
+        "evidence": {
+          "value": "On 29 November 2026, Basic listed two desktop apps, two profiles and one space. Pro removed those limits. Choose it when one person's tested setup exceeds Basic or needs a documented Pro-only control. Choose Business for shared spaces and team administration, not merely because several people use the same services. Check the current vendor table before purchase.",
+          "matched_pattern": "(?:independent|trusted|verified|tested|hands[-\\s]?on|recommended|evidence[-\\s]?backed|proven|our tests?|we tested|our experience|unbiased)"
+        }
+      },
+      {
+        "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+        "input_path": "faq.2.answer",
+        "category": "claim_issues",
+        "severity": "blocker",
+        "reason_code": "unsupported_sensitive_claim",
+        "message": "faq.2.answer contains security_privacy claim language requiring claim-level evidence.",
+        "required_fix": "Remove security/privacy/compliance claims or attach current approved source evidence.",
+        "evidence": {
+          "value": "This review cannot support that conclusion. We did not measure memory, processor load, battery use or startup time, and the cited pages cannot predict a particular workload. Compare the same apps and account count on your device after startup, during ordinary work and after reopening a context. Cleaner organization is not evidence of lower resource use.",
+          "matched_pattern": "(?:SOC\\s*2|ISO\\s*27001|GDPR|HIPAA|CCPA|\\bsecure\\b|security|privacy|encrypted|compliant|compliance|audit|SSO|data residency)"
+        }
+      }
+    ],
+    "evidence_issues": [
+      {
+        "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+        "input_path": "quality_scores.evidence_score",
+        "category": "evidence_issues",
+        "severity": "blocker",
+        "reason_code": "claim_evidence_unresolved",
+        "message": "Evidence score 0 is below the publication threshold.",
+        "required_fix": "Improve evidence or keep the page blocked.",
+        "evidence": {
+          "value": 0
+        }
+      },
+      {
+        "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+        "input_path": "quality_scores.compliance_score",
+        "category": "evidence_issues",
+        "severity": "blocker",
+        "reason_code": "inflated_or_copied_scores",
+        "message": "Compliance score 0 is below the publication threshold.",
+        "required_fix": "Resolve compliance blockers before publication readiness.",
+        "evidence": {
+          "value": 0
+        }
+      }
+    ],
+    "partnerstack_issues": [],
+    "destination_issues": [],
+    "artifact_qa_issues": [],
+    "renderer_static_issues": []
+  },
+  "duplicate_like_risk_groups": [],
+  "files": [
+    {
+      "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+      "status": "fail",
+      "reason_codes": [
+        "claim_evidence_unresolved",
+        "fake_review_or_social_proof_risk",
+        "inflated_or_copied_scores",
+        "review_basis_overclaim",
+        "unsupported_sensitive_claim"
+      ],
+      "blocker_count": 12,
+      "finding_count": 12
+    }
+  ],
+  "summary": {
+    "disclosure_issue_count": 0,
+    "claim_issue_count": 10,
+    "evidence_issue_count": 2,
+    "partnerstack_issue_count": 0,
+    "destination_issue_count": 0,
+    "artifact_qa_issue_count": 0,
+    "renderer_static_issue_count": 0,
+    "duplicate_like_group_count": 0,
+    "blocker_count": 12,
+    "finding_count": 12
+  }
+}

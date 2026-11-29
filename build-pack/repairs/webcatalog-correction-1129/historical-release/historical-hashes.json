@@ -1,0 +1,34 @@
+[
+  {
+    "path": "compliance-review.json",
+    "sha256": "5f95cb04fca4cf3df2cb23dabeaa8e2e9f0e6a57ef64b1171a7584c74fc41dd2"
+  },
+  {
+    "path": "conversion-review.json",
+    "sha256": "0f52839b947792db4544ec47cff5ac47a9921148f618547f4d7b0963630a9a62"
+  },
+  {
+    "path": "editorial-review.json",
+    "sha256": "abd14295aff29ee0291c833b6482400c4ad71124e869687cde2bf3ea8253b88b"
+  },
+  {
+    "path": "product-evidence.json",
+    "sha256": "fc2bcdaf11eb2eff61e2a17c17ee4e35986ac5822d7b8d932f0faf66cf7e863b"
+  },
+  {
+    "path": "quality.json",
+    "sha256": "5a1345c2de286d9fd2f8f91224231cd2dedea0746dddcd181b6b43c8d86a43b8"
+  },
+  {
+    "path": "release-receipt.json",
+    "sha256": "c3998031376945222a7698f58ea9278c38fd5c4f681a759ab91f83c81dfd0c48"
+  },
+  {
+    "path": "uniqueness-review.json",
+    "sha256": "66f22f4fefff4c801638ad98c25a5e5a5a37d2e2f09d1ee9288f1bbc89315af6"
+  },
+  {
+    "path": "visual-review.json",
+    "sha256": "082e7dd96c07924bfdc244bf4789e5dbeadf779d5294f108dff7e1137b28c90f"
+  }
+]

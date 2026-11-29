@@ -102,6 +102,7 @@ function uniquenessReport(scannedCount: number, scope = productionReportScope())
     semantic_pattern_groups: [],
     score_signature_groups: [],
     score_delta_groups: [],
+    score_delta_advisories: [],
     artifact_qa_issues: [],
     summary: {
       duplicate_group_count: 0,
@@ -110,6 +111,8 @@ function uniquenessReport(scannedCount: number, scope = productionReportScope())
       semantic_pattern_group_count: 0,
       score_signature_group_count: 0,
       score_delta_group_count: 0,
+      score_delta_advisory_count: 0,
+      warning_count: 0,
       artifact_issue_count: 0,
       finding_count: 0,
     },
@@ -287,6 +290,112 @@ test("Stage 2 gate rejects scanner reports with inconsistent summaries", async (
     assert.notEqual(result.status, 0);
     assert.match(result.stdout, /scanner report validation failed/i);
     assert.match(result.stdout, /summary/i);
+  } finally {
+    await rm(reportDir, { recursive: true, force: true });
+  }
+});
+
+test("Stage 2 gate accepts score-proximity advisories but rejects malformed advisory counts", async () => {
+  const reportDir = await mkdtemp(path.join(os.tmpdir(), "stage2-reports-"));
+  try {
+    const scope = draftReportScope(reportDir);
+    await writePassingReports(reportDir, scope);
+    const advisory = uniquenessReport(scope.count, scope);
+    const validAdvisory = {
+      type: "score_delta_advisory",
+      reason_code: "score_proximity_requires_rationale",
+      files: ["alpha.json", "bravo.json"],
+      threshold: 5,
+      max_delta: 5,
+      avg_delta: 5,
+      pairs: [{
+        files: ["alpha.json", "bravo.json"],
+        max_delta: 5,
+        avg_delta: 5,
+        deltas: {
+          evidence_score: 5,
+          originality_score: 5,
+          conversion_score: 5,
+          compliance_score: 5,
+          readability_score: 5,
+          seo_safety_score: 5,
+          overall_score: 5,
+        },
+        reason_code: "score_proximity_requires_rationale",
+      }],
+    };
+    advisory.score_delta_advisories.push(validAdvisory as never);
+    advisory.summary.score_delta_advisory_count = 1;
+    advisory.summary.warning_count = 1;
+    await writeReport(reportDir, "uniqueness", advisory);
+    await writeQualitySummary(reportDir, "draft", scope);
+
+    const accepted = runGate(reportDir, draftGateArgs(scope));
+    assert.equal(accepted.status, 0, accepted.stderr || accepted.stdout);
+
+    advisory.summary.score_delta_advisory_count = 0;
+    await writeReport(reportDir, "uniqueness", advisory);
+    const rejected = runGate(reportDir, draftGateArgs(scope));
+    assert.notEqual(rejected.status, 0);
+    assert.match(rejected.stdout, /scanner report validation failed/i);
+    assert.match(rejected.stdout, /score_delta_advisory_count/i);
+
+    advisory.summary.score_delta_advisory_count = 1;
+    advisory.score_delta_advisories[0] = { files: ["alpha.json", "bravo.json"] } as never;
+    await writeReport(reportDir, "uniqueness", advisory);
+    const malformed = runGate(reportDir, draftGateArgs(scope));
+    assert.notEqual(malformed.status, 0);
+    assert.match(malformed.stdout, /score_delta_advisories\[0\]/i);
+
+    const missingDeltas = structuredClone(validAdvisory);
+    missingDeltas.pairs[0].deltas = {} as typeof missingDeltas.pairs[0]["deltas"];
+    advisory.score_delta_advisories = [missingDeltas as never];
+    await writeReport(reportDir, "uniqueness", advisory);
+    const missing = runGate(reportDir, draftGateArgs(scope));
+    assert.notEqual(missing.status, 0);
+    assert.match(missing.stdout, /exactly the seven finite score deltas/i);
+
+    const extraDeltas = structuredClone(validAdvisory);
+    (extraDeltas.pairs[0].deltas as Record<string, number>).bonus_score = 1;
+    advisory.score_delta_advisories = [extraDeltas as never];
+    await writeReport(reportDir, "uniqueness", advisory);
+    const extra = runGate(reportDir, draftGateArgs(scope));
+    assert.notEqual(extra.status, 0);
+    assert.match(extra.stdout, /exactly the seven finite score deltas/i);
+
+    const mismatchedFiles = structuredClone(validAdvisory);
+    mismatchedFiles.pairs[0].files = ["alpha.json", "charlie.json"];
+    advisory.score_delta_advisories = [mismatchedFiles as never];
+    await writeReport(reportDir, "uniqueness", advisory);
+    const mismatched = runGate(reportDir, draftGateArgs(scope));
+    assert.notEqual(mismatched.status, 0);
+    assert.match(mismatched.stdout, /must belong to the advisory group|must equal the union/i);
+
+    (advisory as unknown as { score_delta_advisories: unknown }).score_delta_advisories = {};
+    await writeReport(reportDir, "uniqueness", advisory);
+    const nonArray = runGate(reportDir, draftGateArgs(scope));
+    assert.notEqual(nonArray.status, 0);
+    assert.match(nonArray.stdout, /score_delta_advisories must be an array/i);
+  } finally {
+    await rm(reportDir, { recursive: true, force: true });
+  }
+});
+
+test("Stage 2 gate rejects a hard score-signature report even when its status claims pass", async () => {
+  const reportDir = await mkdtemp(path.join(os.tmpdir(), "stage2-reports-"));
+  try {
+    const scope = draftReportScope(reportDir);
+    await writePassingReports(reportDir, scope);
+    const hard = uniquenessReport(scope.count, scope);
+    hard.score_signature_groups.push({ files: ["alpha.json", "bravo.json"] } as never);
+    hard.summary.score_signature_group_count = 1;
+    hard.summary.finding_count = 1;
+    await writeReport(reportDir, "uniqueness", hard);
+    await writeQualitySummary(reportDir, "draft", scope);
+
+    const result = runGate(reportDir, draftGateArgs(scope));
+    assert.notEqual(result.status, 0);
+    assert.match(result.stdout, /pass status cannot include uniqueness findings/i);
   } finally {
     await rm(reportDir, { recursive: true, force: true });
   }

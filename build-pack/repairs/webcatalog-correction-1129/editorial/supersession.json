@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "EditorialSupersessionV1",
+  "createdAt": "2026-11-29T10:28:16.3342670Z",
+  "contextId": "/root/research_and_draft",
+  "status": "superseded_invalid_ordered_execution",
+  "supersededArtifacts": [
+    "build-pack/repairs/webcatalog-correction-1129/editorial/before.json",
+    "build-pack/repairs/webcatalog-correction-1129/editorial/pass1-purpose-structure.json",
+    "build-pack/repairs/webcatalog-correction-1129/editorial/pass2-meaning-evidence.json",
+    "build-pack/repairs/webcatalog-correction-1129/editorial/pass3-wording-rhythm.json",
+    "build-pack/repairs/webcatalog-correction-1129/editorial/rewrite-trace.json"
+  ],
+  "reason": "The prose rewrites were performed in sequence, but a later protected source-binding correction was applied retroactively to the stored before, pass-one and pass-two artifacts. Those edited files no longer preserve the exact bytes that entered and left each original pass.",
+  "invalidClaims": [
+    "The superseded artifacts do not prove an immutable ordered input/output chain.",
+    "The file hashes in the superseded trace describe the normalized artifacts, not the originally executed pass bytes."
+  ],
+  "preservedFacts": [
+    "The candidate reached a valid PageBlueprint shape.",
+    "The research record and raw source snapshots remain separately verifiable.",
+    "The superseded prose remains useful only as evidence-backed drafting input for a fresh revision."
+  ],
+  "requiredRemedy": "Freeze a corrected revision-two before artifact after factual and protected-field review, then execute and retain three new sequential full-article passes without modifying any stored pass artifact afterward."
+}

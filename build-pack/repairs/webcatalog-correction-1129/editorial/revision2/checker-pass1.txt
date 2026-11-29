@@ -1,0 +1,8 @@
+command: python .agents/skills/eleanor-editorial/tools/deslop.py --text <editorialProse(pass1-purpose-structure.json)>
+exit: 1
+1323 words of visible copy
+
+  punctuation cadence:
+    - semicolon-heavy for web copy  (8 found)
+
+  score 4/5  needs a cleanse

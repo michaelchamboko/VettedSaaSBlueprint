@@ -1,0 +1,10 @@
+{
+  "schema_version": "ConversionReviewCandidateV1",
+  "candidate_status": "draft_specialist_assessment_not_gate_result",
+  "artifact_sha256": "3e7d3508fabb9211a24c8c5830ce6b6859b7d9a43ba0b9e7bbb0a271ba378916",
+  "publish_readiness": "blocked_pending_final_schema_review",
+  "hero_findings": ["The H1 names the how-to outcome; the concise subheadline frames account separation, grouped client apps and plan fit.", "The answer snippet gives the apps/profiles/spaces model and documentation-only boundary."],
+  "cta_findings": ["The CTA uses the destination-honest label Visit WebCatalog and preserves the exact allowlisted affiliate URL.", "The closing gives explicit Basic, Pro, Business and browser conditions without promising an outcome."],
+  "trust_findings": ["The page discloses affiliate compensation, supplies linked vendor evidence, names Linux and IT limits, and recommends buyer-run checks."],
+  "remaining_gate": "A schema-valid conversion review must be issued for this exact artifact after uniqueness, compliance, final preview and design-trace prerequisites are complete."
+}

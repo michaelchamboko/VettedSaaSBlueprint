@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "ArticleHeroPublicationV1",
+  "format": "direct-review",
+  "slug": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces",
+  "artifactFingerprint": "ea42a10f797fcd04cdd51829f59f8d33fb1f322218756ece46450403f6f08656",
+  "rendererFingerprint": "ea42a10f797fcd04cdd51829f59f8d33fb1f322218756ece46450403f6f08656",
+  "asset": {
+    "filePath": "public/images/direct-review-how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces-hero.webp",
+    "publicPath": "/images/direct-review-how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces-hero.webp",
+    "sha256": "66685a4c69ad61bcbd38153bc652bb5b0148698366bc4f64c687fb167ed88ff6",
+    "width": 1600,
+    "height": 900,
+    "alt": "Conceptual illustration of app tiles grouped into two workspaces, each paired with separate geometric account markers."
+  }
+}

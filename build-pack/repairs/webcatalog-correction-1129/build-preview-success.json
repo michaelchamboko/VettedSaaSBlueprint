@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "command": "npm run build",
+  "status": "pass",
+  "exit_code": 0,
+  "next_version": "16.4.5",
+  "compiled_in_seconds": 21.2,
+  "typescript_seconds": 24.1,
+  "static_pages_generated": 138,
+  "static_pages_expected": 138,
+  "static_generation_seconds": 3.6,
+  "publication_state": "preview_only_target_excluded",
+  "target_slug": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces",
+  "target_preview_route_retained": true,
+  "completed_at": "2026-11-29T13:47:39.8264666+02:00"
+}

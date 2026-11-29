@@ -1,0 +1,2008 @@
+{
+  "schemaVersion": "WebCatalogConfirmationMetricsV1",
+  "capturedAt": "2026-11-29T10:58:58.419Z",
+  "target": "http://localhost:3001/landing-page-previews/how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces",
+  "results": [
+    {
+      "profile": {
+        "name": "1440x900",
+        "width": 1440,
+        "height": 900
+      },
+      "status": 200,
+      "firstScreen": {
+        "scope": {
+          "text": "Documentation review checked 2026-11-29. No hands-on performance or security testing.",
+          "rect": {
+            "x": 120,
+            "y": 539,
+            "width": 440,
+            "height": 39,
+            "top": 539,
+            "right": 560,
+            "bottom": 578,
+            "left": 120
+          },
+          "visibleInInitialViewport": true,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "disclosure": {
+          "text": "Paid-link note: We may earn a commission if you purchase through this link.",
+          "rect": {
+            "x": 120,
+            "y": 588,
+            "width": 440,
+            "height": 18,
+            "top": 588,
+            "right": 560,
+            "bottom": 606,
+            "left": 120
+          },
+          "visibleInInitialViewport": true,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "cta": {
+          "text": "Visit WebCatalogVendor site↗",
+          "rect": {
+            "x": 120,
+            "y": 616,
+            "width": 400,
+            "height": 76,
+            "top": 616,
+            "right": 520,
+            "bottom": 692,
+            "left": 120
+          },
+          "visibleInInitialViewport": true,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        "allThreeFullyVisible": true
+      },
+      "image": {
+        "text": "",
+        "rect": {
+          "x": 773.5515747070312,
+          "y": 108.67942810058594,
+          "width": 545.6937866210938,
+          "height": 306.9478759765625,
+          "top": 108.67942810058594,
+          "right": 1319.245361328125,
+          "bottom": 415.62730407714844,
+          "left": 773.5515747070312
+        },
+        "visibleInInitialViewport": true,
+        "display": "block",
+        "visibility": "visible",
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "objectFit": "contain",
+        "objectPosition": "50% 50%",
+        "aspectRatio": "16 / 9"
+      },
+      "closing": {
+        "timelineCount": 1,
+        "heading": null,
+        "headingWords": 0
+      },
+      "targets": [
+        {
+          "tag": "a",
+          "text": "VettedSaaSBlueprint",
+          "rect": {
+            "x": 120,
+            "y": 13.5,
+            "width": 113.90625,
+            "height": 44,
+            "top": 13.5,
+            "right": 233.90625,
+            "bottom": 57.5,
+            "left": 120
+          },
+          "visibleInInitialViewport": true,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Disclosure",
+          "rect": {
+            "x": 1262.03125,
+            "y": 13.5,
+            "width": 57.96875,
+            "height": 44,
+            "top": 13.5,
+            "right": 1320,
+            "bottom": 57.5,
+            "left": 1262.03125
+          },
+          "visibleInInitialViewport": true,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Reviews",
+          "rect": {
+            "x": 120,
+            "y": 108.18569946289062,
+            "width": 46.40625,
+            "height": 18,
+            "top": 108.18569946289062,
+            "right": 166.40625,
+            "bottom": 126.18569946289062,
+            "left": 120
+          },
+          "visibleInInitialViewport": true,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Visit WebCatalogVendor site↗",
+          "rect": {
+            "x": 120,
+            "y": 616,
+            "width": 400,
+            "height": 76,
+            "top": 616,
+            "right": 520,
+            "bottom": 692,
+            "left": 120
+          },
+          "visibleInInitialViewport": true,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 145,
+            "y": 4133.671875,
+            "width": 350.328125,
+            "height": 24,
+            "top": 4133.671875,
+            "right": 495.328125,
+            "bottom": 4157.671875,
+            "left": 145
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 544.328125,
+            "y": 4127.265625,
+            "width": 350.328125,
+            "height": 30.40625,
+            "top": 4127.265625,
+            "right": 894.65625,
+            "bottom": 4157.671875,
+            "left": 544.328125
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 943.65625,
+            "y": 4133.671875,
+            "width": 350.34375,
+            "height": 24,
+            "top": 4133.671875,
+            "right": 1294,
+            "bottom": 4157.671875,
+            "left": 943.65625
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 145,
+            "y": 4475.21875,
+            "width": 350.328125,
+            "height": 24,
+            "top": 4475.21875,
+            "right": 495.328125,
+            "bottom": 4499.21875,
+            "left": 145
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 544.328125,
+            "y": 4468.8125,
+            "width": 350.328125,
+            "height": 30.40625,
+            "top": 4468.8125,
+            "right": 894.65625,
+            "bottom": 4499.21875,
+            "left": 544.328125
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 943.65625,
+            "y": 4468.8125,
+            "width": 350.34375,
+            "height": 30.40625,
+            "top": 4468.8125,
+            "right": 1294,
+            "bottom": 4499.21875,
+            "left": 943.65625
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 145,
+            "y": 4816.765625,
+            "width": 350.328125,
+            "height": 24,
+            "top": 4816.765625,
+            "right": 495.328125,
+            "bottom": 4840.765625,
+            "left": 145
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "What would make WebCatalog a poor fit?+",
+          "rect": {
+            "x": 120,
+            "y": 7397.40625,
+            "width": 1200,
+            "height": 33,
+            "top": 7397.40625,
+            "right": 1320,
+            "bottom": 7430.40625,
+            "left": 120
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "Will WebCatalog fix noisy or missing notifications?+",
+          "rect": {
+            "x": 120,
+            "y": 7479.40625,
+            "width": 1200,
+            "height": 33,
+            "top": 7479.40625,
+            "right": 1320,
+            "bottom": 7512.40625,
+            "left": 120
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "Should I use WebCatalog or keep browser profiles?+",
+          "rect": {
+            "x": 120,
+            "y": 7862.03125,
+            "width": 1200,
+            "height": 33,
+            "top": 7862.03125,
+            "right": 1320,
+            "bottom": 7895.03125,
+            "left": 120
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "Which plan should I choose?+",
+          "rect": {
+            "x": 120,
+            "y": 7944.03125,
+            "width": 1200,
+            "height": 33,
+            "top": 7944.03125,
+            "right": 1320,
+            "bottom": 7977.03125,
+            "left": 120
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "Will WebCatalog use less memory than my browser?+",
+          "rect": {
+            "x": 120,
+            "y": 8026.03125,
+            "width": 1200,
+            "height": 33,
+            "top": 8026.03125,
+            "right": 1320,
+            "bottom": 8059.03125,
+            "left": 120
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Visit WebCatalogVendor site↗",
+          "rect": {
+            "x": 120,
+            "y": 8640.40625,
+            "width": 400,
+            "height": 76,
+            "top": 8640.40625,
+            "right": 520,
+            "bottom": 8716.40625,
+            "left": 120
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Affiliate disclosure",
+          "rect": {
+            "x": 808,
+            "y": 8862.40625,
+            "width": 101.125,
+            "height": 44,
+            "top": 8862.40625,
+            "right": 909.125,
+            "bottom": 8906.40625,
+            "left": 808
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Editorial policy",
+          "rect": {
+            "x": 933.125,
+            "y": 8862.40625,
+            "width": 80.09375,
+            "height": 44,
+            "top": 8862.40625,
+            "right": 1013.21875,
+            "bottom": 8906.40625,
+            "left": 933.125
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Privacy",
+          "rect": {
+            "x": 1037.21875,
+            "y": 8862.40625,
+            "width": 40.046875,
+            "height": 44,
+            "top": 8862.40625,
+            "right": 1077.265625,
+            "bottom": 8906.40625,
+            "left": 1037.21875
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Terms",
+          "rect": {
+            "x": 1101.265625,
+            "y": 8862.40625,
+            "width": 34.5,
+            "height": 44,
+            "top": 8862.40625,
+            "right": 1135.765625,
+            "bottom": 8906.40625,
+            "left": 1101.265625
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Contact",
+          "rect": {
+            "x": 1159.765625,
+            "y": 8862.40625,
+            "width": 44.703125,
+            "height": 44,
+            "top": 8862.40625,
+            "right": 1204.46875,
+            "bottom": 8906.40625,
+            "left": 1159.765625
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        }
+      ],
+      "targetsBelow44": [
+        {
+          "tag": "a",
+          "text": "Reviews",
+          "rect": {
+            "x": 120,
+            "y": 108.18569946289062,
+            "width": 46.40625,
+            "height": 18,
+            "top": 108.18569946289062,
+            "right": 166.40625,
+            "bottom": 126.18569946289062,
+            "left": 120
+          },
+          "visibleInInitialViewport": true,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 145,
+            "y": 4133.671875,
+            "width": 350.328125,
+            "height": 24,
+            "top": 4133.671875,
+            "right": 495.328125,
+            "bottom": 4157.671875,
+            "left": 145
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 544.328125,
+            "y": 4127.265625,
+            "width": 350.328125,
+            "height": 30.40625,
+            "top": 4127.265625,
+            "right": 894.65625,
+            "bottom": 4157.671875,
+            "left": 544.328125
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 943.65625,
+            "y": 4133.671875,
+            "width": 350.34375,
+            "height": 24,
+            "top": 4133.671875,
+            "right": 1294,
+            "bottom": 4157.671875,
+            "left": 943.65625
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 145,
+            "y": 4475.21875,
+            "width": 350.328125,
+            "height": 24,
+            "top": 4475.21875,
+            "right": 495.328125,
+            "bottom": 4499.21875,
+            "left": 145
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 544.328125,
+            "y": 4468.8125,
+            "width": 350.328125,
+            "height": 30.40625,
+            "top": 4468.8125,
+            "right": 894.65625,
+            "bottom": 4499.21875,
+            "left": 544.328125
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 943.65625,
+            "y": 4468.8125,
+            "width": 350.34375,
+            "height": 30.40625,
+            "top": 4468.8125,
+            "right": 1294,
+            "bottom": 4499.21875,
+            "left": 943.65625
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 145,
+            "y": 4816.765625,
+            "width": 350.328125,
+            "height": 24,
+            "top": 4816.765625,
+            "right": 495.328125,
+            "bottom": 4840.765625,
+            "left": 145
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "What would make WebCatalog a poor fit?+",
+          "rect": {
+            "x": 120,
+            "y": 7397.40625,
+            "width": 1200,
+            "height": 33,
+            "top": 7397.40625,
+            "right": 1320,
+            "bottom": 7430.40625,
+            "left": 120
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "Will WebCatalog fix noisy or missing notifications?+",
+          "rect": {
+            "x": 120,
+            "y": 7479.40625,
+            "width": 1200,
+            "height": 33,
+            "top": 7479.40625,
+            "right": 1320,
+            "bottom": 7512.40625,
+            "left": 120
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "Should I use WebCatalog or keep browser profiles?+",
+          "rect": {
+            "x": 120,
+            "y": 7862.03125,
+            "width": 1200,
+            "height": 33,
+            "top": 7862.03125,
+            "right": 1320,
+            "bottom": 7895.03125,
+            "left": 120
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "Which plan should I choose?+",
+          "rect": {
+            "x": 120,
+            "y": 7944.03125,
+            "width": 1200,
+            "height": 33,
+            "top": 7944.03125,
+            "right": 1320,
+            "bottom": 7977.03125,
+            "left": 120
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "Will WebCatalog use less memory than my browser?+",
+          "rect": {
+            "x": 120,
+            "y": 8026.03125,
+            "width": 1200,
+            "height": 33,
+            "top": 8026.03125,
+            "right": 1320,
+            "bottom": 8059.03125,
+            "left": 120
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Privacy",
+          "rect": {
+            "x": 1037.21875,
+            "y": 8862.40625,
+            "width": 40.046875,
+            "height": 44,
+            "top": 8862.40625,
+            "right": 1077.265625,
+            "bottom": 8906.40625,
+            "left": 1037.21875
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Terms",
+          "rect": {
+            "x": 1101.265625,
+            "y": 8862.40625,
+            "width": 34.5,
+            "height": 44,
+            "top": 8862.40625,
+            "right": 1135.765625,
+            "bottom": 8906.40625,
+            "left": 1101.265625
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        }
+      ]
+    },
+    {
+      "profile": {
+        "name": "390x844",
+        "width": 390,
+        "height": 844
+      },
+      "status": 200,
+      "firstScreen": {
+        "scope": {
+          "text": "Documentation review checked 2026-11-29. No hands-on performance or security testing.",
+          "rect": {
+            "x": 16,
+            "y": 478.421875,
+            "width": 358,
+            "height": 36,
+            "top": 478.421875,
+            "right": 374,
+            "bottom": 514.421875,
+            "left": 16
+          },
+          "visibleInInitialViewport": true,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "disclosure": {
+          "text": "Paid-link note: We may earn a commission if you purchase through this link.",
+          "rect": {
+            "x": 16,
+            "y": 524.421875,
+            "width": 358,
+            "height": 36,
+            "top": 524.421875,
+            "right": 374,
+            "bottom": 560.421875,
+            "left": 16
+          },
+          "visibleInInitialViewport": true,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "cta": {
+          "text": "Visit WebCatalogVendor site↗",
+          "rect": {
+            "x": 16,
+            "y": 570.421875,
+            "width": 358,
+            "height": 76,
+            "top": 570.421875,
+            "right": 374,
+            "bottom": 646.421875,
+            "left": 16
+          },
+          "visibleInInitialViewport": true,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        "allThreeFullyVisible": true
+      },
+      "image": {
+        "text": "",
+        "rect": {
+          "x": 16.839797973632812,
+          "y": 671.1970825195312,
+          "width": 356.3204345703125,
+          "height": 200.43023681640625,
+          "top": 671.1970825195312,
+          "right": 373.1602325439453,
+          "bottom": 871.6273193359375,
+          "left": 16.839797973632812
+        },
+        "visibleInInitialViewport": false,
+        "display": "block",
+        "visibility": "visible",
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "objectFit": "contain",
+        "objectPosition": "50% 50%",
+        "aspectRatio": "16 / 9"
+      },
+      "closing": {
+        "timelineCount": 1,
+        "heading": null,
+        "headingWords": 0
+      },
+      "targets": [
+        {
+          "tag": "a",
+          "text": "VettedSaaSBlueprint",
+          "rect": {
+            "x": 16,
+            "y": 13.5,
+            "width": 113.90625,
+            "height": 44,
+            "top": 13.5,
+            "right": 129.90625,
+            "bottom": 57.5,
+            "left": 16
+          },
+          "visibleInInitialViewport": true,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Disclosure",
+          "rect": {
+            "x": 316.03125,
+            "y": 13.5,
+            "width": 57.96875,
+            "height": 44,
+            "top": 13.5,
+            "right": 374,
+            "bottom": 57.5,
+            "left": 316.03125
+          },
+          "visibleInInitialViewport": true,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Reviews",
+          "rect": {
+            "x": 16,
+            "y": 96.18569946289062,
+            "width": 46.40625,
+            "height": 18,
+            "top": 96.18569946289062,
+            "right": 62.40625,
+            "bottom": 114.18569946289062,
+            "left": 16
+          },
+          "visibleInInitialViewport": true,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Visit WebCatalogVendor site↗",
+          "rect": {
+            "x": 16,
+            "y": 570.421875,
+            "width": 358,
+            "height": 76,
+            "top": 570.421875,
+            "right": 374,
+            "bottom": 646.421875,
+            "left": 16
+          },
+          "visibleInInitialViewport": true,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 41,
+            "y": 5051.4375,
+            "width": 307,
+            "height": 24,
+            "top": 5051.4375,
+            "right": 348,
+            "bottom": 5075.4375,
+            "left": 41
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 41,
+            "y": 5392.984375,
+            "width": 307,
+            "height": 24,
+            "top": 5392.984375,
+            "right": 348,
+            "bottom": 5416.984375,
+            "left": 41
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 41,
+            "y": 5760.125,
+            "width": 307,
+            "height": 24,
+            "top": 5760.125,
+            "right": 348,
+            "bottom": 5784.125,
+            "left": 41
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 41,
+            "y": 6127.265625,
+            "width": 307,
+            "height": 24,
+            "top": 6127.265625,
+            "right": 348,
+            "bottom": 6151.265625,
+            "left": 41
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 41,
+            "y": 6468.8125,
+            "width": 307,
+            "height": 24,
+            "top": 6468.8125,
+            "right": 348,
+            "bottom": 6492.8125,
+            "left": 41
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 41,
+            "y": 6810.359375,
+            "width": 307,
+            "height": 24,
+            "top": 6810.359375,
+            "right": 348,
+            "bottom": 6834.359375,
+            "left": 41
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 41,
+            "y": 7177.5,
+            "width": 307,
+            "height": 24,
+            "top": 7177.5,
+            "right": 348,
+            "bottom": 7201.5,
+            "left": 41
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "What would make WebCatalog a poor fit?+",
+          "rect": {
+            "x": 16,
+            "y": 11655.09375,
+            "width": 358,
+            "height": 66,
+            "top": 11655.09375,
+            "right": 374,
+            "bottom": 11721.09375,
+            "left": 16
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "Will WebCatalog fix noisy or missing notifications?+",
+          "rect": {
+            "x": 16,
+            "y": 11770.09375,
+            "width": 358,
+            "height": 66,
+            "top": 11770.09375,
+            "right": 374,
+            "bottom": 11836.09375,
+            "left": 16
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "Should I use WebCatalog or keep browser profiles?+",
+          "rect": {
+            "x": 16,
+            "y": 12102.453125,
+            "width": 358,
+            "height": 66,
+            "top": 12102.453125,
+            "right": 374,
+            "bottom": 12168.453125,
+            "left": 16
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "Which plan should I choose?+",
+          "rect": {
+            "x": 16,
+            "y": 12217.453125,
+            "width": 358,
+            "height": 33,
+            "top": 12217.453125,
+            "right": 374,
+            "bottom": 12250.453125,
+            "left": 16
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "Will WebCatalog use less memory than my browser?+",
+          "rect": {
+            "x": 16,
+            "y": 12299.453125,
+            "width": 358,
+            "height": 66,
+            "top": 12299.453125,
+            "right": 374,
+            "bottom": 12365.453125,
+            "left": 16
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Visit WebCatalogVendor site↗",
+          "rect": {
+            "x": 16,
+            "y": 13038.71875,
+            "width": 358,
+            "height": 76,
+            "top": 13038.71875,
+            "right": 374,
+            "bottom": 13114.71875,
+            "left": 16
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Affiliate disclosure",
+          "rect": {
+            "x": 16,
+            "y": 13310.28125,
+            "width": 101.125,
+            "height": 44,
+            "top": 13310.28125,
+            "right": 117.125,
+            "bottom": 13354.28125,
+            "left": 16
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Editorial policy",
+          "rect": {
+            "x": 141.125,
+            "y": 13310.28125,
+            "width": 80.09375,
+            "height": 44,
+            "top": 13310.28125,
+            "right": 221.21875,
+            "bottom": 13354.28125,
+            "left": 141.125
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Privacy",
+          "rect": {
+            "x": 245.21875,
+            "y": 13310.28125,
+            "width": 40.046875,
+            "height": 44,
+            "top": 13310.28125,
+            "right": 285.265625,
+            "bottom": 13354.28125,
+            "left": 245.21875
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Terms",
+          "rect": {
+            "x": 309.265625,
+            "y": 13310.28125,
+            "width": 34.5,
+            "height": 44,
+            "top": 13310.28125,
+            "right": 343.765625,
+            "bottom": 13354.28125,
+            "left": 309.265625
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Contact",
+          "rect": {
+            "x": 16,
+            "y": 13362.28125,
+            "width": 44.703125,
+            "height": 44,
+            "top": 13362.28125,
+            "right": 60.703125,
+            "bottom": 13406.28125,
+            "left": 16
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        }
+      ],
+      "targetsBelow44": [
+        {
+          "tag": "a",
+          "text": "Reviews",
+          "rect": {
+            "x": 16,
+            "y": 96.18569946289062,
+            "width": 46.40625,
+            "height": 18,
+            "top": 96.18569946289062,
+            "right": 62.40625,
+            "bottom": 114.18569946289062,
+            "left": 16
+          },
+          "visibleInInitialViewport": true,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 41,
+            "y": 5051.4375,
+            "width": 307,
+            "height": 24,
+            "top": 5051.4375,
+            "right": 348,
+            "bottom": 5075.4375,
+            "left": 41
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 41,
+            "y": 5392.984375,
+            "width": 307,
+            "height": 24,
+            "top": 5392.984375,
+            "right": 348,
+            "bottom": 5416.984375,
+            "left": 41
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 41,
+            "y": 5760.125,
+            "width": 307,
+            "height": 24,
+            "top": 5760.125,
+            "right": 348,
+            "bottom": 5784.125,
+            "left": 41
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 41,
+            "y": 6127.265625,
+            "width": 307,
+            "height": 24,
+            "top": 6127.265625,
+            "right": 348,
+            "bottom": 6151.265625,
+            "left": 41
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 41,
+            "y": 6468.8125,
+            "width": 307,
+            "height": 24,
+            "top": 6468.8125,
+            "right": 348,
+            "bottom": 6492.8125,
+            "left": 41
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 41,
+            "y": 6810.359375,
+            "width": 307,
+            "height": 24,
+            "top": 6810.359375,
+            "right": 348,
+            "bottom": 6834.359375,
+            "left": 41
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 41,
+            "y": 7177.5,
+            "width": 307,
+            "height": 24,
+            "top": 7177.5,
+            "right": 348,
+            "bottom": 7201.5,
+            "left": 41
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "Which plan should I choose?+",
+          "rect": {
+            "x": 16,
+            "y": 12217.453125,
+            "width": 358,
+            "height": 33,
+            "top": 12217.453125,
+            "right": 374,
+            "bottom": 12250.453125,
+            "left": 16
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Privacy",
+          "rect": {
+            "x": 245.21875,
+            "y": 13310.28125,
+            "width": 40.046875,
+            "height": 44,
+            "top": 13310.28125,
+            "right": 285.265625,
+            "bottom": 13354.28125,
+            "left": 245.21875
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Terms",
+          "rect": {
+            "x": 309.265625,
+            "y": 13310.28125,
+            "width": 34.5,
+            "height": 44,
+            "top": 13310.28125,
+            "right": 343.765625,
+            "bottom": 13354.28125,
+            "left": 309.265625
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        }
+      ]
+    },
+    {
+      "profile": {
+        "name": "320x800",
+        "width": 320,
+        "height": 800
+      },
+      "status": 200,
+      "firstScreen": {
+        "scope": {
+          "text": "Documentation review checked 2026-11-29. No hands-on performance or security testing.",
+          "rect": {
+            "x": 12,
+            "y": 489.984375,
+            "width": 296,
+            "height": 36,
+            "top": 489.984375,
+            "right": 308,
+            "bottom": 525.984375,
+            "left": 12
+          },
+          "visibleInInitialViewport": true,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "disclosure": {
+          "text": "Paid-link note: We may earn a commission if you purchase through this link.",
+          "rect": {
+            "x": 12,
+            "y": 535.984375,
+            "width": 296,
+            "height": 36,
+            "top": 535.984375,
+            "right": 308,
+            "bottom": 571.984375,
+            "left": 12
+          },
+          "visibleInInitialViewport": true,
+          "display": "block",
+          "visibility": "visible"
+        },
+        "cta": {
+          "text": "Visit WebCatalogVendor site↗",
+          "rect": {
+            "x": 12,
+            "y": 581.984375,
+            "width": 296,
+            "height": 64,
+            "top": 581.984375,
+            "right": 308,
+            "bottom": 645.984375,
+            "left": 12
+          },
+          "visibleInInitialViewport": true,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        "allThreeFullyVisible": true
+      },
+      "image": {
+        "text": "",
+        "rect": {
+          "x": 12.8089017868042,
+          "y": 670.68359375,
+          "width": 294.3822021484375,
+          "height": 165.5899658203125,
+          "top": 670.68359375,
+          "right": 307.1911039352417,
+          "bottom": 836.2735595703125,
+          "left": 12.8089017868042
+        },
+        "visibleInInitialViewport": false,
+        "display": "block",
+        "visibility": "visible",
+        "naturalWidth": 1600,
+        "naturalHeight": 900,
+        "objectFit": "contain",
+        "objectPosition": "50% 50%",
+        "aspectRatio": "16 / 9"
+      },
+      "closing": {
+        "timelineCount": 1,
+        "heading": null,
+        "headingWords": 0
+      },
+      "targets": [
+        {
+          "tag": "a",
+          "text": "VettedSaaSBlueprint",
+          "rect": {
+            "x": 12,
+            "y": 13.5,
+            "width": 104.40625,
+            "height": 44,
+            "top": 13.5,
+            "right": 116.40625,
+            "bottom": 57.5,
+            "left": 12
+          },
+          "visibleInInitialViewport": true,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Disclosure",
+          "rect": {
+            "x": 254.859375,
+            "y": 13.5,
+            "width": 53.140625,
+            "height": 44,
+            "top": 13.5,
+            "right": 308,
+            "bottom": 57.5,
+            "left": 254.859375
+          },
+          "visibleInInitialViewport": true,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Reviews",
+          "rect": {
+            "x": 12,
+            "y": 96.31009674072266,
+            "width": 46.40625,
+            "height": 18.00000762939453,
+            "top": 96.31009674072266,
+            "right": 58.40625,
+            "bottom": 114.31010437011719,
+            "left": 12
+          },
+          "visibleInInitialViewport": true,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Visit WebCatalogVendor site↗",
+          "rect": {
+            "x": 12,
+            "y": 581.984375,
+            "width": 296,
+            "height": 64,
+            "top": 581.984375,
+            "right": 308,
+            "bottom": 645.984375,
+            "left": 12
+          },
+          "visibleInInitialViewport": true,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 37,
+            "y": 5827.1875,
+            "width": 245,
+            "height": 24,
+            "top": 5827.1875,
+            "right": 282,
+            "bottom": 5851.1875,
+            "left": 37
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 37,
+            "y": 6237.3125,
+            "width": 245,
+            "height": 24,
+            "top": 6237.3125,
+            "right": 282,
+            "bottom": 6261.3125,
+            "left": 37
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 37,
+            "y": 6673.03125,
+            "width": 245,
+            "height": 24,
+            "top": 6673.03125,
+            "right": 282,
+            "bottom": 6697.03125,
+            "left": 37
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 37,
+            "y": 7108.75,
+            "width": 245,
+            "height": 24,
+            "top": 7108.75,
+            "right": 282,
+            "bottom": 7132.75,
+            "left": 37
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 37,
+            "y": 7501.484375,
+            "width": 245,
+            "height": 24,
+            "top": 7501.484375,
+            "right": 282,
+            "bottom": 7525.484375,
+            "left": 37
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 37,
+            "y": 7894.21875,
+            "width": 245,
+            "height": 24,
+            "top": 7894.21875,
+            "right": 282,
+            "bottom": 7918.21875,
+            "left": 37
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 37,
+            "y": 8353.9375,
+            "width": 245,
+            "height": 24,
+            "top": 8353.9375,
+            "right": 282,
+            "bottom": 8377.9375,
+            "left": 37
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "What would make WebCatalog a poor fit?+",
+          "rect": {
+            "x": 12,
+            "y": 13594.328125,
+            "width": 296,
+            "height": 66,
+            "top": 13594.328125,
+            "right": 308,
+            "bottom": 13660.328125,
+            "left": 12
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "Will WebCatalog fix noisy or missing notifications?+",
+          "rect": {
+            "x": 12,
+            "y": 13709.328125,
+            "width": 296,
+            "height": 66,
+            "top": 13709.328125,
+            "right": 308,
+            "bottom": 13775.328125,
+            "left": 12
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "Should I use WebCatalog or keep browser profiles?+",
+          "rect": {
+            "x": 12,
+            "y": 14073.046875,
+            "width": 296,
+            "height": 66,
+            "top": 14073.046875,
+            "right": 308,
+            "bottom": 14139.046875,
+            "left": 12
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "Which plan should I choose?+",
+          "rect": {
+            "x": 12,
+            "y": 14188.046875,
+            "width": 296,
+            "height": 66,
+            "top": 14188.046875,
+            "right": 308,
+            "bottom": 14254.046875,
+            "left": 12
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "summary",
+          "text": "Will WebCatalog use less memory than my browser?+",
+          "rect": {
+            "x": 12,
+            "y": 14303.046875,
+            "width": 296,
+            "height": 66,
+            "top": 14303.046875,
+            "right": 308,
+            "bottom": 14369.046875,
+            "left": 12
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Visit WebCatalogVendor site↗",
+          "rect": {
+            "x": 12,
+            "y": 15144.6875,
+            "width": 296,
+            "height": 64,
+            "top": 15144.6875,
+            "right": 308,
+            "bottom": 15208.6875,
+            "left": 12
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Affiliate disclosure",
+          "rect": {
+            "x": 12,
+            "y": 15423.4375,
+            "width": 101.125,
+            "height": 44,
+            "top": 15423.4375,
+            "right": 113.125,
+            "bottom": 15467.4375,
+            "left": 12
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Editorial policy",
+          "rect": {
+            "x": 137.125,
+            "y": 15423.4375,
+            "width": 80.09375,
+            "height": 44,
+            "top": 15423.4375,
+            "right": 217.21875,
+            "bottom": 15467.4375,
+            "left": 137.125
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Privacy",
+          "rect": {
+            "x": 241.21875,
+            "y": 15423.4375,
+            "width": 40.046875,
+            "height": 44,
+            "top": 15423.4375,
+            "right": 281.265625,
+            "bottom": 15467.4375,
+            "left": 241.21875
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Terms",
+          "rect": {
+            "x": 12,
+            "y": 15475.4375,
+            "width": 34.5,
+            "height": 44,
+            "top": 15475.4375,
+            "right": 46.5,
+            "bottom": 15519.4375,
+            "left": 12
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Contact",
+          "rect": {
+            "x": 70.5,
+            "y": 15475.4375,
+            "width": 44.703125,
+            "height": 44,
+            "top": 15475.4375,
+            "right": 115.203125,
+            "bottom": 15519.4375,
+            "left": 70.5
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        }
+      ],
+      "targetsBelow44": [
+        {
+          "tag": "a",
+          "text": "Reviews",
+          "rect": {
+            "x": 12,
+            "y": 96.31009674072266,
+            "width": 46.40625,
+            "height": 18.00000762939453,
+            "top": 96.31009674072266,
+            "right": 58.40625,
+            "bottom": 114.31010437011719,
+            "left": 12
+          },
+          "visibleInInitialViewport": true,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 37,
+            "y": 5827.1875,
+            "width": 245,
+            "height": 24,
+            "top": 5827.1875,
+            "right": 282,
+            "bottom": 5851.1875,
+            "left": 37
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 37,
+            "y": 6237.3125,
+            "width": 245,
+            "height": 24,
+            "top": 6237.3125,
+            "right": 282,
+            "bottom": 6261.3125,
+            "left": 37
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 37,
+            "y": 6673.03125,
+            "width": 245,
+            "height": 24,
+            "top": 6673.03125,
+            "right": 282,
+            "bottom": 6697.03125,
+            "left": 37
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 37,
+            "y": 7108.75,
+            "width": 245,
+            "height": 24,
+            "top": 7108.75,
+            "right": 282,
+            "bottom": 7132.75,
+            "left": 37
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 37,
+            "y": 7501.484375,
+            "width": 245,
+            "height": 24,
+            "top": 7501.484375,
+            "right": 282,
+            "bottom": 7525.484375,
+            "left": 37
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 37,
+            "y": 7894.21875,
+            "width": 245,
+            "height": 24,
+            "top": 7894.21875,
+            "right": 282,
+            "bottom": 7918.21875,
+            "left": 37
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Read official source",
+          "rect": {
+            "x": 37,
+            "y": 8353.9375,
+            "width": 245,
+            "height": 24,
+            "top": 8353.9375,
+            "right": 282,
+            "bottom": 8377.9375,
+            "left": 37
+          },
+          "visibleInInitialViewport": false,
+          "display": "block",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Privacy",
+          "rect": {
+            "x": 241.21875,
+            "y": 15423.4375,
+            "width": 40.046875,
+            "height": 44,
+            "top": 15423.4375,
+            "right": 281.265625,
+            "bottom": 15467.4375,
+            "left": 241.21875
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        },
+        {
+          "tag": "a",
+          "text": "Terms",
+          "rect": {
+            "x": 12,
+            "y": 15475.4375,
+            "width": 34.5,
+            "height": 44,
+            "top": 15475.4375,
+            "right": 46.5,
+            "bottom": 15519.4375,
+            "left": 12
+          },
+          "visibleInInitialViewport": false,
+          "display": "flex",
+          "visibility": "visible"
+        }
+      ]
+    }
+  ]
+}
