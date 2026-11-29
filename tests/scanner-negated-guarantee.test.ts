@@ -204,6 +204,27 @@ test("helper: clause boundaries preserve positive claims beside a buyer requirem
   assert.equal(hasFlaggablePatternMatch(basis, "Anyone who needs independent security assurance; WebCatalog offers verified results."), true);
   assert.equal(hasFlaggablePatternMatch(basis, "Anyone who needs independent security assurance, but WebCatalog is verified."), true);
   assert.equal(hasFlaggablePatternMatch(basis, "Anyone who needs independent security assurance. WebCatalog is verified."), true);
+  assert.equal(hasFlaggablePatternMatch(/\btested\b/i, "You need tools, WebCatalog's tested workflow saves hours."), true);
+  assert.equal(hasFlaggablePatternMatch(/\btested\b/i, "You need tools and WebCatalog's tested workflow saves hours."), true);
+  assert.equal(
+    hasFlaggablePatternMatch(/\b(independent|verified)\b/i, "Teams need independent security and WebCatalog's verified workflow."),
+    true,
+  );
+});
+
+test("helper: comma-separated buyer requirement lists remain non-attestations", () => {
+  const requirement = /\b(independent|security|privacy|compliance)\b/i;
+  assert.equal(
+    hasFlaggablePatternMatch(requirement, "Teams who need independent security, privacy, and compliance assurance should seek a separate audit."),
+    false,
+  );
+  assert.equal(
+    hasFlaggablePatternMatch(
+      /\bsecurity\b/i,
+      "Anyone who needs measured performance, notification reliability or independent security assurance should require separate evidence.",
+    ),
+    false,
+  );
 });
 
 test("helper: demonstrated substring exclusions do not hide other morphological claims", () => {

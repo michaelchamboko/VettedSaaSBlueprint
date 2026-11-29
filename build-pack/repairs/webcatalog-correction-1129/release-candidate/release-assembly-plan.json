@@ -1,0 +1,86 @@
+{
+  "schema_version": "WebCatalogReleaseAssemblyPlanV1",
+  "status": "waiting_for_prerequisites",
+  "slug": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces",
+  "source_commit": "07306bc9e99247d8ff6805d22fcfe8880a60a9fd",
+  "page_sha256": "3e7d3508fabb9211a24c8c5830ce6b6859b7d9a43ba0b9e7bbb0a271ba378916",
+  "editorial_fingerprint": "ea42a10f797fcd04cdd51829f59f8d33fb1f322218756ece46450403f6f08656",
+  "exact_affiliate_url": "https://try.webcatalog.io/vettedsaasblueprint",
+  "url_fingerprint": "9f20064f6b4ce84e3d41da9afe054d0341c50a7c8f3d5c7bae4cbecf7cd8bfeb",
+  "preview": {
+    "deployment_id": "dpl_A7e7yXp4MH2j7AXa9z9ZN35Hwo92",
+    "url": "https://vetted-saa-s-blueprint-58j75et6z-michaelchamboko-gravityclaw.vercel.app/landing-page-previews/how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces",
+    "public_manifest_target_present": false,
+    "production_verified": false
+  },
+  "validated_inputs": {
+    "research_evidence": {
+      "path": "build-pack/repairs/webcatalog-correction-1129/research/research-evidence.json",
+      "sha256": "0d715cc28c3312a9a0c86f6bf5128a6142992d55e56b0c0c459535559e09472a"
+    },
+    "editorial_evidence": {
+      "path": "build-pack/editorial/webcatalog-manual-20261129-revision3.json",
+      "sha256": "5c92e1b9fbe5c1165637a94a2e3c46353b0fcc7dff731ec9f1a9d54f26dde1b4"
+    },
+    "hero_sidecar": {
+      "path": "src/generated/article-heroes/direct-review/how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+      "sha256": "b3f52c3ae98b3013da9016e40b4b3f9d6ce1b1558086df62c166047e6f99d72f"
+    },
+    "product_evidence": {
+      "path": "build-pack/repairs/webcatalog-correction-1129/release-candidate/product-evidence-finalcopy.json",
+      "sha256": "9a6182a5c64d31f61abab3ebaea7b2324385bb370f5dab9b17141575e8ce8f6c",
+      "schema": "ProductEvidencePackV1",
+      "schema_valid": true
+    },
+    "uniqueness_review": {
+      "path": "build-pack/repairs/webcatalog-correction-1129/release-candidate/uniqueness-review-source-final.json",
+      "sha256": "3b3885c0c6266c2f8708de17644f5f047cd66e9c18c59e5d1bdfb8730a10e568",
+      "schema": "LandingUniquenessReviewV1",
+      "status": "pass"
+    },
+    "candidate_quality": {
+      "path": "build-pack/repairs/webcatalog-correction-1129/quality-source-final/landing-candidate-quality-summary.json",
+      "sha256": "f91f8b47d9287eae974e499fe081a24fe76df0e7bd15ead8de15cae871afe9e8",
+      "status": "pass"
+    },
+    "verification_profile": {
+      "path": "build-pack/repairs/webcatalog-correction-1129/verification-results-release.json",
+      "sha256": "9c1294b0d2dfe337f8b112b4c4898ad19ab812513122ad9efd4a9413a5e8f976",
+      "status": "pass"
+    },
+    "source_build": {
+      "path": "build-pack/repairs/webcatalog-correction-1129/build-preview-success.json",
+      "sha256": "ecc13afe891a53cb76aa61edacbe8a53b7f461a2c8b41fedbe42a9dfe3086988",
+      "status": "pass"
+    }
+  },
+  "blocking_inputs": {
+    "source_commit_codex_review": null,
+    "https_visual_review": null,
+    "compliance_review": null,
+    "conversion_review": null
+  },
+  "canonical_outputs": {
+    "directory": "src/generated/landing-pages/releases/how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces",
+    "product_evidence": "product-evidence.json",
+    "visual_review": "visual-review.json",
+    "uniqueness_review": "uniqueness-review.json",
+    "compliance_review": "compliance-review.json",
+    "conversion_review": "conversion-review.json",
+    "quality_receipt": "quality.json",
+    "release_receipt": "release-receipt.json"
+  },
+  "manifest_restore": {
+    "allowed_before_blockers_clear": false,
+    "title": "WebCatalog: Organize Apps Without Losing Account Context",
+    "status": "published",
+    "publication_source": "agent_verified_release",
+    "published_at": null,
+    "current_version_id": null,
+    "release_receipt": "releases/how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces/release-receipt.json"
+  },
+  "production_verification": {
+    "status": "pending_after_deployment",
+    "must_not_be_claimed_by_prepublication_receipt": true
+  }
+}

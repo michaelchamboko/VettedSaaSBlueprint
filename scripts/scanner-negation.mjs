@@ -12,6 +12,12 @@ const ALLOWED_BETWEEN_NEGATION_AND_GUARANTEE = new Set([
   "be", "been", "being", "a", "an", "the", "any", "all",
 ]);
 
+const ALLOWED_BUYER_REQUIREMENT_PREFIX = new Set([
+  "a", "an", "any", "and", "or", "independent", "independently", "security", "privacy",
+  "compliance", "audit", "assurance", "verified", "tested", "measured", "performance", "notification",
+  "reliability",
+]);
+
 const WORD_CHARACTER = /[\p{L}\p{N}_]/u;
 const CLAIM_BOUNDARY = /[.?!;:]/g;
 const CONTRAST_BOUNDARY = /\b(?:but|however|yet|although)\b/gi;
@@ -86,9 +92,12 @@ function isBuyerRequirementOrTrialContext(value, index, matchedText) {
   const lastRequirement = requirementCues.at(-1);
   const requirementSubject = lastRequirement ? before.slice(0, lastRequirement.index ?? 0) : "";
   const requirementTail = lastRequirement ? before.slice((lastRequirement.index ?? 0) + lastRequirement[0].length) : "";
+  const requirementTailTokens = normalizedTokens(requirementTail);
+  const boundedRequirementPhrase = requirementTailTokens.length <= 12
+    && requirementTailTokens.every((token) => ALLOWED_BUYER_REQUIREMENT_PREFIX.has(token));
   const requirement = Boolean(lastRequirement)
     && /\b(?:anyone|buyers?|readers?|users?|teams?|organizations?|people|you)\s+(?:(?:who|that)\s+)?$/i.test(requirementSubject)
-    && normalizedTokens(requirementTail).length <= 12
+    && boundedRequirementPhrase
     && !/\b(?:offers?|provides?|delivers?|guarantees?|claims?|advertises?|includes?|supports?|is|are|has|have)\b/i.test(requirementTail)
     && /^(?:independent|security|privacy|compliance|audit|assurance|verified|tested)$/i.test(matchedText.trim());
   return buyerTrial || requirement;

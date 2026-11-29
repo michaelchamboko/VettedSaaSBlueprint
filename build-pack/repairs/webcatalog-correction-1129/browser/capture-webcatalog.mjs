@@ -368,7 +368,7 @@ async function runAxe(page) {
   });
 }
 
-async function captureProfile(browser, root, targetUrl, profile, sharedResponse) {
+async function captureProfile(browser, root, targetUrl, profile, sharedResponse, shareUrl) {
   const profileRoot = path.join(root, profile.name);
   await mkdir(profileRoot, { recursive: true });
   const context = await browser.newContext({
@@ -380,6 +380,9 @@ async function captureProfile(browser, root, targetUrl, profile, sharedResponse)
   });
   await context.addInitScript({ content: motionProbe });
   const page = await context.newPage();
+  if (shareUrl) {
+    await page.goto(shareUrl, { waitUntil: "domcontentloaded", timeout: 45_000 });
+  }
   const consoleErrors = [];
   const requestFailures = [];
   const navigationRequests = [];
@@ -458,6 +461,8 @@ async function main() {
   const root = path.resolve(valueAfter("--output", path.join(import.meta.dirname, "baseline")));
   const chrome = valueAfter("--chrome", DEFAULT_CHROME);
   const sourceCommit = valueAfter("--source-commit", "0d68c0ad269d8b7928786833c374b353af076d30");
+  const shareUrlFile = valueAfter("--share-url-file", "");
+  const shareUrl = shareUrlFile ? (await readFile(path.resolve(shareUrlFile), "utf8")).toString().trim() : "";
   const repoRoot = path.resolve(import.meta.dirname, "../../../..");
   const sourcePaths = [
     `src/generated/landing-pages/${SLUG}.json`,
@@ -475,7 +480,7 @@ async function main() {
   const sharedResponse = {};
   const profiles = [];
   try {
-    for (const profile of PROFILES) profiles.push(await captureProfile(browser, root, targetUrl, profile, sharedResponse));
+    for (const profile of PROFILES) profiles.push(await captureProfile(browser, root, targetUrl, profile, sharedResponse, shareUrl));
   } finally {
     await browser.close();
   }
