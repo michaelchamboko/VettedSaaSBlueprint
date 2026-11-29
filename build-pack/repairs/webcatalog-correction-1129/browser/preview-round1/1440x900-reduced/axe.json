@@ -1,0 +1,4233 @@
+{
+  "testEngine": {
+    "name": "axe-core",
+    "version": "4.12.0"
+  },
+  "testRunner": {
+    "name": "axe"
+  },
+  "testEnvironment": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "windowWidth": 1440,
+    "windowHeight": 900,
+    "orientationAngle": 0,
+    "orientationType": "landscape-primary"
+  },
+  "timestamp": "2026-11-29T10:36:14.095Z",
+  "url": "http://localhost:3001/landing-page-previews/how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces",
+  "violations": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/color-contrast?application=axeAPI",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "a[data-track=\"primary-cta\"] > .landing-reference-composed__cta-copy > .landing-reference-composed__cta-destination"
+          ],
+          "html": "<span class=\"landing-reference-composed__cta-destination\">Vendor site</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.88 (foreground color: #ecdacf, background color: #a85436, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__closing-entry > .landing-reference-composed__cta[rel=\"nofollow sponsored\"][data-cta-variant=\"inline_decision\"] > .landing-reference-composed__cta-copy > .landing-reference-composed__cta-destination"
+          ],
+          "html": "<span class=\"landing-reference-composed__cta-destination\">Vendor site</span>",
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.88 (foreground color: #ecdacf, background color: #a85436, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+        }
+      ]
+    }
+  ],
+  "incomplete": [],
+  "passes": [
+    {
+      "id": "aria-allowed-attr",
+      "impact": null,
+      "help": "Elements must only use supported ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-allowed-attr?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "a[aria-label=\"VettedSaaSBlueprint home\"]"
+          ],
+          "html": "<a aria-label=\"VettedSaaSBlueprint home\" href=\"/\">VettedSaaSBlueprint</a>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__breadcrumb"
+          ],
+          "html": "<nav class=\"landing-reference-composed__breadcrumb\" aria-label=\"Breadcrumb\"><a href=\"/#reviews\">Reviews</a><span aria-hidden=\"true\">/</span><span aria-current=\"page\">Productivity</span></nav>"
+        },
+        {
+          "target": [
+            "span[aria-current=\"page\"]"
+          ],
+          "html": "<span aria-current=\"page\">Productivity</span>"
+        },
+        {
+          "target": [
+            "nav[aria-label=\"Legal and trust links\"]"
+          ],
+          "html": "<nav aria-label=\"Legal and trust links\"><a href=\"/affiliate-disclosure\">Affiliate disclosure</a><a href=\"/editorial-policy\">Editorial policy</a><a href=\"/privacy\">Privacy</a><a href=\"/terms\">Terms</a><a href=\"/contact\">Contact</a></nav>"
+        },
+        {
+          "target": [
+            [
+              "next-route-announcer",
+              "#__next-route-announcer__"
+            ]
+          ],
+          "html": "<div aria-live=\"assertive\" id=\"__next-route-announcer__\" role=\"alert\" style=\"position: absolute; border: 0px; height: 1px; margin: -1px; padding: 0px; width: 1px; clip: rect(0px, 0px, 0px, 0px); overflow: hidden; white-space: nowrap; overflow-wrap: normal;\"></div>"
+        }
+      ]
+    },
+    {
+      "id": "aria-allowed-role",
+      "impact": null,
+      "help": "ARIA role should be appropriate for the element",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-allowed-role?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            [
+              "next-route-announcer",
+              "#__next-route-announcer__"
+            ]
+          ],
+          "html": "<div aria-live=\"assertive\" id=\"__next-route-announcer__\" role=\"alert\" style=\"position: absolute; border: 0px; height: 1px; margin: -1px; padding: 0px; width: 1px; clip: rect(0px, 0px, 0px, 0px); overflow: hidden; white-space: nowrap; overflow-wrap: normal;\"></div>"
+        }
+      ]
+    },
+    {
+      "id": "aria-conditional-attr",
+      "impact": null,
+      "help": "ARIA attributes must be used as specified for the element's role",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-conditional-attr?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "a[aria-label=\"VettedSaaSBlueprint home\"]"
+          ],
+          "html": "<a aria-label=\"VettedSaaSBlueprint home\" href=\"/\">VettedSaaSBlueprint</a>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__breadcrumb"
+          ],
+          "html": "<nav class=\"landing-reference-composed__breadcrumb\" aria-label=\"Breadcrumb\"><a href=\"/#reviews\">Reviews</a><span aria-hidden=\"true\">/</span><span aria-current=\"page\">Productivity</span></nav>"
+        },
+        {
+          "target": [
+            "span[aria-current=\"page\"]"
+          ],
+          "html": "<span aria-current=\"page\">Productivity</span>"
+        },
+        {
+          "target": [
+            "nav[aria-label=\"Legal and trust links\"]"
+          ],
+          "html": "<nav aria-label=\"Legal and trust links\"><a href=\"/affiliate-disclosure\">Affiliate disclosure</a><a href=\"/editorial-policy\">Editorial policy</a><a href=\"/privacy\">Privacy</a><a href=\"/terms\">Terms</a><a href=\"/contact\">Contact</a></nav>"
+        },
+        {
+          "target": [
+            [
+              "next-route-announcer",
+              "#__next-route-announcer__"
+            ]
+          ],
+          "html": "<div aria-live=\"assertive\" id=\"__next-route-announcer__\" role=\"alert\" style=\"position: absolute; border: 0px; height: 1px; margin: -1px; padding: 0px; width: 1px; clip: rect(0px, 0px, 0px, 0px); overflow: hidden; white-space: nowrap; overflow-wrap: normal;\"></div>"
+        }
+      ]
+    },
+    {
+      "id": "aria-deprecated-role",
+      "impact": null,
+      "help": "Deprecated ARIA roles must not be used",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-deprecated-role?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            [
+              "next-route-announcer",
+              "#__next-route-announcer__"
+            ]
+          ],
+          "html": "<div aria-live=\"assertive\" id=\"__next-route-announcer__\" role=\"alert\" style=\"position: absolute; border: 0px; height: 1px; margin: -1px; padding: 0px; width: 1px; clip: rect(0px, 0px, 0px, 0px); overflow: hidden; white-space: nowrap; overflow-wrap: normal;\"></div>"
+        }
+      ]
+    },
+    {
+      "id": "aria-hidden-body",
+      "impact": null,
+      "help": "aria-hidden=\"true\" must not be present on the document body",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-hidden-body?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-10.8.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "body"
+          ],
+          "html": "<body>"
+        }
+      ]
+    },
+    {
+      "id": "aria-hidden-focus",
+      "impact": null,
+      "help": "ARIA hidden element must not be focusable or contain focusable elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-hidden-focus?application=axeAPI",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-10.8.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            ".landing-reference-composed__breadcrumb > span[aria-hidden=\"true\"]"
+          ],
+          "html": "<span aria-hidden=\"true\">/</span>"
+        },
+        {
+          "target": [
+            "a[data-track=\"primary-cta\"] > .landing-reference-composed__cta-arrow[aria-hidden=\"true\"]"
+          ],
+          "html": "<span aria-hidden=\"true\" class=\"landing-reference-composed__cta-arrow\">↗</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > details:nth-child(1) > summary > span[aria-hidden=\"true\"]"
+          ],
+          "html": "<span aria-hidden=\"true\">+</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > details:nth-child(2) > summary > span[aria-hidden=\"true\"]"
+          ],
+          "html": "<span aria-hidden=\"true\">+</span>"
+        },
+        {
+          "target": [
+            "details[data-faq-index=\"0\"] > summary > span[aria-hidden=\"true\"]"
+          ],
+          "html": "<span aria-hidden=\"true\">+</span>"
+        },
+        {
+          "target": [
+            "details[data-faq-index=\"1\"] > summary > span[aria-hidden=\"true\"]"
+          ],
+          "html": "<span aria-hidden=\"true\">+</span>"
+        },
+        {
+          "target": [
+            "details[data-faq-index=\"2\"] > summary > span[aria-hidden=\"true\"]"
+          ],
+          "html": "<span aria-hidden=\"true\">+</span>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__closing-entry > .landing-reference-composed__cta[rel=\"nofollow sponsored\"][data-cta-variant=\"inline_decision\"] > .landing-reference-composed__cta-arrow[aria-hidden=\"true\"]"
+          ],
+          "html": "<span aria-hidden=\"true\" class=\"landing-reference-composed__cta-arrow\">↗</span>"
+        },
+        {
+          "target": [
+            [
+              "nextjs-portal",
+              "div[data-dot=\"true\"]"
+            ]
+          ],
+          "html": "<div aria-hidden=\"true\" data-dot=\"true\"></div>"
+        }
+      ]
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "impact": null,
+      "help": "Elements must only use permitted ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-prohibited-attr?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "a[aria-label=\"VettedSaaSBlueprint home\"]"
+          ],
+          "html": "<a aria-label=\"VettedSaaSBlueprint home\" href=\"/\">VettedSaaSBlueprint</a>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__breadcrumb"
+          ],
+          "html": "<nav class=\"landing-reference-composed__breadcrumb\" aria-label=\"Breadcrumb\"><a href=\"/#reviews\">Reviews</a><span aria-hidden=\"true\">/</span><span aria-current=\"page\">Productivity</span></nav>"
+        },
+        {
+          "target": [
+            "span[aria-current=\"page\"]"
+          ],
+          "html": "<span aria-current=\"page\">Productivity</span>"
+        },
+        {
+          "target": [
+            "nav[aria-label=\"Legal and trust links\"]"
+          ],
+          "html": "<nav aria-label=\"Legal and trust links\"><a href=\"/affiliate-disclosure\">Affiliate disclosure</a><a href=\"/editorial-policy\">Editorial policy</a><a href=\"/privacy\">Privacy</a><a href=\"/terms\">Terms</a><a href=\"/contact\">Contact</a></nav>"
+        },
+        {
+          "target": [
+            [
+              "next-route-announcer",
+              "#__next-route-announcer__"
+            ]
+          ],
+          "html": "<div aria-live=\"assertive\" id=\"__next-route-announcer__\" role=\"alert\" style=\"position: absolute; border: 0px; height: 1px; margin: -1px; padding: 0px; width: 1px; clip: rect(0px, 0px, 0px, 0px); overflow: hidden; white-space: nowrap; overflow-wrap: normal;\"></div>"
+        }
+      ]
+    },
+    {
+      "id": "aria-required-attr",
+      "impact": null,
+      "help": "Required ARIA attributes must be provided",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-required-attr?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            [
+              "next-route-announcer",
+              "#__next-route-announcer__"
+            ]
+          ],
+          "html": "<div aria-live=\"assertive\" id=\"__next-route-announcer__\" role=\"alert\" style=\"position: absolute; border: 0px; height: 1px; margin: -1px; padding: 0px; width: 1px; clip: rect(0px, 0px, 0px, 0px); overflow: hidden; white-space: nowrap; overflow-wrap: normal;\"></div>"
+        }
+      ]
+    },
+    {
+      "id": "aria-roles",
+      "impact": null,
+      "help": "ARIA roles used must conform to valid values",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-roles?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            [
+              "next-route-announcer",
+              "#__next-route-announcer__"
+            ]
+          ],
+          "html": "<div aria-live=\"assertive\" id=\"__next-route-announcer__\" role=\"alert\" style=\"position: absolute; border: 0px; height: 1px; margin: -1px; padding: 0px; width: 1px; clip: rect(0px, 0px, 0px, 0px); overflow: hidden; white-space: nowrap; overflow-wrap: normal;\"></div>"
+        }
+      ]
+    },
+    {
+      "id": "aria-valid-attr-value",
+      "impact": null,
+      "help": "ARIA attributes must conform to valid values",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-valid-attr-value?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "a[aria-label=\"VettedSaaSBlueprint home\"]"
+          ],
+          "html": "<a aria-label=\"VettedSaaSBlueprint home\" href=\"/\">VettedSaaSBlueprint</a>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__breadcrumb"
+          ],
+          "html": "<nav class=\"landing-reference-composed__breadcrumb\" aria-label=\"Breadcrumb\"><a href=\"/#reviews\">Reviews</a><span aria-hidden=\"true\">/</span><span aria-current=\"page\">Productivity</span></nav>"
+        },
+        {
+          "target": [
+            "span[aria-current=\"page\"]"
+          ],
+          "html": "<span aria-current=\"page\">Productivity</span>"
+        },
+        {
+          "target": [
+            "nav[aria-label=\"Legal and trust links\"]"
+          ],
+          "html": "<nav aria-label=\"Legal and trust links\"><a href=\"/affiliate-disclosure\">Affiliate disclosure</a><a href=\"/editorial-policy\">Editorial policy</a><a href=\"/privacy\">Privacy</a><a href=\"/terms\">Terms</a><a href=\"/contact\">Contact</a></nav>"
+        },
+        {
+          "target": [
+            [
+              "next-route-announcer",
+              "#__next-route-announcer__"
+            ]
+          ],
+          "html": "<div aria-live=\"assertive\" id=\"__next-route-announcer__\" role=\"alert\" style=\"position: absolute; border: 0px; height: 1px; margin: -1px; padding: 0px; width: 1px; clip: rect(0px, 0px, 0px, 0px); overflow: hidden; white-space: nowrap; overflow-wrap: normal;\"></div>"
+        }
+      ]
+    },
+    {
+      "id": "aria-valid-attr",
+      "impact": null,
+      "help": "ARIA attributes must conform to valid names",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-valid-attr?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "a[aria-label=\"VettedSaaSBlueprint home\"]"
+          ],
+          "html": "<a aria-label=\"VettedSaaSBlueprint home\" href=\"/\">VettedSaaSBlueprint</a>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__breadcrumb"
+          ],
+          "html": "<nav class=\"landing-reference-composed__breadcrumb\" aria-label=\"Breadcrumb\"><a href=\"/#reviews\">Reviews</a><span aria-hidden=\"true\">/</span><span aria-current=\"page\">Productivity</span></nav>"
+        },
+        {
+          "target": [
+            "span[aria-current=\"page\"]"
+          ],
+          "html": "<span aria-current=\"page\">Productivity</span>"
+        },
+        {
+          "target": [
+            "nav[aria-label=\"Legal and trust links\"]"
+          ],
+          "html": "<nav aria-label=\"Legal and trust links\"><a href=\"/affiliate-disclosure\">Affiliate disclosure</a><a href=\"/editorial-policy\">Editorial policy</a><a href=\"/privacy\">Privacy</a><a href=\"/terms\">Terms</a><a href=\"/contact\">Contact</a></nav>"
+        },
+        {
+          "target": [
+            [
+              "next-route-announcer",
+              "#__next-route-announcer__"
+            ]
+          ],
+          "html": "<div aria-live=\"assertive\" id=\"__next-route-announcer__\" role=\"alert\" style=\"position: absolute; border: 0px; height: 1px; margin: -1px; padding: 0px; width: 1px; clip: rect(0px, 0px, 0px, 0px); overflow: hidden; white-space: nowrap; overflow-wrap: normal;\"></div>"
+        }
+      ]
+    },
+    {
+      "id": "avoid-inline-spacing",
+      "impact": null,
+      "help": "Inline text spacing must be adjustable with custom stylesheets",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/avoid-inline-spacing?application=axeAPI",
+      "tags": [
+        "cat.structure",
+        "wcag21aa",
+        "wcag1412",
+        "EN-301-549",
+        "EN-9.1.4.12",
+        "ACT"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "img"
+          ],
+          "html": "<img alt=\"Conceptual illustrat...\" width=\"1600\" height=\"900\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" src=\"/images/direct-revie...\">"
+        },
+        {
+          "target": [
+            "next-route-announcer"
+          ],
+          "html": "<next-route-announcer style=\"position: absolute;\"></next-route-announcer>"
+        }
+      ]
+    },
+    {
+      "id": "bypass",
+      "impact": null,
+      "help": "Page must have means to bypass repeated blocks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/bypass?application=axeAPI",
+      "tags": [
+        "cat.keyboard",
+        "wcag2a",
+        "wcag241",
+        "section508",
+        "section508.22.o",
+        "TTv5",
+        "TT9.a",
+        "EN-301-549",
+        "EN-9.2.4.1",
+        "RGAAv4",
+        "RGAA-12.7.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html lang=\"en\">"
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/color-contrast?application=axeAPI",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "a[aria-label=\"VettedSaaSBlueprint home\"]"
+          ],
+          "html": "<a aria-label=\"VettedSaaSBlueprint home\" href=\"/\">VettedSaaSBlueprint</a>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__nav > a[href$=\"affiliate-disclosure\"]"
+          ],
+          "html": "<a href=\"/affiliate-disclosure\">Disclosure</a>"
+        },
+        {
+          "target": [
+            "a[href$=\"/#reviews\"]"
+          ],
+          "html": "<a href=\"/#reviews\">Reviews</a>"
+        },
+        {
+          "target": [
+            "span[aria-current=\"page\"]"
+          ],
+          "html": "<span aria-current=\"page\">Productivity</span>"
+        },
+        {
+          "target": [
+            "h1"
+          ],
+          "html": "<h1>WebCatalog review for separate apps, account profiles and project spaces</h1>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__answer"
+          ],
+          "html": "<p class=\"landing-reference-composed__answer\">"
+        },
+        {
+          "target": [
+            "figcaption"
+          ],
+          "html": "<figcaption>Generated illustration, not a WebCatalog screenshot.</figcaption>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__subheadline"
+          ],
+          "html": "<p class=\"landing-reference-composed__subheadline\">"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__risk"
+          ],
+          "html": "<p class=\"landing-reference-composed__risk\">"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__review-scope"
+          ],
+          "html": "<p class=\"landing-reference-composed__review-scope\">Documentation review<!-- --> checked <time datetime=\"2026-11-29T10:00:00.000Z\">2026-11-29</time>. No hands-on performance or security testing.</p>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__review-scope > time"
+          ],
+          "html": "<time datetime=\"2026-11-29T10:00:00.000Z\">2026-11-29</time>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__compact-disclosure"
+          ],
+          "html": "<p class=\"landing-reference-composed__compact-disclosure\">Paid-link note: <!-- -->We may earn a commission if you purchase through this link.</p>"
+        },
+        {
+          "target": [
+            "a[data-track=\"primary-cta\"] > .landing-reference-composed__cta-copy > .landing-reference-composed__cta-label"
+          ],
+          "html": "<span class=\"landing-reference-composed__cta-label\">Open WebCatalog's vendor site</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"problem_solution\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>The decision in context</h2>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__prose > .landing-reference-composed__entry:nth-child(1)"
+          ],
+          "html": "<p class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__prose > .landing-reference-composed__entry:nth-child(2)"
+          ],
+          "html": "<p class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__prose > .landing-reference-composed__entry:nth-child(3)"
+          ],
+          "html": "<p class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>What changes in the work</h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > span"
+          ],
+          "html": "<span>01</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > h3"
+          ],
+          "html": "<h3>Know what each layer controls</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > small"
+          ],
+          "html": "<small>Vendor definitions for desktop apps, profiles and spaces</small>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > span"
+          ],
+          "html": "<span>02</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > h3"
+          ],
+          "html": "<h3>Name accounts by the mistake they prevent</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > small"
+          ],
+          "html": "<small>Separate profile sessions and reusable profiles</small>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > span"
+          ],
+          "html": "<span>03</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > h3"
+          ],
+          "html": "<h3>Make every space answer one working question</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > small"
+          ],
+          "html": "<small>Spaces group apps and account profiles in their own window</small>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > span"
+          ],
+          "html": "<span>04</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > h3"
+          ],
+          "html": "<h3>Let the working setup choose the plan</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > small"
+          ],
+          "html": "<small>Basic limits, Pro unlimited use and Business collaboration features</small>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>Evidence to weigh</h2>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__section-content > p"
+          ],
+          "html": "<p>Sources reviewed <time datetime=\"2026-11-29T10:00:00.000Z\">2026-11-29</time>. Based on vendor documentation, not hands-on testing.</p>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__section-content > p > time"
+          ],
+          "html": "<time datetime=\"2026-11-29T10:00:00.000Z\">2026-11-29</time>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > span"
+          ],
+          "html": "<span>Official concept and setup documentation</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > small"
+          ],
+          "html": "<small>Source type: <!-- -->Official concept and setup documentation</small>"
+        },
+        {
+          "target": [
+            "article:nth-child(1) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/solutions/dedicated-desktop-apps\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > span"
+          ],
+          "html": "<span>Official profile documentation</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > p"
+          ],
+          "html": "<p>The profile guide says profiles keep cookies, sessions and browsing data separate. Open Profiles, add and name a profile, open an app with it, then sign in to the intended account. A profile may be reused across apps when those services belong to the same account context.</p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > small"
+          ],
+          "html": "<small>Source type: <!-- -->Official profile documentation</small>"
+        },
+        {
+          "target": [
+            "article:nth-child(2) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/docs/article/create-and-manage-profiles\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > span"
+          ],
+          "html": "<span>Official spaces documentation</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > small"
+          ],
+          "html": "<small>Source type: <!-- -->Official spaces documentation</small>"
+        },
+        {
+          "target": [
+            "article:nth-child(3) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/solutions/spaces\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > span"
+          ],
+          "html": "<span>Official settings documentation</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > small"
+          ],
+          "html": "<small>Source type: <!-- -->Official settings documentation</small>"
+        },
+        {
+          "target": [
+            "article:nth-child(4) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/docs/article/setting-inheritance-and-overrides-in-the-webcatalog-desktop-app\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "article:nth-child(5) > span"
+          ],
+          "html": "<span>Official plan comparison</span>"
+        },
+        {
+          "target": [
+            "article:nth-child(5) > p"
+          ],
+          "html": "<p>On 29 November 2026, Basic listed two desktop apps, two profiles and one space. Pro removed those limits. Business added shared spaces, team management and centralized billing. These plan contents are volatile, so confirm the current vendor table before buying.</p>"
+        },
+        {
+          "target": [
+            "article:nth-child(5) > small"
+          ],
+          "html": "<small>Source type: <!-- -->Official plan comparison</small>"
+        },
+        {
+          "target": [
+            "article:nth-child(5) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/pricing\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "article:nth-child(6) > span"
+          ],
+          "html": "<span>Official system requirements</span>"
+        },
+        {
+          "target": [
+            "article:nth-child(6) > p"
+          ],
+          "html": "<p>The requirements page lists macOS 13 or later, Windows 10 or later, and Linux builds for x64 or ARM64. It calls Linux support experimental and limited. Check the exact operating system and managed-device rules before relying on WebCatalog for daily work.</p>"
+        },
+        {
+          "target": [
+            "article:nth-child(6) > small"
+          ],
+          "html": "<small>Source type: <!-- -->Official system requirements</small>"
+        },
+        {
+          "target": [
+            "article:nth-child(6) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/docs/article/what-are-the-system-requirements-for-the-webcatalog-desktop-app\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "article:nth-child(7) > span"
+          ],
+          "html": "<span>Official browser alternative comparison</span>"
+        },
+        {
+          "target": [
+            "article:nth-child(7) > p"
+          ],
+          "html": "<p>WebCatalog's vendor-authored comparison says browser-installed apps make sense for one or two single-account sites. That is not independent comparative testing, but it identifies the lower-change option. Keep the browser when it already supplies enough separation.</p>"
+        },
+        {
+          "target": [
+            "article:nth-child(7) > small"
+          ],
+          "html": "<small>Source type: <!-- -->Official browser alternative comparison</small>"
+        },
+        {
+          "target": [
+            "article:nth-child(7) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/blog/webcatalog-desktop-vs-progressive-web-apps\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"how_it_works\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>How it fits the workflow</h2>"
+        },
+        {
+          "target": [
+            "li:nth-child(1) > span"
+          ],
+          "html": "<span>01</span>"
+        },
+        {
+          "target": [
+            "li:nth-child(1) > h3"
+          ],
+          "html": "<h3>Start with one consequential context</h3>"
+        },
+        {
+          "target": [
+            "li:nth-child(1) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "li:nth-child(2) > span"
+          ],
+          "html": "<span>02</span>"
+        },
+        {
+          "target": [
+            "li:nth-child(2) > h3"
+          ],
+          "html": "<h3>Install only services that merit their own window</h3>"
+        },
+        {
+          "target": [
+            "li:nth-child(2) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "li:nth-child(3) > span"
+          ],
+          "html": "<span>03</span>"
+        },
+        {
+          "target": [
+            "li:nth-child(3) > h3"
+          ],
+          "html": "<h3>Turn each persistent sign-in into a named profile</h3>"
+        },
+        {
+          "target": [
+            "li:nth-child(3) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "li:nth-child(4) > span"
+          ],
+          "html": "<span>04</span>"
+        },
+        {
+          "target": [
+            "li:nth-child(4) > h3"
+          ],
+          "html": "<h3>Assemble the space, then narrow its exceptions</h3>"
+        },
+        {
+          "target": [
+            "li:nth-child(4) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "li:nth-child(5) > span"
+          ],
+          "html": "<span>05</span>"
+        },
+        {
+          "target": [
+            "li:nth-child(5) > h3"
+          ],
+          "html": "<h3>Test the interruptions that expose a weak setup</h3>"
+        },
+        {
+          "target": [
+            "li:nth-child(5) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>Where it may not fit</h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > h3"
+          ],
+          "html": "<h3>This review is based on documentation, not a hands-on test</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > p:nth-child(2)"
+          ],
+          "html": "<p><strong>Who this affects:</strong> <!-- -->Anyone who needs measured performance, notification reliability or independent security assurance</p>"
+        },
+        {
+          "target": [
+            "article:nth-child(1) > p:nth-child(2) > strong"
+          ],
+          "html": "<strong>Who this affects:</strong>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > p:nth-child(3)"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > h3"
+          ],
+          "html": "<h3>Another desktop layer may duplicate a browser that already works</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > p:nth-child(2)"
+          ],
+          "html": "<p><strong>Who this affects:</strong> <!-- -->People with one or two single-account sites or a browser-profile system they can recognize reliably</p>"
+        },
+        {
+          "target": [
+            "article:nth-child(2) > p:nth-child(2) > strong"
+          ],
+          "html": "<strong>Who this affects:</strong>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > p:nth-child(3)"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > h3"
+          ],
+          "html": "<h3>Installation and account storage remain an IT decision</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > p:nth-child(2)"
+          ],
+          "html": "<p><strong>Who this affects:</strong> <!-- -->Managed devices, regulated teams and anyone handling sensitive client or employee accounts</p>"
+        },
+        {
+          "target": [
+            "article:nth-child(3) > p:nth-child(2) > strong"
+          ],
+          "html": "<strong>Who this affects:</strong>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > p:nth-child(3)"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > h3"
+          ],
+          "html": "<h3>Linux support carries a vendor warning</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > p:nth-child(2)"
+          ],
+          "html": "<p><strong>Who this affects:</strong> <!-- -->Linux users and teams that need predictable support across several distributions</p>"
+        },
+        {
+          "target": [
+            "article:nth-child(4) > p:nth-child(2) > strong"
+          ],
+          "html": "<strong>Who this affects:</strong>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > p:nth-child(3)"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>Common objections, answered plainly</h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > details:nth-child(1) > summary"
+          ],
+          "html": "<summary>What would make WebCatalog a poor fit?<span aria-hidden=\"true\">+</span></summary>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > details:nth-child(2) > summary"
+          ],
+          "html": "<summary>Will WebCatalog fix noisy or missing notifications?<span aria-hidden=\"true\">+</span></summary>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"faq\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>Questions before the click</h2>"
+        },
+        {
+          "target": [
+            "details[data-faq-index=\"0\"] > summary"
+          ],
+          "html": "<summary>Should I use WebCatalog or keep browser profiles?<span aria-hidden=\"true\">+</span></summary>"
+        },
+        {
+          "target": [
+            "details[data-faq-index=\"1\"] > summary"
+          ],
+          "html": "<summary>Which plan should I choose?<span aria-hidden=\"true\">+</span></summary>"
+        },
+        {
+          "target": [
+            "details[data-faq-index=\"2\"] > summary"
+          ],
+          "html": "<summary>Will WebCatalog use less memory than my browser?<span aria-hidden=\"true\">+</span></summary>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"closing_cta\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__closing-entry > p"
+          ],
+          "html": "<p>The affiliate link opens the vendor website. Check current plan and download details before you install or pay.</p>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__closing-entry > .landing-reference-composed__cta[rel=\"nofollow sponsored\"][data-cta-variant=\"inline_decision\"] > .landing-reference-composed__cta-copy > .landing-reference-composed__cta-label"
+          ],
+          "html": "<span class=\"landing-reference-composed__cta-label\">Open WebCatalog's vendor site</span>"
+        },
+        {
+          "target": [
+            "footer > p"
+          ],
+          "html": "<p>This page contains an affiliate link to WebCatalog. We may earn a commission if you purchase through it. The relationship does not change our evaluation questions or limitations.</p>"
+        },
+        {
+          "target": [
+            "nav[aria-label=\"Legal and trust links\"] > a[href$=\"affiliate-disclosure\"]"
+          ],
+          "html": "<a href=\"/affiliate-disclosure\">Affiliate disclosure</a>"
+        },
+        {
+          "target": [
+            "a[href$=\"editorial-policy\"]"
+          ],
+          "html": "<a href=\"/editorial-policy\">Editorial policy</a>"
+        },
+        {
+          "target": [
+            "a[href$=\"privacy\"]"
+          ],
+          "html": "<a href=\"/privacy\">Privacy</a>"
+        },
+        {
+          "target": [
+            "a[href$=\"terms\"]"
+          ],
+          "html": "<a href=\"/terms\">Terms</a>"
+        },
+        {
+          "target": [
+            "a[href$=\"contact\"]"
+          ],
+          "html": "<a href=\"/contact\">Contact</a>"
+        }
+      ]
+    },
+    {
+      "id": "document-title",
+      "impact": null,
+      "help": "Documents must have <title> element to aid in navigation",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/document-title?application=axeAPI",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag242",
+        "TTv5",
+        "TT12.a",
+        "EN-301-549",
+        "EN-9.2.4.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.5.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html lang=\"en\">"
+        }
+      ]
+    },
+    {
+      "id": "empty-heading",
+      "impact": null,
+      "help": "Headings should not be empty",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/empty-heading?application=axeAPI",
+      "tags": [
+        "cat.name-role-value",
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "h1"
+          ],
+          "html": "<h1>WebCatalog review for separate apps, account profiles and project spaces</h1>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"problem_solution\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>The decision in context</h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>What changes in the work</h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > h3"
+          ],
+          "html": "<h3>Know what each layer controls</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > h3"
+          ],
+          "html": "<h3>Name accounts by the mistake they prevent</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > h3"
+          ],
+          "html": "<h3>Make every space answer one working question</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > h3"
+          ],
+          "html": "<h3>Let the working setup choose the plan</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>Evidence to weigh</h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"how_it_works\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>How it fits the workflow</h2>"
+        },
+        {
+          "target": [
+            "li:nth-child(1) > h3"
+          ],
+          "html": "<h3>Start with one consequential context</h3>"
+        },
+        {
+          "target": [
+            "li:nth-child(2) > h3"
+          ],
+          "html": "<h3>Install only services that merit their own window</h3>"
+        },
+        {
+          "target": [
+            "li:nth-child(3) > h3"
+          ],
+          "html": "<h3>Turn each persistent sign-in into a named profile</h3>"
+        },
+        {
+          "target": [
+            "li:nth-child(4) > h3"
+          ],
+          "html": "<h3>Assemble the space, then narrow its exceptions</h3>"
+        },
+        {
+          "target": [
+            "li:nth-child(5) > h3"
+          ],
+          "html": "<h3>Test the interruptions that expose a weak setup</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>Where it may not fit</h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > h3"
+          ],
+          "html": "<h3>This review is based on documentation, not a hands-on test</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > h3"
+          ],
+          "html": "<h3>Another desktop layer may duplicate a browser that already works</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > h3"
+          ],
+          "html": "<h3>Installation and account storage remain an IT decision</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > h3"
+          ],
+          "html": "<h3>Linux support carries a vendor warning</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>Common objections, answered plainly</h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"faq\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>Questions before the click</h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"closing_cta\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>"
+        }
+      ]
+    },
+    {
+      "id": "heading-order",
+      "impact": null,
+      "help": "Heading levels should only increase by one",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/heading-order?application=axeAPI",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "h1"
+          ],
+          "html": "<h1>WebCatalog review for separate apps, account profiles and project spaces</h1>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"problem_solution\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>The decision in context</h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>What changes in the work</h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > h3"
+          ],
+          "html": "<h3>Know what each layer controls</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > h3"
+          ],
+          "html": "<h3>Name accounts by the mistake they prevent</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > h3"
+          ],
+          "html": "<h3>Make every space answer one working question</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > h3"
+          ],
+          "html": "<h3>Let the working setup choose the plan</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>Evidence to weigh</h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"how_it_works\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>How it fits the workflow</h2>"
+        },
+        {
+          "target": [
+            "li:nth-child(1) > h3"
+          ],
+          "html": "<h3>Start with one consequential context</h3>"
+        },
+        {
+          "target": [
+            "li:nth-child(2) > h3"
+          ],
+          "html": "<h3>Install only services that merit their own window</h3>"
+        },
+        {
+          "target": [
+            "li:nth-child(3) > h3"
+          ],
+          "html": "<h3>Turn each persistent sign-in into a named profile</h3>"
+        },
+        {
+          "target": [
+            "li:nth-child(4) > h3"
+          ],
+          "html": "<h3>Assemble the space, then narrow its exceptions</h3>"
+        },
+        {
+          "target": [
+            "li:nth-child(5) > h3"
+          ],
+          "html": "<h3>Test the interruptions that expose a weak setup</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>Where it may not fit</h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > h3"
+          ],
+          "html": "<h3>This review is based on documentation, not a hands-on test</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > h3"
+          ],
+          "html": "<h3>Another desktop layer may duplicate a browser that already works</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > h3"
+          ],
+          "html": "<h3>Installation and account storage remain an IT decision</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > h3"
+          ],
+          "html": "<h3>Linux support carries a vendor warning</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>Common objections, answered plainly</h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"faq\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>Questions before the click</h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"closing_cta\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>"
+        }
+      ]
+    },
+    {
+      "id": "html-has-lang",
+      "impact": null,
+      "help": "<html> element must have a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/html-has-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html lang=\"en\">"
+        }
+      ]
+    },
+    {
+      "id": "html-lang-valid",
+      "impact": null,
+      "help": "<html> element must have a valid value for the lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/html-lang-valid?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "TTv5",
+        "TT11.a",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.4.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html lang=\"en\">"
+        }
+      ]
+    },
+    {
+      "id": "image-alt",
+      "impact": null,
+      "help": "Images must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/image-alt?application=axeAPI",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "TT7.b",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "img"
+          ],
+          "html": "<img alt=\"Conceptual illustrat...\" width=\"1600\" height=\"900\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" src=\"/images/direct-revie...\">"
+        }
+      ]
+    },
+    {
+      "id": "image-redundant-alt",
+      "impact": null,
+      "help": "Alternative text of images should not be repeated as text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/image-redundant-alt?application=axeAPI",
+      "tags": [
+        "cat.text-alternatives",
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "img"
+          ],
+          "html": "<img alt=\"Conceptual illustrat...\" width=\"1600\" height=\"900\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" src=\"/images/direct-revie...\">"
+        }
+      ]
+    },
+    {
+      "id": "landmark-main-is-top-level",
+      "impact": null,
+      "help": "Main landmark should not be contained in another landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/landmark-main-is-top-level?application=axeAPI",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "main"
+          ],
+          "html": "<main class=\"landing-reference-co...\" data-motion-root=\"how-can-you-organize...\" data-design-profile=\"reference_composed_v...\" data-recipe-id=\"recipe-af7e9c8af1c28...\" data-fingerprint=\"af7e9c8af1c28ec607e2...\" data-hero-variant=\"media_first_offset\" data-cta-variant=\"inline_decision\" ...>"
+        }
+      ]
+    },
+    {
+      "id": "landmark-no-duplicate-contentinfo",
+      "impact": null,
+      "help": "Document should not have more than one contentinfo landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/landmark-no-duplicate-contentinfo?application=axeAPI",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "footer"
+          ],
+          "html": "<footer class=\"landing-reference-composed__footer\">"
+        }
+      ]
+    },
+    {
+      "id": "landmark-no-duplicate-main",
+      "impact": null,
+      "help": "Document should not have more than one main landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/landmark-no-duplicate-main?application=axeAPI",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "main"
+          ],
+          "html": "<main class=\"landing-reference-co...\" data-motion-root=\"how-can-you-organize...\" data-design-profile=\"reference_composed_v...\" data-recipe-id=\"recipe-af7e9c8af1c28...\" data-fingerprint=\"af7e9c8af1c28ec607e2...\" data-hero-variant=\"media_first_offset\" data-cta-variant=\"inline_decision\" ...>"
+        }
+      ]
+    },
+    {
+      "id": "landmark-one-main",
+      "impact": null,
+      "help": "Document should have one main landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/landmark-one-main?application=axeAPI",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html lang=\"en\">"
+        }
+      ]
+    },
+    {
+      "id": "landmark-unique",
+      "impact": null,
+      "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/landmark-unique?application=axeAPI",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "main"
+          ],
+          "html": "<main class=\"landing-reference-co...\" data-motion-root=\"how-can-you-organize...\" data-design-profile=\"reference_composed_v...\" data-recipe-id=\"recipe-af7e9c8af1c28...\" data-fingerprint=\"af7e9c8af1c28ec607e2...\" data-hero-variant=\"media_first_offset\" data-cta-variant=\"inline_decision\" ...>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__nav"
+          ],
+          "html": "<nav class=\"landing-reference-composed__nav\" data-motion=\"nav\"><a aria-label=\"VettedSaaSBlueprint home\" href=\"/\">VettedSaaSBlueprint</a><a href=\"/affiliate-disclosure\">Disclosure</a></nav>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__breadcrumb"
+          ],
+          "html": "<nav class=\"landing-reference-composed__breadcrumb\" aria-label=\"Breadcrumb\"><a href=\"/#reviews\">Reviews</a><span aria-hidden=\"true\">/</span><span aria-current=\"page\">Productivity</span></nav>"
+        },
+        {
+          "target": [
+            "nav[aria-label=\"Legal and trust links\"]"
+          ],
+          "html": "<nav aria-label=\"Legal and trust links\"><a href=\"/affiliate-disclosure\">Affiliate disclosure</a><a href=\"/editorial-policy\">Editorial policy</a><a href=\"/privacy\">Privacy</a><a href=\"/terms\">Terms</a><a href=\"/contact\">Contact</a></nav>"
+        }
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": null,
+      "help": "Links must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/link-name?application=axeAPI",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "a[aria-label=\"VettedSaaSBlueprint home\"]"
+          ],
+          "html": "<a aria-label=\"VettedSaaSBlueprint home\" href=\"/\">VettedSaaSBlueprint</a>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__nav > a[href$=\"affiliate-disclosure\"]"
+          ],
+          "html": "<a href=\"/affiliate-disclosure\">Disclosure</a>"
+        },
+        {
+          "target": [
+            "a[href$=\"/#reviews\"]"
+          ],
+          "html": "<a href=\"/#reviews\">Reviews</a>"
+        },
+        {
+          "target": [
+            "a[data-track=\"primary-cta\"]"
+          ],
+          "html": "<a class=\"landing-reference-composed__cta\" data-cta-variant=\"inline_decision\" data-track=\"primary-cta\" data-link-id=\"35c8a2e7-3847-45c0-ab42-577e246ddf35\" data-motion=\"primary-cta\" href=\"https://try.webcatalog.io/vettedsaasblueprint\" rel=\"nofollow sponsored\">"
+        },
+        {
+          "target": [
+            "article:nth-child(1) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/solutions/dedicated-desktop-apps\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "article:nth-child(2) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/docs/article/create-and-manage-profiles\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "article:nth-child(3) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/solutions/spaces\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "article:nth-child(4) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/docs/article/setting-inheritance-and-overrides-in-the-webcatalog-desktop-app\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "article:nth-child(5) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/pricing\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "article:nth-child(6) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/docs/article/what-are-the-system-requirements-for-the-webcatalog-desktop-app\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "article:nth-child(7) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/blog/webcatalog-desktop-vs-progressive-web-apps\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__closing-entry > .landing-reference-composed__cta[rel=\"nofollow sponsored\"][data-cta-variant=\"inline_decision\"]"
+          ],
+          "html": "<a class=\"landing-reference-composed__cta\" data-cta-variant=\"inline_decision\" data-link-id=\"35c8a2e7-3847-45c0-ab42-577e246ddf35\" href=\"https://try.webcatalog.io/vettedsaasblueprint\" rel=\"nofollow sponsored\">"
+        },
+        {
+          "target": [
+            "nav[aria-label=\"Legal and trust links\"] > a[href$=\"affiliate-disclosure\"]"
+          ],
+          "html": "<a href=\"/affiliate-disclosure\">Affiliate disclosure</a>"
+        },
+        {
+          "target": [
+            "a[href$=\"editorial-policy\"]"
+          ],
+          "html": "<a href=\"/editorial-policy\">Editorial policy</a>"
+        },
+        {
+          "target": [
+            "a[href$=\"privacy\"]"
+          ],
+          "html": "<a href=\"/privacy\">Privacy</a>"
+        },
+        {
+          "target": [
+            "a[href$=\"terms\"]"
+          ],
+          "html": "<a href=\"/terms\">Terms</a>"
+        },
+        {
+          "target": [
+            "a[href$=\"contact\"]"
+          ],
+          "html": "<a href=\"/contact\">Contact</a>"
+        }
+      ]
+    },
+    {
+      "id": "list",
+      "impact": null,
+      "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/list?application=axeAPI",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "ol"
+          ],
+          "html": "<ol class=\"landing-reference-composed__items\">"
+        }
+      ]
+    },
+    {
+      "id": "listitem",
+      "impact": null,
+      "help": "<li> elements must be contained in a <ul> or <ol>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/listitem?application=axeAPI",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "li:nth-child(1)"
+          ],
+          "html": "<li class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "li:nth-child(2)"
+          ],
+          "html": "<li class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "li:nth-child(3)"
+          ],
+          "html": "<li class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "li:nth-child(4)"
+          ],
+          "html": "<li class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "li:nth-child(5)"
+          ],
+          "html": "<li class=\"landing-reference-composed__entry\">"
+        }
+      ]
+    },
+    {
+      "id": "meta-viewport-large",
+      "impact": null,
+      "help": "Users should be able to zoom and scale the text up to 500%",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/meta-viewport-large?application=axeAPI",
+      "tags": [
+        "cat.sensory-and-visual-cues",
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "meta[name=\"viewport\"]"
+          ],
+          "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+        }
+      ]
+    },
+    {
+      "id": "meta-viewport",
+      "impact": null,
+      "help": "Zooming and scaling must not be disabled",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/meta-viewport?application=axeAPI",
+      "tags": [
+        "cat.sensory-and-visual-cues",
+        "wcag2aa",
+        "wcag144",
+        "EN-301-549",
+        "EN-9.1.4.4",
+        "ACT",
+        "RGAAv4",
+        "RGAA-10.4.2"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "meta[name=\"viewport\"]"
+          ],
+          "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+        }
+      ]
+    },
+    {
+      "id": "nested-interactive",
+      "impact": null,
+      "help": "Interactive controls must not be nested",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/nested-interactive?application=axeAPI",
+      "tags": [
+        "cat.keyboard",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "img"
+          ],
+          "html": "<img alt=\"Conceptual illustrat...\" width=\"1600\" height=\"900\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" src=\"/images/direct-revie...\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > details:nth-child(1) > summary"
+          ],
+          "html": "<summary>What would make WebCatalog a poor fit?<span aria-hidden=\"true\">+</span></summary>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > details:nth-child(2) > summary"
+          ],
+          "html": "<summary>Will WebCatalog fix noisy or missing notifications?<span aria-hidden=\"true\">+</span></summary>"
+        },
+        {
+          "target": [
+            "details[data-faq-index=\"0\"] > summary"
+          ],
+          "html": "<summary>Should I use WebCatalog or keep browser profiles?<span aria-hidden=\"true\">+</span></summary>"
+        },
+        {
+          "target": [
+            "details[data-faq-index=\"1\"] > summary"
+          ],
+          "html": "<summary>Which plan should I choose?<span aria-hidden=\"true\">+</span></summary>"
+        },
+        {
+          "target": [
+            "details[data-faq-index=\"2\"] > summary"
+          ],
+          "html": "<summary>Will WebCatalog use less memory than my browser?<span aria-hidden=\"true\">+</span></summary>"
+        }
+      ]
+    },
+    {
+      "id": "page-has-heading-one",
+      "impact": null,
+      "help": "Page should contain a level-one heading",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/page-has-heading-one?application=axeAPI",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "html"
+          ],
+          "html": "<html lang=\"en\">"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "impact": null,
+      "help": "All page content should be contained by landmarks",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/region?application=axeAPI",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "main"
+          ],
+          "html": "<main class=\"landing-reference-co...\" data-motion-root=\"how-can-you-organize...\" data-design-profile=\"reference_composed_v...\" data-recipe-id=\"recipe-af7e9c8af1c28...\" data-fingerprint=\"af7e9c8af1c28ec607e2...\" data-hero-variant=\"media_first_offset\" data-cta-variant=\"inline_decision\" ...>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__frame"
+          ],
+          "html": "<div class=\"landing-reference-composed__frame\">"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__nav"
+          ],
+          "html": "<nav class=\"landing-reference-composed__nav\" data-motion=\"nav\"><a aria-label=\"VettedSaaSBlueprint home\" href=\"/\">VettedSaaSBlueprint</a><a href=\"/affiliate-disclosure\">Disclosure</a></nav>"
+        },
+        {
+          "target": [
+            "a[aria-label=\"VettedSaaSBlueprint home\"]"
+          ],
+          "html": "<a aria-label=\"VettedSaaSBlueprint home\" href=\"/\">VettedSaaSBlueprint</a>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__nav > a[href$=\"affiliate-disclosure\"]"
+          ],
+          "html": "<a href=\"/affiliate-disclosure\">Disclosure</a>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__hero"
+          ],
+          "html": "<section class=\"landing-reference-composed__hero\">"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__hero-intro"
+          ],
+          "html": "<div class=\"landing-reference-composed__hero-intro\" data-motion=\"hero-copy\">"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__breadcrumb"
+          ],
+          "html": "<nav class=\"landing-reference-composed__breadcrumb\" aria-label=\"Breadcrumb\"><a href=\"/#reviews\">Reviews</a><span aria-hidden=\"true\">/</span><span aria-current=\"page\">Productivity</span></nav>"
+        },
+        {
+          "target": [
+            "a[href$=\"/#reviews\"]"
+          ],
+          "html": "<a href=\"/#reviews\">Reviews</a>"
+        },
+        {
+          "target": [
+            "span[aria-current=\"page\"]"
+          ],
+          "html": "<span aria-current=\"page\">Productivity</span>"
+        },
+        {
+          "target": [
+            "h1"
+          ],
+          "html": "<h1>WebCatalog review for separate apps, account profiles and project spaces</h1>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__answer"
+          ],
+          "html": "<p class=\"landing-reference-composed__answer\">"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__hero-media"
+          ],
+          "html": "<div class=\"landing-reference-composed__hero-media\" data-motion=\"hero-media\">"
+        },
+        {
+          "target": [
+            "figure"
+          ],
+          "html": "<figure>"
+        },
+        {
+          "target": [
+            ".reviewed-article-hero-frame"
+          ],
+          "html": "<span class=\"reviewed-article-hero-frame\" data-reviewed-article-hero=\"true\">"
+        },
+        {
+          "target": [
+            "img"
+          ],
+          "html": "<img alt=\"Conceptual illustrat...\" width=\"1600\" height=\"900\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" src=\"/images/direct-revie...\">"
+        },
+        {
+          "target": [
+            "figcaption"
+          ],
+          "html": "<figcaption>Generated illustration, not a WebCatalog screenshot.</figcaption>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__hero-decision"
+          ],
+          "html": "<div class=\"landing-reference-composed__hero-decision\">"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__decision-copy"
+          ],
+          "html": "<div class=\"landing-reference-composed__decision-copy\">"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__subheadline"
+          ],
+          "html": "<p class=\"landing-reference-composed__subheadline\">"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__risk"
+          ],
+          "html": "<p class=\"landing-reference-composed__risk\">"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__cta-cluster"
+          ],
+          "html": "<div class=\"landing-reference-composed__cta-cluster\">"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__review-scope"
+          ],
+          "html": "<p class=\"landing-reference-composed__review-scope\">Documentation review<!-- --> checked <time datetime=\"2026-11-29T10:00:00.000Z\">2026-11-29</time>. No hands-on performance or security testing.</p>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__review-scope > time"
+          ],
+          "html": "<time datetime=\"2026-11-29T10:00:00.000Z\">2026-11-29</time>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__compact-disclosure"
+          ],
+          "html": "<p class=\"landing-reference-composed__compact-disclosure\">Paid-link note: <!-- -->We may earn a commission if you purchase through this link.</p>"
+        },
+        {
+          "target": [
+            "a[data-track=\"primary-cta\"]"
+          ],
+          "html": "<a class=\"landing-reference-composed__cta\" data-cta-variant=\"inline_decision\" data-track=\"primary-cta\" data-link-id=\"35c8a2e7-3847-45c0-ab42-577e246ddf35\" data-motion=\"primary-cta\" href=\"https://try.webcatalog.io/vettedsaasblueprint\" rel=\"nofollow sponsored\">"
+        },
+        {
+          "target": [
+            "a[data-track=\"primary-cta\"] > .landing-reference-composed__cta-copy"
+          ],
+          "html": "<span class=\"landing-reference-composed__cta-copy\"><span class=\"landing-reference-composed__cta-label\">Open WebCatalog's vendor site</span><span class=\"landing-reference-composed__cta-destination\">Vendor site</span></span>"
+        },
+        {
+          "target": [
+            "a[data-track=\"primary-cta\"] > .landing-reference-composed__cta-copy > .landing-reference-composed__cta-label"
+          ],
+          "html": "<span class=\"landing-reference-composed__cta-label\">Open WebCatalog's vendor site</span>"
+        },
+        {
+          "target": [
+            "a[data-track=\"primary-cta\"] > .landing-reference-composed__cta-copy > .landing-reference-composed__cta-destination"
+          ],
+          "html": "<span class=\"landing-reference-composed__cta-destination\">Vendor site</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"problem_solution\"]"
+          ],
+          "html": "<section class=\"landing-reference-composed__section\" data-section-key=\"problem_solution\" data-section-family=\"closing_manifesto\" data-motion=\"reveal\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"problem_solution\"] > .landing-reference-composed__divider[data-motion=\"divider\"]"
+          ],
+          "html": "<div class=\"landing-reference-composed__divider\" data-motion=\"divider\"></div>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"problem_solution\"] > .landing-reference-composed__section-content"
+          ],
+          "html": "<div class=\"landing-reference-composed__section-content\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"problem_solution\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>The decision in context</h2>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__prose"
+          ],
+          "html": "<div class=\"landing-reference-composed__items landing-reference-composed__prose\">"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__prose > .landing-reference-composed__entry:nth-child(1)"
+          ],
+          "html": "<p class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__prose > .landing-reference-composed__entry:nth-child(2)"
+          ],
+          "html": "<p class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__prose > .landing-reference-composed__entry:nth-child(3)"
+          ],
+          "html": "<p class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"]"
+          ],
+          "html": "<section class=\"landing-reference-composed__section\" data-section-key=\"benefits\" data-section-family=\"alternating_story\" data-motion=\"reveal\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__divider[data-motion=\"divider\"]"
+          ],
+          "html": "<div class=\"landing-reference-composed__divider\" data-motion=\"divider\"></div>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content"
+          ],
+          "html": "<div class=\"landing-reference-composed__section-content\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>What changes in the work</h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items"
+          ],
+          "html": "<div class=\"landing-reference-composed__items\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1)"
+          ],
+          "html": "<article class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > span"
+          ],
+          "html": "<span>01</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > h3"
+          ],
+          "html": "<h3>Know what each layer controls</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > small"
+          ],
+          "html": "<small>Vendor definitions for desktop apps, profiles and spaces</small>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2)"
+          ],
+          "html": "<article class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > span"
+          ],
+          "html": "<span>02</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > h3"
+          ],
+          "html": "<h3>Name accounts by the mistake they prevent</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > small"
+          ],
+          "html": "<small>Separate profile sessions and reusable profiles</small>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3)"
+          ],
+          "html": "<article class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > span"
+          ],
+          "html": "<span>03</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > h3"
+          ],
+          "html": "<h3>Make every space answer one working question</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > small"
+          ],
+          "html": "<small>Spaces group apps and account profiles in their own window</small>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4)"
+          ],
+          "html": "<article class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > span"
+          ],
+          "html": "<span>04</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > h3"
+          ],
+          "html": "<h3>Let the working setup choose the plan</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"benefits\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > small"
+          ],
+          "html": "<small>Basic limits, Pro unlimited use and Business collaboration features</small>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"]"
+          ],
+          "html": "<section class=\"landing-reference-composed__section\" data-section-key=\"proof_blocks\" data-section-family=\"decision_matrix\" data-motion=\"reveal\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__divider[data-motion=\"divider\"]"
+          ],
+          "html": "<div class=\"landing-reference-composed__divider\" data-motion=\"divider\"></div>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content"
+          ],
+          "html": "<div class=\"landing-reference-composed__section-content\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>Evidence to weigh</h2>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__section-content > p"
+          ],
+          "html": "<p>Sources reviewed <time datetime=\"2026-11-29T10:00:00.000Z\">2026-11-29</time>. Based on vendor documentation, not hands-on testing.</p>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__section-content > p > time"
+          ],
+          "html": "<time datetime=\"2026-11-29T10:00:00.000Z\">2026-11-29</time>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items"
+          ],
+          "html": "<div class=\"landing-reference-composed__items\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1)"
+          ],
+          "html": "<article class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > span"
+          ],
+          "html": "<span>Official concept and setup documentation</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > small"
+          ],
+          "html": "<small>Source type: <!-- -->Official concept and setup documentation</small>"
+        },
+        {
+          "target": [
+            "article:nth-child(1) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/solutions/dedicated-desktop-apps\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2)"
+          ],
+          "html": "<article class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > span"
+          ],
+          "html": "<span>Official profile documentation</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > p"
+          ],
+          "html": "<p>The profile guide says profiles keep cookies, sessions and browsing data separate. Open Profiles, add and name a profile, open an app with it, then sign in to the intended account. A profile may be reused across apps when those services belong to the same account context.</p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > small"
+          ],
+          "html": "<small>Source type: <!-- -->Official profile documentation</small>"
+        },
+        {
+          "target": [
+            "article:nth-child(2) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/docs/article/create-and-manage-profiles\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3)"
+          ],
+          "html": "<article class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > span"
+          ],
+          "html": "<span>Official spaces documentation</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > small"
+          ],
+          "html": "<small>Source type: <!-- -->Official spaces documentation</small>"
+        },
+        {
+          "target": [
+            "article:nth-child(3) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/solutions/spaces\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4)"
+          ],
+          "html": "<article class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > span"
+          ],
+          "html": "<span>Official settings documentation</span>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"proof_blocks\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > small"
+          ],
+          "html": "<small>Source type: <!-- -->Official settings documentation</small>"
+        },
+        {
+          "target": [
+            "article:nth-child(4) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/docs/article/setting-inheritance-and-overrides-in-the-webcatalog-desktop-app\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "article:nth-child(5)"
+          ],
+          "html": "<article class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "article:nth-child(5) > span"
+          ],
+          "html": "<span>Official plan comparison</span>"
+        },
+        {
+          "target": [
+            "article:nth-child(5) > p"
+          ],
+          "html": "<p>On 29 November 2026, Basic listed two desktop apps, two profiles and one space. Pro removed those limits. Business added shared spaces, team management and centralized billing. These plan contents are volatile, so confirm the current vendor table before buying.</p>"
+        },
+        {
+          "target": [
+            "article:nth-child(5) > small"
+          ],
+          "html": "<small>Source type: <!-- -->Official plan comparison</small>"
+        },
+        {
+          "target": [
+            "article:nth-child(5) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/pricing\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "article:nth-child(6)"
+          ],
+          "html": "<article class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "article:nth-child(6) > span"
+          ],
+          "html": "<span>Official system requirements</span>"
+        },
+        {
+          "target": [
+            "article:nth-child(6) > p"
+          ],
+          "html": "<p>The requirements page lists macOS 13 or later, Windows 10 or later, and Linux builds for x64 or ARM64. It calls Linux support experimental and limited. Check the exact operating system and managed-device rules before relying on WebCatalog for daily work.</p>"
+        },
+        {
+          "target": [
+            "article:nth-child(6) > small"
+          ],
+          "html": "<small>Source type: <!-- -->Official system requirements</small>"
+        },
+        {
+          "target": [
+            "article:nth-child(6) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/docs/article/what-are-the-system-requirements-for-the-webcatalog-desktop-app\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "article:nth-child(7)"
+          ],
+          "html": "<article class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "article:nth-child(7) > span"
+          ],
+          "html": "<span>Official browser alternative comparison</span>"
+        },
+        {
+          "target": [
+            "article:nth-child(7) > p"
+          ],
+          "html": "<p>WebCatalog's vendor-authored comparison says browser-installed apps make sense for one or two single-account sites. That is not independent comparative testing, but it identifies the lower-change option. Keep the browser when it already supplies enough separation.</p>"
+        },
+        {
+          "target": [
+            "article:nth-child(7) > small"
+          ],
+          "html": "<small>Source type: <!-- -->Official browser alternative comparison</small>"
+        },
+        {
+          "target": [
+            "article:nth-child(7) > a[rel=\"noreferrer\"]"
+          ],
+          "html": "<a href=\"https://webcatalog.io/en/blog/webcatalog-desktop-vs-progressive-web-apps\" rel=\"noreferrer\">Read official source</a>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"how_it_works\"]"
+          ],
+          "html": "<section class=\"landing-reference-composed__section\" data-section-key=\"how_it_works\" data-section-family=\"split_editorial\" data-motion=\"reveal\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"how_it_works\"] > .landing-reference-composed__divider[data-motion=\"divider\"]"
+          ],
+          "html": "<div class=\"landing-reference-composed__divider\" data-motion=\"divider\"></div>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"how_it_works\"] > .landing-reference-composed__section-content"
+          ],
+          "html": "<div class=\"landing-reference-composed__section-content\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"how_it_works\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>How it fits the workflow</h2>"
+        },
+        {
+          "target": [
+            "ol"
+          ],
+          "html": "<ol class=\"landing-reference-composed__items\">"
+        },
+        {
+          "target": [
+            "li:nth-child(1)"
+          ],
+          "html": "<li class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "li:nth-child(1) > span"
+          ],
+          "html": "<span>01</span>"
+        },
+        {
+          "target": [
+            "li:nth-child(1) > h3"
+          ],
+          "html": "<h3>Start with one consequential context</h3>"
+        },
+        {
+          "target": [
+            "li:nth-child(1) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "li:nth-child(2)"
+          ],
+          "html": "<li class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "li:nth-child(2) > span"
+          ],
+          "html": "<span>02</span>"
+        },
+        {
+          "target": [
+            "li:nth-child(2) > h3"
+          ],
+          "html": "<h3>Install only services that merit their own window</h3>"
+        },
+        {
+          "target": [
+            "li:nth-child(2) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "li:nth-child(3)"
+          ],
+          "html": "<li class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "li:nth-child(3) > span"
+          ],
+          "html": "<span>03</span>"
+        },
+        {
+          "target": [
+            "li:nth-child(3) > h3"
+          ],
+          "html": "<h3>Turn each persistent sign-in into a named profile</h3>"
+        },
+        {
+          "target": [
+            "li:nth-child(3) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "li:nth-child(4)"
+          ],
+          "html": "<li class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "li:nth-child(4) > span"
+          ],
+          "html": "<span>04</span>"
+        },
+        {
+          "target": [
+            "li:nth-child(4) > h3"
+          ],
+          "html": "<h3>Assemble the space, then narrow its exceptions</h3>"
+        },
+        {
+          "target": [
+            "li:nth-child(4) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "li:nth-child(5)"
+          ],
+          "html": "<li class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "li:nth-child(5) > span"
+          ],
+          "html": "<span>05</span>"
+        },
+        {
+          "target": [
+            "li:nth-child(5) > h3"
+          ],
+          "html": "<h3>Test the interruptions that expose a weak setup</h3>"
+        },
+        {
+          "target": [
+            "li:nth-child(5) > p"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"]"
+          ],
+          "html": "<section class=\"landing-reference-composed__section\" data-section-key=\"limitations\" data-section-family=\"proof_strip\" data-motion=\"reveal\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__divider[data-motion=\"divider\"]"
+          ],
+          "html": "<div class=\"landing-reference-composed__divider\" data-motion=\"divider\"></div>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content"
+          ],
+          "html": "<div class=\"landing-reference-composed__section-content\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>Where it may not fit</h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items"
+          ],
+          "html": "<div class=\"landing-reference-composed__items\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1)"
+          ],
+          "html": "<article class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > h3"
+          ],
+          "html": "<h3>This review is based on documentation, not a hands-on test</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > p:nth-child(2)"
+          ],
+          "html": "<p><strong>Who this affects:</strong> <!-- -->Anyone who needs measured performance, notification reliability or independent security assurance</p>"
+        },
+        {
+          "target": [
+            "article:nth-child(1) > p:nth-child(2) > strong"
+          ],
+          "html": "<strong>Who this affects:</strong>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(1) > p:nth-child(3)"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2)"
+          ],
+          "html": "<article class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > h3"
+          ],
+          "html": "<h3>Another desktop layer may duplicate a browser that already works</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > p:nth-child(2)"
+          ],
+          "html": "<p><strong>Who this affects:</strong> <!-- -->People with one or two single-account sites or a browser-profile system they can recognize reliably</p>"
+        },
+        {
+          "target": [
+            "article:nth-child(2) > p:nth-child(2) > strong"
+          ],
+          "html": "<strong>Who this affects:</strong>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(2) > p:nth-child(3)"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3)"
+          ],
+          "html": "<article class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > h3"
+          ],
+          "html": "<h3>Installation and account storage remain an IT decision</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > p:nth-child(2)"
+          ],
+          "html": "<p><strong>Who this affects:</strong> <!-- -->Managed devices, regulated teams and anyone handling sensitive client or employee accounts</p>"
+        },
+        {
+          "target": [
+            "article:nth-child(3) > p:nth-child(2) > strong"
+          ],
+          "html": "<strong>Who this affects:</strong>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(3) > p:nth-child(3)"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4)"
+          ],
+          "html": "<article class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > h3"
+          ],
+          "html": "<h3>Linux support carries a vendor warning</h3>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > p:nth-child(2)"
+          ],
+          "html": "<p><strong>Who this affects:</strong> <!-- -->Linux users and teams that need predictable support across several distributions</p>"
+        },
+        {
+          "target": [
+            "article:nth-child(4) > p:nth-child(2) > strong"
+          ],
+          "html": "<strong>Who this affects:</strong>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"limitations\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > article:nth-child(4) > p:nth-child(3)"
+          ],
+          "html": "<p>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"]"
+          ],
+          "html": "<section class=\"landing-reference-composed__section\" data-section-key=\"objection_handling\" data-section-family=\"process_timeline\" data-motion=\"reveal\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"] > .landing-reference-composed__divider[data-motion=\"divider\"]"
+          ],
+          "html": "<div class=\"landing-reference-composed__divider\" data-motion=\"divider\"></div>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"] > .landing-reference-composed__section-content"
+          ],
+          "html": "<div class=\"landing-reference-composed__section-content\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>Common objections, answered plainly</h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"] > .landing-reference-composed__section-content > .landing-reference-composed__items"
+          ],
+          "html": "<div class=\"landing-reference-composed__items\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > details:nth-child(1)"
+          ],
+          "html": "<details class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > details:nth-child(1) > summary"
+          ],
+          "html": "<summary>What would make WebCatalog a poor fit?<span aria-hidden=\"true\">+</span></summary>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > details:nth-child(2)"
+          ],
+          "html": "<details class=\"landing-reference-composed__entry\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > details:nth-child(2) > summary"
+          ],
+          "html": "<summary>Will WebCatalog fix noisy or missing notifications?<span aria-hidden=\"true\">+</span></summary>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"faq\"]"
+          ],
+          "html": "<section class=\"landing-reference-composed__section\" data-section-key=\"faq\" data-section-family=\"objection_accordion\" data-motion=\"reveal\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"faq\"] > .landing-reference-composed__divider[data-motion=\"divider\"]"
+          ],
+          "html": "<div class=\"landing-reference-composed__divider\" data-motion=\"divider\"></div>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"faq\"] > .landing-reference-composed__section-content"
+          ],
+          "html": "<div class=\"landing-reference-composed__section-content\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"faq\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>Questions before the click</h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"faq\"] > .landing-reference-composed__section-content > .landing-reference-composed__items"
+          ],
+          "html": "<div class=\"landing-reference-composed__items\">"
+        },
+        {
+          "target": [
+            "details[data-faq-index=\"0\"]"
+          ],
+          "html": "<details class=\"landing-reference-composed__entry\" data-track=\"faq-expand\" data-faq-index=\"0\">"
+        },
+        {
+          "target": [
+            "details[data-faq-index=\"0\"] > summary"
+          ],
+          "html": "<summary>Should I use WebCatalog or keep browser profiles?<span aria-hidden=\"true\">+</span></summary>"
+        },
+        {
+          "target": [
+            "details[data-faq-index=\"1\"]"
+          ],
+          "html": "<details class=\"landing-reference-composed__entry\" data-track=\"faq-expand\" data-faq-index=\"1\">"
+        },
+        {
+          "target": [
+            "details[data-faq-index=\"1\"] > summary"
+          ],
+          "html": "<summary>Which plan should I choose?<span aria-hidden=\"true\">+</span></summary>"
+        },
+        {
+          "target": [
+            "details[data-faq-index=\"2\"]"
+          ],
+          "html": "<details class=\"landing-reference-composed__entry\" data-track=\"faq-expand\" data-faq-index=\"2\">"
+        },
+        {
+          "target": [
+            "details[data-faq-index=\"2\"] > summary"
+          ],
+          "html": "<summary>Will WebCatalog use less memory than my browser?<span aria-hidden=\"true\">+</span></summary>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"closing_cta\"]"
+          ],
+          "html": "<section class=\"landing-reference-composed__section\" data-section-key=\"closing_cta\" data-section-family=\"numbered_ledger\" data-motion=\"reveal\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"closing_cta\"] > .landing-reference-composed__divider[data-motion=\"divider\"]"
+          ],
+          "html": "<div class=\"landing-reference-composed__divider\" data-motion=\"divider\"></div>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"closing_cta\"] > .landing-reference-composed__section-content"
+          ],
+          "html": "<div class=\"landing-reference-composed__section-content\">"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"closing_cta\"] > .landing-reference-composed__section-content > h2"
+          ],
+          "html": "<h2>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"closing_cta\"] > .landing-reference-composed__section-content > .landing-reference-composed__items"
+          ],
+          "html": "<div class=\"landing-reference-composed__items\">"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__closing-entry"
+          ],
+          "html": "<div class=\"landing-reference-composed__entry landing-reference-composed__closing-entry\">"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__closing-entry > p"
+          ],
+          "html": "<p>The affiliate link opens the vendor website. Check current plan and download details before you install or pay.</p>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__closing-entry > .landing-reference-composed__cta[rel=\"nofollow sponsored\"][data-cta-variant=\"inline_decision\"]"
+          ],
+          "html": "<a class=\"landing-reference-composed__cta\" data-cta-variant=\"inline_decision\" data-link-id=\"35c8a2e7-3847-45c0-ab42-577e246ddf35\" href=\"https://try.webcatalog.io/vettedsaasblueprint\" rel=\"nofollow sponsored\">"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__closing-entry > .landing-reference-composed__cta[rel=\"nofollow sponsored\"][data-cta-variant=\"inline_decision\"] > .landing-reference-composed__cta-copy"
+          ],
+          "html": "<span class=\"landing-reference-composed__cta-copy\"><span class=\"landing-reference-composed__cta-label\">Open WebCatalog's vendor site</span><span class=\"landing-reference-composed__cta-destination\">Vendor site</span></span>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__closing-entry > .landing-reference-composed__cta[rel=\"nofollow sponsored\"][data-cta-variant=\"inline_decision\"] > .landing-reference-composed__cta-copy > .landing-reference-composed__cta-label"
+          ],
+          "html": "<span class=\"landing-reference-composed__cta-label\">Open WebCatalog's vendor site</span>"
+        },
+        {
+          "target": [
+            ".landing-reference-composed__closing-entry > .landing-reference-composed__cta[rel=\"nofollow sponsored\"][data-cta-variant=\"inline_decision\"] > .landing-reference-composed__cta-copy > .landing-reference-composed__cta-destination"
+          ],
+          "html": "<span class=\"landing-reference-composed__cta-destination\">Vendor site</span>"
+        },
+        {
+          "target": [
+            "footer"
+          ],
+          "html": "<footer class=\"landing-reference-composed__footer\">"
+        },
+        {
+          "target": [
+            "footer > p"
+          ],
+          "html": "<p>This page contains an affiliate link to WebCatalog. We may earn a commission if you purchase through it. The relationship does not change our evaluation questions or limitations.</p>"
+        },
+        {
+          "target": [
+            "nav[aria-label=\"Legal and trust links\"]"
+          ],
+          "html": "<nav aria-label=\"Legal and trust links\"><a href=\"/affiliate-disclosure\">Affiliate disclosure</a><a href=\"/editorial-policy\">Editorial policy</a><a href=\"/privacy\">Privacy</a><a href=\"/terms\">Terms</a><a href=\"/contact\">Contact</a></nav>"
+        },
+        {
+          "target": [
+            "nav[aria-label=\"Legal and trust links\"] > a[href$=\"affiliate-disclosure\"]"
+          ],
+          "html": "<a href=\"/affiliate-disclosure\">Affiliate disclosure</a>"
+        },
+        {
+          "target": [
+            "a[href$=\"editorial-policy\"]"
+          ],
+          "html": "<a href=\"/editorial-policy\">Editorial policy</a>"
+        },
+        {
+          "target": [
+            "a[href$=\"privacy\"]"
+          ],
+          "html": "<a href=\"/privacy\">Privacy</a>"
+        },
+        {
+          "target": [
+            "a[href$=\"terms\"]"
+          ],
+          "html": "<a href=\"/terms\">Terms</a>"
+        },
+        {
+          "target": [
+            "a[href$=\"contact\"]"
+          ],
+          "html": "<a href=\"/contact\">Contact</a>"
+        },
+        {
+          "target": [
+            "next-route-announcer"
+          ],
+          "html": "<next-route-announcer style=\"position: absolute;\"></next-route-announcer>"
+        },
+        {
+          "target": [
+            [
+              "next-route-announcer",
+              "#__next-route-announcer__"
+            ]
+          ],
+          "html": "<div aria-live=\"assertive\" id=\"__next-route-announcer__\" role=\"alert\" style=\"position: absolute; border: 0px; height: 1px; margin: -1px; padding: 0px; width: 1px; clip: rect(0px, 0px, 0px, 0px); overflow: hidden; white-space: nowrap; overflow-wrap: normal;\"></div>"
+        }
+      ]
+    },
+    {
+      "id": "summary-name",
+      "impact": null,
+      "help": "Summary elements must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/summary-name?application=axeAPI",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2"
+      ],
+      "nodes": [
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > details:nth-child(1) > summary"
+          ],
+          "html": "<summary>What would make WebCatalog a poor fit?<span aria-hidden=\"true\">+</span></summary>"
+        },
+        {
+          "target": [
+            "section[data-section-key=\"objection_handling\"] > .landing-reference-composed__section-content > .landing-reference-composed__items > details:nth-child(2) > summary"
+          ],
+          "html": "<summary>Will WebCatalog fix noisy or missing notifications?<span aria-hidden=\"true\">+</span></summary>"
+        },
+        {
+          "target": [
+            "details[data-faq-index=\"0\"] > summary"
+          ],
+          "html": "<summary>Should I use WebCatalog or keep browser profiles?<span aria-hidden=\"true\">+</span></summary>"
+        },
+        {
+          "target": [
+            "details[data-faq-index=\"1\"] > summary"
+          ],
+          "html": "<summary>Which plan should I choose?<span aria-hidden=\"true\">+</span></summary>"
+        },
+        {
+          "target": [
+            "details[data-faq-index=\"2\"] > summary"
+          ],
+          "html": "<summary>Will WebCatalog use less memory than my browser?<span aria-hidden=\"true\">+</span></summary>"
+        }
+      ]
+    }
+  ],
+  "inapplicable": [
+    {
+      "id": "accesskeys",
+      "impact": null,
+      "help": "accesskey attribute value should be unique",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/accesskeys?application=axeAPI",
+      "tags": [
+        "cat.keyboard",
+        "best-practice"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "area-alt",
+      "impact": null,
+      "help": "Active <area> elements must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/area-alt?application=axeAPI",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.2"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "aria-braille-equivalent",
+      "impact": null,
+      "help": "aria-braille attributes must have a non-braille equivalent",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-braille-equivalent?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "aria-command-name",
+      "impact": null,
+      "help": "ARIA commands must have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-command-name?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.9.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "aria-dialog-name",
+      "impact": null,
+      "help": "ARIA dialog and alertdialog nodes should have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-dialog-name?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "best-practice"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "aria-input-field-name",
+      "impact": null,
+      "help": "ARIA input fields must have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-input-field-name?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT5.c",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.1.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "aria-meter-name",
+      "impact": null,
+      "help": "ARIA meter nodes must have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-meter-name?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag111",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "RGAAv4",
+        "RGAA-11.1.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "aria-progressbar-name",
+      "impact": null,
+      "help": "ARIA progressbar nodes must have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-progressbar-name?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag111",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "RGAAv4",
+        "RGAA-11.1.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "aria-required-children",
+      "impact": null,
+      "help": "Certain ARIA roles must contain particular children",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-required-children?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "aria-required-parent",
+      "impact": null,
+      "help": "Certain ARIA roles must be contained by particular parents",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-required-parent?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "aria-tab-name",
+      "impact": null,
+      "help": "ARIA tab nodes must have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-tab-name?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT5.c",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "aria-text",
+      "impact": null,
+      "help": "\"role=text\" should have no focusable descendants",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-text?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "best-practice"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "aria-toggle-field-name",
+      "impact": null,
+      "help": "ARIA toggle fields must have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-toggle-field-name?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT5.c",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "aria-tooltip-name",
+      "impact": null,
+      "help": "ARIA tooltip nodes must have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-tooltip-name?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "aria-treeitem-name",
+      "impact": null,
+      "help": "ARIA treeitem nodes should have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-treeitem-name?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "best-practice"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "autocomplete-valid",
+      "impact": null,
+      "help": "autocomplete attribute must be used correctly",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/autocomplete-valid?application=axeAPI",
+      "tags": [
+        "cat.forms",
+        "wcag21aa",
+        "wcag135",
+        "EN-301-549",
+        "EN-9.1.3.5",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.13.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "blink",
+      "impact": null,
+      "help": "<blink> elements are deprecated and must not be used",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/blink?application=axeAPI",
+      "tags": [
+        "cat.time-and-media",
+        "wcag2a",
+        "wcag222",
+        "section508",
+        "section508.22.j",
+        "TTv5",
+        "TT2.b",
+        "EN-301-549",
+        "EN-9.2.2.2",
+        "RGAAv4",
+        "RGAA-13.8.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "button-name",
+      "impact": null,
+      "help": "Buttons must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/button-name?application=axeAPI",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.9.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "definition-list",
+      "impact": null,
+      "help": "<dl> elements must only directly contain properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/definition-list?application=axeAPI",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.3"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "dlitem",
+      "impact": null,
+      "help": "<dt> and <dd> elements must be contained by a <dl>",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/dlitem?application=axeAPI",
+      "tags": [
+        "cat.structure",
+        "wcag2a",
+        "wcag131",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-9.3.3"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "duplicate-id-aria",
+      "impact": null,
+      "help": "IDs used in ARIA and labels must be unique",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/duplicate-id-aria?application=axeAPI",
+      "tags": [
+        "cat.parsing",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-8.2.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "empty-table-header",
+      "impact": null,
+      "help": "Table header text should not be empty",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/empty-table-header?application=axeAPI",
+      "tags": [
+        "cat.name-role-value",
+        "best-practice"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "form-field-multiple-labels",
+      "impact": null,
+      "help": "Form field must not have multiple label elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/form-field-multiple-labels?application=axeAPI",
+      "tags": [
+        "cat.forms",
+        "wcag2a",
+        "wcag332",
+        "TTv5",
+        "TT5.c",
+        "EN-301-549",
+        "EN-9.3.3.2",
+        "RGAAv4",
+        "RGAA-11.2.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "frame-focusable-content",
+      "impact": null,
+      "help": "Frames with focusable content must not have tabindex=-1",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/frame-focusable-content?application=axeAPI",
+      "tags": [
+        "cat.keyboard",
+        "wcag2a",
+        "wcag211",
+        "TTv5",
+        "TT4.a",
+        "EN-301-549",
+        "EN-9.2.1.1",
+        "RGAAv4",
+        "RGAA-7.3.2"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "frame-tested",
+      "impact": null,
+      "help": "Frames should be tested with axe-core",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/frame-tested?application=axeAPI",
+      "tags": [
+        "cat.structure",
+        "best-practice",
+        "review-item"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "frame-title-unique",
+      "impact": null,
+      "help": "Frames must have a unique title attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/frame-title-unique?application=axeAPI",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT12.d",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-2.2.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "frame-title",
+      "impact": null,
+      "help": "Frames must have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/frame-title?application=axeAPI",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.i",
+        "TTv5",
+        "TT12.d",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-2.1.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "html-xml-lang-mismatch",
+      "impact": null,
+      "help": "HTML elements with lang and xml:lang must have the same base language",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/html-xml-lang-mismatch?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2a",
+        "wcag311",
+        "EN-301-549",
+        "EN-9.3.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.3.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "input-button-name",
+      "impact": null,
+      "help": "Input buttons must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/input-button-name?application=axeAPI",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT5.c",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.9.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "input-image-alt",
+      "impact": null,
+      "help": "Image buttons must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/input-image-alt?application=axeAPI",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.3"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "label-title-only",
+      "impact": null,
+      "help": "Form elements should have a visible label",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/label-title-only?application=axeAPI",
+      "tags": [
+        "cat.forms",
+        "best-practice"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "label",
+      "impact": null,
+      "help": "Form elements must have labels",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/label?application=axeAPI",
+      "tags": [
+        "cat.forms",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.n",
+        "TTv5",
+        "TT5.c",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.1.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "landmark-banner-is-top-level",
+      "impact": null,
+      "help": "Banner landmark should not be contained in another landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/landmark-banner-is-top-level?application=axeAPI",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "landmark-contentinfo-is-top-level",
+      "impact": null,
+      "help": "Contentinfo landmark should not be contained in another landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/landmark-contentinfo-is-top-level?application=axeAPI",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "landmark-no-duplicate-banner",
+      "impact": null,
+      "help": "Document should not have more than one banner landmark",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/landmark-no-duplicate-banner?application=axeAPI",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "link-in-text-block",
+      "impact": null,
+      "help": "Links must be distinguishable without relying on color",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/link-in-text-block?application=axeAPI",
+      "tags": [
+        "cat.color",
+        "wcag2a",
+        "wcag141",
+        "TTv5",
+        "TT13.a",
+        "EN-301-549",
+        "EN-9.1.4.1",
+        "RGAAv4",
+        "RGAA-10.6.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "marquee",
+      "impact": null,
+      "help": "<marquee> elements are deprecated and must not be used",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/marquee?application=axeAPI",
+      "tags": [
+        "cat.parsing",
+        "wcag2a",
+        "wcag222",
+        "TTv5",
+        "TT2.b",
+        "EN-301-549",
+        "EN-9.2.2.2",
+        "RGAAv4",
+        "RGAA-13.8.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "meta-refresh",
+      "impact": null,
+      "help": "Delayed refresh under 20 hours must not be used",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/meta-refresh?application=axeAPI",
+      "tags": [
+        "cat.time-and-media",
+        "wcag2a",
+        "wcag221",
+        "TTv5",
+        "TT8.a",
+        "EN-301-549",
+        "EN-9.2.2.1",
+        "RGAAv4",
+        "RGAA-13.1.2"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "object-alt",
+      "impact": null,
+      "help": "<object> elements must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/object-alt?application=axeAPI",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "RGAAv4",
+        "RGAA-1.1.6"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "presentation-role-conflict",
+      "impact": null,
+      "help": "Elements marked as presentational should be consistently ignored",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/presentation-role-conflict?application=axeAPI",
+      "tags": [
+        "cat.aria",
+        "best-practice",
+        "ACT"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "role-img-alt",
+      "impact": null,
+      "help": "[role=\"img\"] elements must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/role-img-alt?application=axeAPI",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "scope-attr-valid",
+      "impact": null,
+      "help": "scope attribute should be used correctly",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/scope-attr-valid?application=axeAPI",
+      "tags": [
+        "cat.tables",
+        "best-practice"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "scrollable-region-focusable",
+      "impact": null,
+      "help": "Scrollable region must have keyboard access",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/scrollable-region-focusable?application=axeAPI",
+      "tags": [
+        "cat.keyboard",
+        "wcag2a",
+        "wcag211",
+        "wcag213",
+        "TTv5",
+        "TT4.a",
+        "EN-301-549",
+        "EN-9.2.1.1",
+        "EN-9.2.1.3",
+        "RGAAv4",
+        "RGAA-7.3.2"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "select-name",
+      "impact": null,
+      "help": "Select element must have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/select-name?application=axeAPI",
+      "tags": [
+        "cat.forms",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.n",
+        "TTv5",
+        "TT5.c",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.1.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "server-side-image-map",
+      "impact": null,
+      "help": "Server-side image maps must not be used",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/server-side-image-map?application=axeAPI",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag211",
+        "section508",
+        "section508.22.f",
+        "TTv5",
+        "TT4.a",
+        "EN-301-549",
+        "EN-9.2.1.1",
+        "RGAAv4",
+        "RGAA-1.1.4"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "skip-link",
+      "impact": null,
+      "help": "The skip-link target should exist and be focusable",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/skip-link?application=axeAPI",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-12.7.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "svg-img-alt",
+      "impact": null,
+      "help": "<svg> elements with an img role must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/svg-img-alt?application=axeAPI",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.5"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "tabindex",
+      "impact": null,
+      "help": "Elements should not have tabindex greater than zero",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/tabindex?application=axeAPI",
+      "tags": [
+        "cat.keyboard",
+        "best-practice"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "table-duplicate-name",
+      "impact": null,
+      "help": "Tables should not have the same summary and caption",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/table-duplicate-name?application=axeAPI",
+      "tags": [
+        "cat.tables",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-5.2.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "td-headers-attr",
+      "impact": null,
+      "help": "Table cell headers attributes must refer to other <th> elements in the same table",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/td-headers-attr?application=axeAPI",
+      "tags": [
+        "cat.tables",
+        "wcag2a",
+        "wcag131",
+        "section508",
+        "section508.22.g",
+        "TTv5",
+        "TT14.b",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-5.7.4"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "th-has-data-cells",
+      "impact": null,
+      "help": "Table headers in a data table must refer to data cells",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/th-has-data-cells?application=axeAPI",
+      "tags": [
+        "cat.tables",
+        "wcag2a",
+        "wcag131",
+        "section508",
+        "section508.22.g",
+        "TTv5",
+        "TT14.b",
+        "EN-301-549",
+        "EN-9.1.3.1",
+        "RGAAv4",
+        "RGAA-5.7.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "valid-lang",
+      "impact": null,
+      "help": "lang attribute must have a valid value",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/valid-lang?application=axeAPI",
+      "tags": [
+        "cat.language",
+        "wcag2aa",
+        "wcag312",
+        "TTv5",
+        "TT11.b",
+        "EN-301-549",
+        "EN-9.3.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-8.8.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "video-caption",
+      "impact": null,
+      "help": "<video> elements must have captions",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/video-caption?application=axeAPI",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag122",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT17.a",
+        "EN-301-549",
+        "EN-9.1.2.2",
+        "RGAAv4",
+        "RGAA-4.3.1"
+      ],
+      "nodes": []
+    },
+    {
+      "id": "no-autoplay-audio",
+      "impact": null,
+      "help": "<video> or <audio> elements must not play automatically",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/no-autoplay-audio?application=axeAPI",
+      "tags": [
+        "cat.time-and-media",
+        "wcag2a",
+        "wcag142",
+        "TTv5",
+        "TT2.a",
+        "EN-301-549",
+        "EN-9.1.4.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-4.10.1"
+      ],
+      "nodes": []
+    }
+  ]
+}

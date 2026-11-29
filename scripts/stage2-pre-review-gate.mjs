@@ -247,13 +247,88 @@ function validateUniquenessReport(parsed, errors) {
     "artifact_qa_issues",
   ];
   for (const key of requiredArrays) if (!Array.isArray(parsed[key])) errors.push(`${key} must be an array`);
+  const scoreKeys = [
+    "evidence_score",
+    "originality_score",
+    "conversion_score",
+    "compliance_score",
+    "readability_score",
+    "seo_safety_score",
+    "overall_score",
+  ];
+  if (parsed.score_delta_advisories !== undefined && !Array.isArray(parsed.score_delta_advisories)) {
+    errors.push("score_delta_advisories must be an array when present");
+  }
+  const scoreDeltaAdvisories = Array.isArray(parsed.score_delta_advisories) ? parsed.score_delta_advisories : [];
+  for (const [index, advisory] of scoreDeltaAdvisories.entries()) {
+    const prefix = `score_delta_advisories[${index}]`;
+    if (!advisory || typeof advisory !== "object" || Array.isArray(advisory)) {
+      errors.push(`${prefix} must be an object`);
+      continue;
+    }
+    if (advisory.type !== "score_delta_advisory") errors.push(`${prefix}.type must be score_delta_advisory`);
+    if (advisory.reason_code !== "score_proximity_requires_rationale") {
+      errors.push(`${prefix}.reason_code must be score_proximity_requires_rationale`);
+    }
+    const groupFiles = Array.isArray(advisory.files) ? advisory.files : [];
+    if (groupFiles.length < 2 || groupFiles.some((file) => typeof file !== "string" || !file)) {
+      errors.push(`${prefix}.files must contain at least two filenames`);
+    }
+    if (!Array.isArray(advisory.pairs) || advisory.pairs.length === 0) {
+      errors.push(`${prefix}.pairs must be a non-empty array`);
+      continue;
+    }
+    const threshold = parsed.thresholds?.score_delta_max;
+    if (!Number.isFinite(threshold) || advisory.threshold !== threshold) {
+      errors.push(`${prefix}.threshold must match thresholds.score_delta_max`);
+    }
+    if (!Number.isFinite(advisory.max_delta) || advisory.max_delta < 0 || advisory.max_delta > threshold) {
+      errors.push(`${prefix}.max_delta must be within the score-delta threshold`);
+    }
+    const pairFileUnion = new Set();
+    for (const [pairIndex, pair] of advisory.pairs.entries()) {
+      const pairPrefix = `${prefix}.pairs[${pairIndex}]`;
+      if (!Array.isArray(pair?.files) || pair.files.length !== 2 || pair.files.some((file) => typeof file !== "string" || !file)) {
+        errors.push(`${pairPrefix}.files must contain exactly two filenames`);
+      } else {
+        for (const file of pair.files) {
+          pairFileUnion.add(file);
+          if (!groupFiles.includes(file)) errors.push(`${pairPrefix}.files must belong to the advisory group`);
+        }
+      }
+      if (pair?.reason_code !== "score_proximity_requires_rationale") {
+        errors.push(`${pairPrefix}.reason_code must be score_proximity_requires_rationale`);
+      }
+      if (!Number.isFinite(pair?.max_delta) || pair.max_delta < 0 || pair.max_delta > threshold) {
+        errors.push(`${pairPrefix}.max_delta must be within the score-delta threshold`);
+      }
+      if (!Number.isFinite(pair?.avg_delta) || pair.avg_delta < 0 || pair.avg_delta > threshold) {
+        errors.push(`${pairPrefix}.avg_delta must be within the score-delta threshold`);
+      }
+      const deltas = pair?.deltas;
+      const deltaKeys = deltas && typeof deltas === "object" && !Array.isArray(deltas) ? Object.keys(deltas).sort() : [];
+      if (deltaKeys.length !== scoreKeys.length || deltaKeys.some((key, keyIndex) => key !== [...scoreKeys].sort()[keyIndex])
+        || scoreKeys.some((key) => !Number.isFinite(deltas?.[key]) || deltas[key] < 0 || deltas[key] > threshold)) {
+        errors.push(`${pairPrefix}.deltas must contain exactly the seven finite score deltas within the threshold`);
+      }
+    }
+    if (groupFiles.length > 0 && (pairFileUnion.size !== new Set(groupFiles).size || groupFiles.some((file) => !pairFileUnion.has(file)))) {
+      errors.push(`${prefix}.files must equal the union of pair files`);
+    }
+  }
   const findingCount =
     (parsed.duplicate_groups ?? []).length +
     (parsed.near_duplicate_groups ?? []).length +
     (parsed.semantic_pattern_groups ?? []).length +
+    (parsed.score_signature_groups ?? []).length +
     (parsed.score_delta_groups ?? []).length +
     (parsed.artifact_qa_issues ?? []).length;
   assertSummaryNumber(parsed, "finding_count", findingCount, errors);
+  if (parsed.score_delta_advisories !== undefined || parsed.summary?.score_delta_advisory_count !== undefined) {
+    const advisoryCount = scoreDeltaAdvisories.length;
+    assertSummaryNumber(parsed, "score_delta_advisory_count", advisoryCount, errors);
+    assertSummaryNumber(parsed, "warning_count", advisoryCount, errors);
+  }
   if (parsed.status === "pass" && findingCount !== 0) errors.push("pass status cannot include uniqueness findings");
 }
 

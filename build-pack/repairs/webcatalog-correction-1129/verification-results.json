@@ -1,0 +1,53 @@
+{
+  "verification": "failed",
+  "failed_check": "lint",
+  "failed_required": [
+    "lint"
+  ],
+  "checks": [
+    {
+      "name": "agent workflow",
+      "command": "node C:/Users/micha/AppData/Local/npm-cache/_npx/7c49414caf231b7c/node_modules/npm/bin/npm-cli.js run verify:agent-workflow",
+      "required": true,
+      "status": "passed",
+      "returncode": 0,
+      "duration_s": 4.618585299991537,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "reason_code": "ok"
+    },
+    {
+      "name": "lint",
+      "command": "node C:/Users/micha/AppData/Local/npm-cache/_npx/7c49414caf231b7c/node_modules/npm/bin/npm-cli.js run lint",
+      "required": true,
+      "status": "failed",
+      "returncode": 1,
+      "duration_s": 60.402115100005176,
+      "stdout_tail": "  117:266  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element\n\nD:\\Backup 4 November 2026\\Antigravity Applications Created\\Vetted SaaS B - Content Strategy and Growth Strategy\\.worktrees\\webcatalog-correction-1129\\src\\components\\landing\\StudioPage.tsx\n  166:11  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element\n\nD:\\Backup 4 November 2026\\Antigravity Applications Created\\Vetted SaaS B - Content Strategy and Growth Strategy\\.worktrees\\webcatalog-correction-1129\\src\\lib\\auth\\session.ts\n  16:10  warning  'decodeUtf8' is defined but never used  @typescript-eslint/no-unused-vars\n\nD:\\Backup 4 November 2026\\Antigravity Applications Created\\Vetted SaaS B - Content Strategy and Growth Strategy\\.worktrees\\webcatalog-correction-1129\\src\\lib\\design-references\\contracts.ts\n  108:25  warning  '_ignored' is assigned a value but never used             @typescript-eslint/no-unused-vars\n  157:22  warning  '_ignoredId' is assigned a value but never used           @typescript-eslint/no-unused-vars\n  157:47  warning  '_ignoredFingerprint' is assigned a value but never used  @typescript-eslint/no-unused-vars\n\nD:\\Backup 4 November 2026\\Antigravity Applications Created\\Vetted SaaS B - Content Strategy and Growth Strategy\\.worktrees\\webcatalog-correction-1129\\src\\lib\\landing-automation\\repository.ts\n  524:11  warning  'record' is assigned a value but never used  @typescript-eslint/no-unused-vars\n\nD:\\Backup 4 November 2026\\Antigravity Applications Created\\Vetted SaaS B - Content Strategy and Growth Strategy\\.worktrees\\webcatalog-correction-1129\\tests\\task-3-ingestion.test.ts\n  50:7  warning  'captures' is assigned a value but never used  @typescript-eslint/no-unused-vars\n\n\u2716 19 problems (2 errors, 17 warnings)",
+      "stderr_tail": "npm notice run lint\nnpm notice run eslint .",
+      "reason_code": "exit_1"
+    },
+    {
+      "name": "types",
+      "command": "node C:/Users/micha/AppData/Local/npm-cache/_npx/7c49414caf231b7c/node_modules/npm/bin/npm-cli.js run typecheck",
+      "required": true,
+      "status": "passed",
+      "returncode": 0,
+      "duration_s": 11.27607240001089,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "reason_code": "ok"
+    },
+    {
+      "name": "affected page regressions",
+      "command": "node --import tsx --test tests/reference-composed-renderer.test.ts tests/review-source-metadata.test.ts tests/landing-page-metadata.test.ts tests/article-hero-renderers.test.ts tests/codex-batch-preview.test.ts",
+      "required": true,
+      "status": "passed",
+      "returncode": 0,
+      "duration_s": 5.8042275000188965,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "reason_code": "ok"
+    }
+  ]
+}

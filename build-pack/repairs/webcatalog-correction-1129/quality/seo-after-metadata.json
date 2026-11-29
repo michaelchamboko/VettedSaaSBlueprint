@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "tool": "scan-landing-static",
+  "check": "seo",
+  "input_mode": "draft",
+  "target_dir": "src/generated/landing-pages",
+  "status": "pass",
+  "scanned_count": 1,
+  "issues": [],
+  "warnings": [
+    {
+      "code": "canonical_not_explicit",
+      "message": "Canonical metadata is not explicit in the route source.",
+      "file": null,
+      "severity": "warning"
+    }
+  ],
+  "summary": {
+    "blocker_count": 0,
+    "warning_count": 1,
+    "finding_count": 1
+  }
+}

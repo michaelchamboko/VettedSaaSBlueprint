@@ -1,0 +1,651 @@
+{
+  "target": "http://localhost:3001/landing-page-previews/how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces",
+  "capturedAt": "2026-11-29T10:41:51.504Z",
+  "freshContext": true,
+  "headless": true,
+  "httpStatus": 200,
+  "finalUrl": "http://localhost:3001/landing-page-previews/how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces",
+  "preflight": {
+    "originalTitle": "WebCatalog Review: Apps, Profiles, Spaces and Plan Fit | VettedSaaSBlueprint",
+    "mutatedTitle": "[Assessment B] WebCatalog Review: Apps, Profiles, Spaces and Plan Fit | VettedSaaSBlueprint",
+    "scriptAppended": true,
+    "scriptExecuted": true
+  },
+  "injection": {
+    "loaded": true,
+    "src": "http://localhost:8400/detect.js"
+  },
+  "state": {
+    "title": "[Assessment B] WebCatalog Review: Apps, Profiles, Spaces and Plan Fit | VettedSaaSBlueprint",
+    "detectorScriptPresent": true,
+    "overlayCandidates": [
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "✦ oversized hero headline",
+        "dataset": {},
+        "style": "position: absolute; top: 168px; left: 660.188px; width: 661.812px; height: 312.312px; z-index: 99999; box-sizing: border-box; animation-delay: 0ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "✦ oversized hero headline",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "✦ side-tab accent border",
+        "dataset": {},
+        "style": "position: absolute; top: 886.734px; left: 831.797px; width: 444px; height: 43px; z-index: 99999; box-sizing: border-box; animation-delay: 60ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "✦ side-tab accent border",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "undersized functional text",
+        "dataset": {},
+        "style": "position: absolute; top: 1014.73px; left: 851.797px; width: 213.609px; height: 19px; z-index: 99999; box-sizing: border-box; animation-delay: 120ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "undersized functional text",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; top: 1427.11px; left: 118px; width: 704px; height: 265.156px; z-index: 99999; box-sizing: border-box; animation-delay: 180ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; top: 1704.27px; left: 118px; width: 704px; height: 316.344px; z-index: 99999; box-sizing: border-box; animation-delay: 240ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; top: 2032.61px; left: 118px; width: 704px; height: 341.938px; z-index: 99999; box-sizing: border-box; animation-delay: 300ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; top: 2884.94px; left: 143px; width: 400.781px; height: 18px; z-index: 99999; box-sizing: border-box; animation-delay: 360ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; top: 3149.7px; left: 663px; width: 337.672px; height: 18px; z-index: 99999; box-sizing: border-box; animation-delay: 420ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; top: 3414.47px; left: 143px; width: 429.25px; height: 18px; z-index: 99999; box-sizing: border-box; animation-delay: 480ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; top: 3704.83px; left: 663px; width: 470.75px; height: 18px; z-index: 99999; box-sizing: border-box; animation-delay: 540ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; top: 4014.45px; left: 118px; width: 1204px; height: 28px; z-index: 99999; box-sizing: border-box; animation-delay: 600ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; top: 4330.61px; left: 143px; width: 354.328px; height: 37px; z-index: 99999; box-sizing: border-box; animation-delay: 600ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; top: 4326.05px; left: 542.328px; width: 354.328px; height: 31.0312px; z-index: 99999; box-sizing: border-box; animation-delay: 600ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; top: 4338.86px; left: 941.656px; width: 354.344px; height: 24.625px; z-index: 99999; box-sizing: border-box; animation-delay: 600ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; top: 4687.77px; left: 143px; width: 354.328px; height: 20.5px; z-index: 99999; box-sizing: border-box; animation-delay: 600ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; top: 4674.95px; left: 542.328px; width: 354.328px; height: 26.9062px; z-index: 99999; box-sizing: border-box; animation-delay: 600ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; top: 4674.95px; left: 941.656px; width: 354.344px; height: 26.9062px; z-index: 99999; box-sizing: border-box; animation-delay: 600ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; top: 5028.42px; left: 143px; width: 354.328px; height: 37px; z-index: 99999; box-sizing: border-box; animation-delay: 600ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "all-caps body text",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "✦ side-tab accent border",
+        "dataset": {},
+        "style": "position: absolute; top: 6584.95px; left: 118px; width: 292px; height: 716.656px; z-index: 99999; box-sizing: border-box; animation-delay: 600ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "✦ side-tab accent border",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "✦ side-tab accent border",
+        "dataset": {},
+        "style": "position: absolute; top: 6584.95px; left: 422px; width: 292px; height: 716.656px; z-index: 99999; box-sizing: border-box; animation-delay: 600ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "✦ side-tab accent border",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "✦ side-tab accent border",
+        "dataset": {},
+        "style": "position: absolute; top: 6584.95px; left: 726px; width: 292px; height: 716.656px; z-index: 99999; box-sizing: border-box; animation-delay: 600ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "✦ side-tab accent border",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "✦ side-tab accent border",
+        "dataset": {},
+        "style": "position: absolute; top: 6584.95px; left: 1030px; width: 292px; height: 716.656px; z-index: 99999; box-sizing: border-box; animation-delay: 600ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "✦ side-tab accent border",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; top: 7696.86px; left: 151px; width: 1171px; height: 106.375px; z-index: 99999; box-sizing: border-box; display: none;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; top: 7785.86px; left: 151px; width: 1171px; height: 80.7812px; z-index: 99999; box-sizing: border-box; display: none;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; top: 8175.48px; left: 118px; width: 1204px; height: 80.7812px; z-index: 99999; box-sizing: border-box; display: none;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; top: 8257.48px; left: 118px; width: 1204px; height: 80.7812px; z-index: 99999; box-sizing: border-box; display: none;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; top: 8339.48px; left: 118px; width: 1204px; height: 80.7812px; z-index: 99999; box-sizing: border-box; display: none;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; top: 10020.6px; left: 118px; width: 1204px; height: 29.5938px; z-index: 99999; box-sizing: border-box; animation-delay: 600ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "undersized functional text",
+        "dataset": {},
+        "style": "position: absolute; top: 10101.2px; left: 138px; width: 213.609px; height: 19px; z-index: 99999; box-sizing: border-box; animation-delay: 600ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "undersized functional text",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-overlay impeccable-visible",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; top: 10281.2px; left: 118px; width: 604px; height: 42.375px; z-index: 99999; box-sizing: border-box; animation-delay: 600ms;"
+      },
+      {
+        "tag": "div",
+        "id": "",
+        "className": "impeccable-label",
+        "text": "line length too long",
+        "dataset": {},
+        "style": "position: absolute; bottom: 100%; left: -2px; display: flex; align-items: center; white-space: nowrap; font-size: 10px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: oklch(0.14 0.018 95); line-height: 14px; background: oklch(0.84 0.19 80.46); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; border-radius: 3px 3px 0px 0px;"
+      }
+    ]
+  },
+  "consoleMessages": [
+    {
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "type": "log",
+      "text": "[HMR] connected"
+    },
+    {
+      "type": "startGroup",
+      "text": "%c[impeccable] 30 anti-patterns found color: oklch(84% 0.19 80.46); font-weight: bold"
+    },
+    {
+      "type": "log",
+      "text": "%coversized-h1%c 82px h1, 72 chars, 34vh \"WebCatalog review for separate apps, account profiles and pr\" color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%cside-tab%c border-left: 3px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%cundersized-ui-text%c 10px functional text \"Vendor site\" (below 11px floor) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%cline-length%c ~88 chars/line (aim for <80) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%cline-length%c ~88 chars/line (aim for <80) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%cline-length%c ~88 chars/line (aim for <80) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%call-caps-body%c text-transform: uppercase on 56 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%call-caps-body%c text-transform: uppercase on 47 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%call-caps-body%c text-transform: uppercase on 58 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%call-caps-body%c text-transform: uppercase on 67 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%cline-length%c ~150 chars/line (aim for <80) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%call-caps-body%c text-transform: uppercase on 53 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%call-caps-body%c text-transform: uppercase on 43 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%call-caps-body%c text-transform: uppercase on 42 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%call-caps-body%c text-transform: uppercase on 44 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%call-caps-body%c text-transform: uppercase on 37 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%call-caps-body%c text-transform: uppercase on 41 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%call-caps-body%c text-transform: uppercase on 52 chars of body text color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%cside-tab%c border-top: 4px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%cside-tab%c border-top: 4px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%cside-tab%c border-top: 4px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%cside-tab%c border-top: 4px color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%cline-length%c ~146 chars/line (aim for <80) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%cline-length%c ~146 chars/line (aim for <80) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%cline-length%c ~150 chars/line (aim for <80) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%cline-length%c ~150 chars/line (aim for <80) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%cline-length%c ~150 chars/line (aim for <80) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%cline-length%c ~150 chars/line (aim for <80) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%cundersized-ui-text%c 10px functional text \"Vendor site\" (below 11px floor) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "log",
+      "text": "%cline-length%c ~100 chars/line (aim for <80) color: oklch(84% 0.19 80.46); font-weight: bold color: inherit JSHandle@node"
+    },
+    {
+      "type": "endGroup",
+      "text": "console.groupEnd"
+    }
+  ],
+  "impeccableConsoleMessages": [
+    {
+      "type": "startGroup",
+      "text": "%c[impeccable] 30 anti-patterns found color: oklch(84% 0.19 80.46); font-weight: bold"
+    }
+  ],
+  "pageErrors": [],
+  "screenshotPath": "impeccable-overlay-headless.png",
+  "visibleHumanOverlayClaimed": false
+}

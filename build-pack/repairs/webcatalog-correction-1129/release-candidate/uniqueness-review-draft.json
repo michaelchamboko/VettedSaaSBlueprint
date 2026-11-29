@@ -1,0 +1,15 @@
+{
+  "schema_version": "LandingUniquenessReviewCandidateV1",
+  "candidate_status": "pending_independent_uniqueness_result",
+  "artifact_sha256": "3e7d3508fabb9211a24c8c5830ce6b6859b7d9a43ba0b9e7bbb0a271ba378916",
+  "artifact_fingerprint": "ea42a10f797fcd04cdd51829f59f8d33fb1f322218756ece46450403f6f08656",
+  "publish_readiness": "blocked",
+  "observed_scan_state": "Current automated scan reports only score-delta similarity. That result is not a uniqueness pass and does not establish page-level duplication.",
+  "page_specific_elements": [
+    "The buyer decision distinguishes desktop apps, account profiles and spaces.",
+    "The setup tests one consequential account context before plan selection.",
+    "The verdict separates Basic capacity, Pro individual scale, Business shared-space administration and the browser alternative."
+  ],
+  "required_before_finalization": ["Independent reviewer must resolve the current similarity signal and issue the schema-valid uniqueness result for this exact artifact fingerprint."],
+  "gate_result": null
+}

@@ -1,0 +1,40 @@
+{
+  "verification": "passed",
+  "failed_check": null,
+  "failed_required": [],
+  "checks": [
+    {
+      "name": "agent workflow",
+      "required": true,
+      "status": "passed",
+      "returncode": 0,
+      "duration_s": 3.037314300017897,
+      "reason_code": "ok"
+    },
+    {
+      "name": "lint",
+      "required": true,
+      "status": "passed",
+      "returncode": 0,
+      "duration_s": 30.21445010000025,
+      "reason_code": "ok"
+    },
+    {
+      "name": "types",
+      "required": true,
+      "status": "passed",
+      "returncode": 0,
+      "duration_s": 6.208128400001442,
+      "reason_code": "ok"
+    },
+    {
+      "name": "affected page regressions",
+      "required": true,
+      "status": "passed",
+      "returncode": 0,
+      "duration_s": 11.507247100002132,
+      "reason_code": "ok",
+      "command": "node --import tsx --test --test-concurrency=2 tests/reference-composed-renderer.test.ts tests/review-source-metadata.test.ts tests/landing-page-metadata.test.ts tests/article-hero-renderers.test.ts tests/codex-batch-preview.test.ts tests/approved-article-preview.test.ts tests/scanner-negated-guarantee.test.ts tests/landing-uniqueness-score-advisories.test.ts tests/stage2-pre-review-gate.test.ts"
+    }
+  ]
+}

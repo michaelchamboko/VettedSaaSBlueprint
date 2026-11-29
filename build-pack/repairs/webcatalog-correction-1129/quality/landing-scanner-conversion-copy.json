@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "tool": "summarize-conversion-copy-risks",
+  "input_mode": "draft",
+  "status": "fail",
+  "report_only": false,
+  "target_dir": "D:\\Backup 4 November 2026\\Antigravity Applications Created\\Vetted SaaS B - Content Strategy and Growth Strategy\\.worktrees\\webcatalog-correction-1129\\src\\generated\\landing-pages",
+  "target": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+  "scanned_count": 9,
+  "summary": {
+    "issue_count": 6,
+    "duplicate_group_count": 0,
+    "high_severity_issue_count": 4,
+    "finding_count": 6
+  },
+  "duplicate_groups": [],
+  "issues": [
+    {
+      "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+      "reason_code": "generic_hero",
+      "severity": "medium",
+      "field_path": "hero.headline",
+      "message": "Hero headline appears generic; semantic review must verify it names a concrete buyer decision or use case."
+    },
+    {
+      "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+      "reason_code": "mobile_scan_unclear",
+      "severity": "medium",
+      "field_path": "hero.subheadline",
+      "message": "Hero subheadline is long enough to weaken first-viewport scan quality on mobile."
+    },
+    {
+      "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+      "reason_code": "unsupported_hype_or_pressure",
+      "severity": "high",
+      "field_path": "benefits.3.benefit_description",
+      "message": "Visible copy contains language that requires prior evidence, review-basis, or compliance support (\\b(best|top|#1|leading|ultimate|must[-\\s]?have|guaranteed|guarantee|proven)\\b)."
+    },
+    {
+      "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+      "reason_code": "overclaimed_independence",
+      "severity": "high",
+      "field_path": "how_it_works.2.description",
+      "message": "Visible copy contains language that requires prior evidence, review-basis, or compliance support (\\b(independent|unbiased|objective|verified|tested|hands[-\\s]?on|recommended|officially approved|official partner)\\b)."
+    },
+    {
+      "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+      "reason_code": "overclaimed_independence",
+      "severity": "high",
+      "field_path": "limitations.0.limitation",
+      "message": "Visible copy contains language that requires prior evidence, review-basis, or compliance support (\\b(independent|unbiased|objective|verified|tested|hands[-\\s]?on|recommended|officially approved|official partner)\\b)."
+    },
+    {
+      "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+      "reason_code": "overclaimed_independence",
+      "severity": "high",
+      "field_path": "faq.1.answer",
+      "message": "Visible copy contains language that requires prior evidence, review-basis, or compliance support (\\b(independent|unbiased|objective|verified|tested|hands[-\\s]?on|recommended|officially approved|official partner)\\b)."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "ManualAssetProvenanceV1",
+  "recordedAt": "2026-11-29T10:23:33.2358675Z",
+  "tool": "image_gen.imagegen",
+  "source": "built-in generation followed by built-in image edit",
+  "originalOutput": "workspace-concept-original.png",
+  "finalOutput": "workspace-concept-final.png",
+  "finalSha256": "311123fac15dc607fb974a73b35c2dcbb3575d0a19fe91b631977798e9415da2",
+  "purpose": "Conceptual illustration of apps and account contexts grouped into desktop workspaces.",
+  "revisionReason": "The first generation included person-shaped markers. The second generation replaced them with abstract geometric markers.",
+  "boundary": "Generated conceptual illustration; not a WebCatalog screenshot or evidence of product behavior.",
+  "review": "Parent visually inspected the final tool output: warm neutral paper-like trays, app tiles, geometric account markers, no visible people, brand marks, interface text or fabricated product UI.",
+  "executionReference": "Native image_gen tool calls in this Codex chat; final output exec-6b3c5538-b1f3-4155-8c1d-a4a70c254aa1.png",
+  "approval": "User-authorized manual page correction; no owner-approval field asserted in the page artifact."
+}

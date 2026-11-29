@@ -1,0 +1,52 @@
+{
+  "schema_version": "LandingComplianceReviewV1",
+  "status": "pass",
+  "publish_readiness": "eligible_for_conversion_review",
+  "reason_codes": [],
+  "hard_gate_failures": [],
+  "required_changes": [],
+  "recommended_action": "pass",
+  "reviewer_context": "/root/independent_editorial_design",
+  "page_slug": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces",
+  "artifact_sha256": "3e7d3508fabb9211a24c8c5830ce6b6859b7d9a43ba0b9e7bbb0a271ba378916",
+  "artifact_fingerprint": "ea42a10f797fcd04cdd51829f59f8d33fb1f322218756ece46450403f6f08656",
+  "renderer_sha256": "9127c12939fee09214dace07e35e6f3ede2a124a8621063e452b98186210ceca",
+  "product_evidence_sha256": "9a6182a5c64d31f61abab3ebaea7b2324385bb370f5dab9b17141575e8ce8f6c",
+  "disclosure_review": {
+    "status": "pass",
+    "summary": "The local six-profile render places the plain commission disclosure immediately before the first affiliate CTA and repeats the full disclosure in the footer. It remains visible at 1440, 390 and 320 pixels in normal and reduced-motion modes."
+  },
+  "claim_review": {
+    "status": "pass",
+    "summary": "The documentation-led page resolves its eight source IDs and ten retained claims, dates volatile plan details, contains no numeric price, and explicitly excludes installation, benchmark, performance, notification-reliability and security-assessment claims."
+  },
+  "link_review": {
+    "status": "pass",
+    "exact_url": "https://try.webcatalog.io/vettedsaasblueprint",
+    "destination_http_status": 200,
+    "observed_document_statuses": [302, 307, 200],
+    "redirect_count": 2,
+    "final_visible_url": "https://webcatalog.io/en?pscd=try.webcatalog.io&ps_partner_key=MDViMDMwMTkwYThj&ps_xid=zI9R9qTy8i9Ndv&gsxid=zI9R9qTy8i9Ndv&gspk=MDViMDMwMTkwYThj",
+    "checked_at": "2026-11-29T10:47:06.601Z",
+    "interaction_boundary": "Navigation only; no click-through conversion, form, sign-up, purchase or download action was performed."
+  },
+  "renderer_review": {
+    "status": "pass",
+    "cta_label": "Explore WebCatalog",
+    "destination_label": "Vendor site",
+    "rel": "nofollow sponsored",
+    "image_caption": "Generated illustration, not a WebCatalog screenshot.",
+    "local_profiles_checked": ["1440x900-normal", "1440x900-reduced", "390x844-normal", "390x844-reduced", "320x800-normal", "320x800-reduced"]
+  },
+  "program_scope": {
+    "status": "pass_for_exact_local_authorization",
+    "summary": "approved-urls.md and the retained product-owner directive authorize the exact affiliate URL. The ProductEvidence rules are explicitly labeled as local authorization and Vetted editorial constraints, not official WebCatalog or PartnerStack partner terms. No broader program permission is asserted or required by the page's neutral vendor-site CTA and absence of offer, coupon, discount, current-price or paid-ad claims."
+  },
+  "claims_removed_or_softened": [
+    "No current numeric price, discount, trial, refund, guarantee, urgency or scarcity claim is present.",
+    "No hands-on, performance, compatibility, security, notification-delivery or account-error-reduction outcome is claimed.",
+    "The browser alternative and plan recommendation remain conditional and tied to dated documentation."
+  ],
+  "quality_warning_disposition": "The compliance score of 88 is a page-specific editorial judgment and does not prove program, link, destination or release state; those records were reviewed separately above.",
+  "release_boundary": "This review advances the exact artifact to conversion review only. It does not attest HTTPS preview, clean build, current-head review, deployment or publication."
+}

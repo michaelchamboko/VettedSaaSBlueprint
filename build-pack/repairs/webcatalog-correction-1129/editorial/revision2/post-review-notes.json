@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "WebCatalogPostIndependentRefinementV1",
+  "status": "awaiting_independent_re_review",
+  "writerContextId": "/root/research_and_draft",
+  "reviewerContextId": "/root/independent_editorial_design",
+  "completedAt": "2026-11-29T10:49:46.6902878Z",
+  "baseArtifact": {
+    "path": "pass3-wording-rhythm.json",
+    "byteSha256": "ea452dd39e3decef3a4c4d0f9e3158fd47e8606bd64e50693d30094d44b33e62",
+    "editorialFingerprint": "cd740fdc8aa554b3bbc2e3ad75e1c90307cde2230fe5f6f0326784167d09e9ec"
+  },
+  "refinedArtifact": {
+    "path": "post-review-refinement.json",
+    "byteSha256": "ba812527a856c5677d1e4db0dbf7ed438faf9c6486417ba9dee3d649cd7ef2ea",
+    "editorialFingerprint": "c6d50899479a294ebc17843fb208cfa65114759ca992d8565451f3ee63bfe3ee"
+  },
+  "reviewFindingsAddressed": [
+    {
+      "path": "problem_solution.solution",
+      "finding": "The phrase about choosing from tested capacity was abstract and awkward.",
+      "judgment": "Named the concrete capacity decision: required app, profile and space counts plus whether colleagues need a shared space."
+    },
+    {
+      "path": "how_it_works.0.description",
+      "finding": "The word trial could imply an unsupported vendor trial offer.",
+      "judgment": "Changed it to test setup while retaining the dated Basic capacity boundary."
+    },
+    {
+      "path": "cta_blocks.0.supporting_text",
+      "finding": "The phrase proves a need was strained.",
+      "judgment": "Described the observable threshold: a tested setup needing more than two apps, two profiles or one space."
+    },
+    {
+      "path": "faq.0.answer",
+      "finding": "The sentence assumed every reader's browser was already governed and used a clumsy construction.",
+      "judgment": "Removed the universal governance claim and stated the browser as the lower-change option unless Basic demonstrates a clearer context."
+    }
+  ],
+  "evidenceCoverageRepair": {
+    "claimId": "c1328f8d-6e42-4a3c-887b-b3391b2b05f1",
+    "reason": "The protected spaces proof summary combines setup flow with the shared-space locality boundary.",
+    "researchEvidenceBefore": "../../research/research-evidence.pre-independent-repair.json",
+    "researchEvidenceBeforeSha256": "12638862b055ac93c4e1834d15e394f377cb1fb93b129a6245dc93f85611a90c",
+    "researchEvidenceAfter": "../../research/research-evidence.json",
+    "researchEvidenceAfterSha256": "0d715cc28c3312a9a0c86f6bf5128a6142992d55e56b0c0c459535559e09472a",
+    "productEvidenceAfter": "../../research/product-evidence-candidate.json",
+    "productEvidenceAfterSha256": "9cf0722bf1f72a5506102066cfffeef2e8c0d5f9739435e2cdefd90868ffc466",
+    "sourceIds": ["e057a244-880f-4368-b606-43be702b55cb", "3d6682a0-ad6e-4898-a956-cb86c7c00eb1"],
+    "addedExistingExcerpts": ["Create a space", "Add apps & accounts", "Open a space when you need it, close it when you're done."],
+    "newSourcesAdded": false,
+    "retrievalDatesChanged": false
+  },
+  "verification": {
+    "changedPathsFromPass3": [
+      "problem_solution.solution",
+      "how_it_works.0.description",
+      "cta_blocks.0.supporting_text",
+      "faq.0.answer"
+    ],
+    "changedPathCount": 4,
+    "protectedFieldsPreservedFromPass3": true,
+    "beforeToRefinedEligiblePathsChanged": 32,
+    "readerVisibleWordCount": 2111,
+    "checkerPath": "checker-post-review.txt",
+    "checkerResult": "score 5/5 CLEAN",
+    "researchEvidenceSchemaValid": true,
+    "productEvidenceSchemaValid": true,
+    "sourceSnapshotHashesValid": true,
+    "addedSpaceExcerptsFoundInDecodedRetainedSnapshot": true
+  },
+  "attestations": {
+    "independentReReviewCompleted": false,
+    "finalFidelityReviewCompleted": false,
+    "editorialEvidenceV2Issued": false,
+    "releaseApproved": false
+  }
+}

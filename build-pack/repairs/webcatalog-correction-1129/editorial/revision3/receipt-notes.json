@@ -1,0 +1,21 @@
+{
+  "semanticNotes": "The final artifact preserves the conditional recommendation and evidence boundary: WebCatalog may fit recurring multi-account or grouped web-app work; Basic is the bounded setup within captured limits; Pro is for an individual's demonstrated capacity need; Business is for shared spaces and administration; and the browser remains the lower-change choice for smaller work.",
+  "exceptions": [
+    "Protected proof, limitation, disclosure, metadata, identifier, destination, source-binding, quality-score and presentation fields were not rewritten, but the independent reviewer checked them against unchanged ResearchEvidenceV2 and the complete rendered reading experience.",
+    "Two eligible prose fields were refined after the first independent revision-3 reading; immutable three-pass artifacts remain retained, and the independent reviewer re-reviewed the exact post-review artifact before this receipt.",
+    "The repository-authoritative long-form counter reports 1,996 reader-visible words across 66 visible paths; the Eleanor checker separately reports 1,190 editable-prose words and 5/5 CLEAN.",
+    "This manual five-argument receipt does not claim an EditorialExecutionV1 automation manifest or publication authority."
+  ],
+  "meaningPreserved": true,
+  "arrayOrderPreserved": true,
+  "rewriteMode": "full_article",
+  "writerModelFamily": "OpenAI Codex GPT-5.6",
+  "cleanseModelFamily": "OpenAI Codex GPT-5.6",
+  "passes": {
+    "purposeAndStructure": true,
+    "meaningAndEvidence": true,
+    "wordingAndRhythm": true,
+    "independentReview": true,
+    "finalFidelityReview": true
+  }
+}

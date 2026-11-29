@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "AffiliateDestinationCheckV1",
+  "capturedAt": "2026-11-29T10:47:06.601Z",
+  "tool": "Playwright 1.61.1 with installed Google Chrome, fresh isolated headless context",
+  "approvedUrl": "https://try.webcatalog.io/vettedsaasblueprint",
+  "initialResponseStatus": 200,
+  "initialResponseStatusText": "",
+  "documentResponses": [
+    {
+      "url": "https://try.webcatalog.io/vettedsaasblueprint",
+      "status": 302,
+      "statusText": ""
+    },
+    {
+      "url": "https://webcatalog.io/?pscd=try.webcatalog.io&ps_partner_key=MDViMDMwMTkwYThj&ps_xid=zI9R9qTy8i9Ndv&gsxid=zI9R9qTy8i9Ndv&gspk=MDViMDMwMTkwYThj",
+      "status": 307,
+      "statusText": ""
+    },
+    {
+      "url": "https://webcatalog.io/en?pscd=try.webcatalog.io&ps_partner_key=MDViMDMwMTkwYThj&ps_xid=zI9R9qTy8i9Ndv&gsxid=zI9R9qTy8i9Ndv&gspk=MDViMDMwMTkwYThj",
+      "status": 200,
+      "statusText": ""
+    }
+  ],
+  "finalUrl": "https://webcatalog.io/en?pscd=try.webcatalog.io&ps_partner_key=MDViMDMwMTkwYThj&ps_xid=zI9R9qTy8i9Ndv&gsxid=zI9R9qTy8i9Ndv&gspk=MDViMDMwMTkwYThj",
+  "finalTitle": "WebCatalog – A home for your apps and accounts",
+  "finalOrigin": "https://webcatalog.io",
+  "requestFailures": [],
+  "consoleErrors": [],
+  "interactionBoundary": "Navigation only. No page clicks, form actions, sign-up, purchase, download, or conversion action was performed."
+}

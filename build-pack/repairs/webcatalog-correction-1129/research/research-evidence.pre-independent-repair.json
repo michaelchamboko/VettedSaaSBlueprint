@@ -1,0 +1,192 @@
+{
+  "id": "webcatalog-manual-research-20261129",
+  "createdAt": "2026-11-29T10:14:54.3114317Z",
+  "importId": "article-c23a6320-0ba7-45e3-88dd-9160ce979f18",
+  "sourceFingerprint": "860f40f630bdc9b771ca7871a80ec8698be36c3206bc2993d4dada2b8b5849c5",
+  "requirementRevision": "article-workflow:2",
+  "schemaVersion": "ResearchEvidenceV2",
+  "sources": [
+    {
+      "id": "3d6682a0-ad6e-4898-a956-cb86c7c00eb1",
+      "url": "https://webcatalog.io/en/pricing",
+      "retrievedAt": "2026-11-29T10:00:00.5495899Z",
+      "snapshotRef": {
+        "path": "build-pack/repairs/webcatalog-correction-1129/research/snapshots/pricing.html",
+        "sha256": "a7508544589b07069e4f7ff7c9ed7b49b71f9cef4ec707d89e999e9813401efd"
+      }
+    },
+    {
+      "id": "e057a244-880f-4368-b606-43be702b55cb",
+      "url": "https://webcatalog.io/en/solutions/spaces",
+      "retrievedAt": "2026-11-29T10:00:00.5535510Z",
+      "snapshotRef": {
+        "path": "build-pack/repairs/webcatalog-correction-1129/research/snapshots/spaces.html",
+        "sha256": "192580e1a99ab912c5bd38be1da963786d747e8d68cd1787c606ddf3ead293fc"
+      }
+    },
+    {
+      "id": "a1098554-ed4c-45c5-9d2e-77db7c310bbb",
+      "url": "https://webcatalog.io/en/docs/article/create-and-manage-profiles",
+      "retrievedAt": "2026-11-29T10:00:00.5509399Z",
+      "snapshotRef": {
+        "path": "build-pack/repairs/webcatalog-correction-1129/research/snapshots/profiles.html",
+        "sha256": "ca28544297e3dcb5317af242f77dfa620a20fa53327f55224264858b1a9c0ded"
+      }
+    },
+    {
+      "id": "b2c0d3aa-34c4-4a30-9422-d7142ab45687",
+      "url": "https://webcatalog.io/en/solutions/multiple-account-management",
+      "retrievedAt": "2026-11-29T10:00:00.5477502Z",
+      "snapshotRef": {
+        "path": "build-pack/repairs/webcatalog-correction-1129/research/snapshots/multiple-accounts.html",
+        "sha256": "4649840dae1232234382a84b57dc1faffd271ac30b0e3190515b1a00081a52d2"
+      }
+    },
+    {
+      "id": "c3202295-ff10-42e3-a44c-974d457ac16d",
+      "url": "https://webcatalog.io/en/solutions/dedicated-desktop-apps",
+      "retrievedAt": "2026-11-29T10:00:00.5461618Z",
+      "snapshotRef": {
+        "path": "build-pack/repairs/webcatalog-correction-1129/research/snapshots/desktop-apps.html",
+        "sha256": "f67ac6d9e734d46b89b2b3883b484b6b439723454ee1268907829bc68711442e"
+      }
+    },
+    {
+      "id": "d449164d-7f6d-41ad-9d5d-e13199f30765",
+      "url": "https://webcatalog.io/en/docs/article/setting-inheritance-and-overrides-in-the-webcatalog-desktop-app",
+      "retrievedAt": "2026-11-29T10:00:00.5522585Z",
+      "snapshotRef": {
+        "path": "build-pack/repairs/webcatalog-correction-1129/research/snapshots/settings-inheritance.html",
+        "sha256": "fb760f3a114f078f2e9c22169426e5533b3645a3549c0e5131b6bbcbfa3e446f"
+      }
+    },
+    {
+      "id": "f25eea49-c980-45a9-adcb-073c661a1922",
+      "url": "https://webcatalog.io/en/docs/article/what-are-the-system-requirements-for-the-webcatalog-desktop-app",
+      "retrievedAt": "2026-11-29T10:00:00.5550050Z",
+      "snapshotRef": {
+        "path": "build-pack/repairs/webcatalog-correction-1129/research/snapshots/system-requirements.html",
+        "sha256": "c6996f50c0ebfd7b788ff5a86db63c5f8577e5e326787168785e7fc71df397b1"
+      }
+    },
+    {
+      "id": "f5b4610c-f31b-4619-92b8-012f785ccf5f",
+      "url": "https://webcatalog.io/en/blog/webcatalog-desktop-vs-progressive-web-apps",
+      "retrievedAt": "2026-11-29T10:00:00.5212453Z",
+      "snapshotRef": {
+        "path": "build-pack/repairs/webcatalog-correction-1129/research/snapshots/browser-alternative.html",
+        "sha256": "5a7db5510e9e7dd5ed768c02a28dfd767a7ec1d77bef9d4eda154a04afa29e5d"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "b4650b67-b90c-42bd-9a30-b679f00e31d4",
+      "text": "A WebCatalog desktop app is a site-specific browser window; a profile separates an account's cookies, sessions, and browsing data; a space groups apps and profiles for a client, project, or other context.",
+      "sourceIds": ["c3202295-ff10-42e3-a44c-974d457ac16d", "a1098554-ed4c-45c5-9d2e-77db7c310bbb", "e057a244-880f-4368-b606-43be702b55cb"],
+      "excerptLocations": [
+        {"sourceId": "c3202295-ff10-42e3-a44c-974d457ac16d", "quote": "Each app is a site-specific browser: the web version of the service in its own browser, with its own cookies, sessions, and extensions."},
+        {"sourceId": "a1098554-ed4c-45c5-9d2e-77db7c310bbb", "quote": "Each profile keeps its cookies, sessions, and browsing data separate"},
+        {"sourceId": "e057a244-880f-4368-b606-43be702b55cb", "quote": "Each space opens in its own window. Profiles keep the accounts you use within it separate."}
+      ],
+      "limitations": ["These are vendor definitions. This correction did not independently inspect the installed application."]
+    },
+    {
+      "id": "c5402b8e-acde-45f5-b4c1-4cedefafad31",
+      "text": "The vendor's documented desktop-app flow is to find an app in the catalog or paste a URL, install it, then open it from the operating system as its own window.",
+      "sourceIds": ["c3202295-ff10-42e3-a44c-974d457ac16d"],
+      "excerptLocations": [
+        {"sourceId": "c3202295-ff10-42e3-a44c-974d457ac16d", "quote": "Search the catalog, or paste the URL of any website."},
+        {"sourceId": "c3202295-ff10-42e3-a44c-974d457ac16d", "quote": "It lands in your Dock, Start menu, or app launcher with its own icon."}
+      ],
+      "limitations": ["The vendor describes this as a three-step flow; no timing or ease claim is adopted here."]
+    },
+    {
+      "id": "a2154332-4404-45ae-9aa9-505d50e33cd6",
+      "text": "To add an account context, the vendor directs users to Profiles, Add profile, name the profile, open an app with it, and sign in. A profile can be reused across desktop apps. Deleting it removes local browsing data and signed-in sessions without deleting the website accounts.",
+      "sourceIds": ["a1098554-ed4c-45c5-9d2e-77db7c310bbb"],
+      "excerptLocations": [
+        {"sourceId": "a1098554-ed4c-45c5-9d2e-77db7c310bbb", "quote": "Go to Profiles. Select Add profile. Give your profile a name and customize it if needed."},
+        {"sourceId": "a1098554-ed4c-45c5-9d2e-77db7c310bbb", "quote": "You can reuse the same profile across multiple desktop apps."},
+        {"sourceId": "a1098554-ed4c-45c5-9d2e-77db7c310bbb", "quote": "Deleting a profile removes its local browsing data and signed-in sessions from WebCatalog Desktop. It does not delete your accounts with the websites or services you used."}
+      ],
+      "limitations": ["Deleting a profile removes its local browsing data and signed-in sessions, so deletion should not be presented as a harmless naming change."]
+    },
+    {
+      "id": "e0f69b0b-e7a6-45aa-9fa2-7a50b68f674a",
+      "text": "The vendor's space flow is to create and name a space, add the needed apps and account profiles, then open that space when the context is needed and close it when finished.",
+      "sourceIds": ["e057a244-880f-4368-b606-43be702b55cb"],
+      "excerptLocations": [
+        {"sourceId": "e057a244-880f-4368-b606-43be702b55cb", "quote": "Create a space"},
+        {"sourceId": "e057a244-880f-4368-b606-43be702b55cb", "quote": "Add apps & accounts"},
+        {"sourceId": "e057a244-880f-4368-b606-43be702b55cb", "quote": "Open a space when you need it, close it when you're done."}
+      ],
+      "limitations": ["The page may explain this supported workflow but must not imply that the correction team performed it."]
+    },
+    {
+      "id": "b7e5f635-13cf-4f45-a466-67e80244897a",
+      "text": "Vendor documentation says account profiles can be selected without signing out, and its comparison describes Cmd or Ctrl plus a number for switching. It also says notifications, sounds, or badges can be muted per account.",
+      "sourceIds": ["b2c0d3aa-34c4-4a30-9422-d7142ab45687", "f5b4610c-f31b-4619-92b8-012f785ccf5f"],
+      "excerptLocations": [
+        {"sourceId": "b2c0d3aa-34c4-4a30-9422-d7142ab45687", "quote": "Keep each account signed in separately. Just click the one you want to use."},
+        {"sourceId": "f5b4610c-f31b-4619-92b8-012f785ccf5f", "quote": "Cmd or Ctrl plus a number switches between them."},
+        {"sourceId": "f5b4610c-f31b-4619-92b8-012f785ccf5f", "quote": "you can mute notifications, sounds, or the badge for any of them."}
+      ],
+      "limitations": ["Notification and badge behavior depends on the underlying web app and operating-system permissions; the correction did not run notification delivery tests."]
+    },
+    {
+      "id": "d78bb11c-750b-4ee0-9ea2-2f9459d6385e",
+      "text": "Settings inherit from global to app or space to profile where a more specific setting exists, and a more specific override can change one context without changing the others.",
+      "sourceIds": ["d449164d-7f6d-41ad-9d5d-e13199f30765"],
+      "excerptLocations": [
+        {"sourceId": "d449164d-7f6d-41ad-9d5d-e13199f30765", "quote": "Global settings apply to all installed apps and spaces."},
+        {"sourceId": "d449164d-7f6d-41ad-9d5d-e13199f30765", "quote": "You can change a setting for a specific app, space, or profile without affecting others."}
+      ],
+      "limitations": ["The vendor notes that not every setting is available at every level."]
+    },
+    {
+      "id": "50c6f391-f6b4-453d-893a-1b173a538121",
+      "text": "At retrieval, Basic listed 2 desktop apps, 2 profiles, and 1 space; Pro listed unlimited desktop apps, profiles, and spaces; Business added shared spaces, team management, and centralized billing.",
+      "sourceIds": ["3d6682a0-ad6e-4898-a956-cb86c7c00eb1"],
+      "excerptLocations": [
+        {"sourceId": "3d6682a0-ad6e-4898-a956-cb86c7c00eb1", "quote": "2 desktop apps"},
+        {"sourceId": "3d6682a0-ad6e-4898-a956-cb86c7c00eb1", "quote": "Unlimited desktop apps"},
+        {"sourceId": "3d6682a0-ad6e-4898-a956-cb86c7c00eb1", "quote": "Shared spaces"}
+      ],
+      "limitations": ["Pricing and plan contents can change. Readers should verify the current comparison at the vendor site before choosing."],
+      "price": {"amount": 5, "currency": "USD", "period": "per month, billed annually", "plan": "Pro", "restrictions": ["Vendor price captured 29 November 2026", "Taxes excluded", "Regional checkout terms may differ"]}
+    },
+    {
+      "id": "c1328f8d-6e42-4a3c-887b-b3391b2b05f1",
+      "text": "The vendor says shared spaces distribute the apps, profiles, folders, and space name, while each person's logins, bookmarks, settings, and browsing data remain on that person's computer.",
+      "sourceIds": ["e057a244-880f-4368-b606-43be702b55cb", "3d6682a0-ad6e-4898-a956-cb86c7c00eb1"],
+      "excerptLocations": [
+        {"sourceId": "e057a244-880f-4368-b606-43be702b55cb", "quote": "The apps, profiles, folders, and space name are shared with everyone. Logins, bookmarks, settings, and browsing data stay on each person's computer."},
+        {"sourceId": "3d6682a0-ad6e-4898-a956-cb86c7c00eb1", "quote": "Business"}
+      ],
+      "limitations": ["Shared spaces are a Business-plan feature in the retrieved pricing page. This does not replace an organization's access, security, or data-handling review."]
+    },
+    {
+      "id": "f982afc4-33b4-40bc-8131-1b22e257df1e",
+      "text": "The retrieved requirements page lists macOS 13 or later on Apple silicon or Intel, Windows 10 or later on x64 or ARM64, and Linux on x64 or ARM64, with Linux support described as experimental and limited.",
+      "sourceIds": ["f25eea49-c980-45a9-adcb-073c661a1922"],
+      "excerptLocations": [
+        {"sourceId": "f25eea49-c980-45a9-adcb-073c661a1922", "quote": "macOS 13 or later on Apple silicon or Intel"},
+        {"sourceId": "f25eea49-c980-45a9-adcb-073c661a1922", "quote": "Windows 10 or later on x64 or ARM64"},
+        {"sourceId": "f25eea49-c980-45a9-adcb-073c661a1922", "quote": "Linux support is experimental and limited."}
+      ],
+      "limitations": ["The page should state the Linux qualification and direct managed-device users to their IT policy."]
+    },
+    {
+      "id": "a985ade0-6a15-42b8-a9a8-e9389c9152c2",
+      "text": "A browser-installed app or ordinary browser profile remains the lower-change alternative when the buyer needs only one or two sites, one account per app, and does not need WebCatalog's cross-app spaces.",
+      "sourceIds": ["f5b4610c-f31b-4619-92b8-012f785ccf5f", "c3202295-ff10-42e3-a44c-974d457ac16d"],
+      "excerptLocations": [
+        {"sourceId": "f5b4610c-f31b-4619-92b8-012f785ccf5f", "quote": "Browser-installed apps make sense if you only want one or two sites in their own windows, each with a single account"},
+        {"sourceId": "c3202295-ff10-42e3-a44c-974d457ac16d", "quote": "Use built-in app installation"}
+      ],
+      "limitations": ["The comparison source is written by WebCatalog. The recommendation must remain conditional and should not claim independent comparative testing."]
+    }
+  ],
+  "freshness": "Eight first-party WebCatalog pages were captured on 29 November 2026. Volatile plan, price, system-support, and feature claims require a fresh vendor check before any later publication date. No hands-on product test was performed."
+}

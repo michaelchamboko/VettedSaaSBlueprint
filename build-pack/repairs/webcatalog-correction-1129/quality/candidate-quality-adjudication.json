@@ -1,0 +1,75 @@
+{
+  "schema_version": "LandingCandidateQualityAdjudicationV1",
+  "status": "blocked",
+  "reviewer_context_id": "/root/independent_editorial_design",
+  "candidate_sha256": "ba812527a856c5677d1e4db0dbf7ed438faf9c6486417ba9dee3d649cd7ef2ea",
+  "raw_summary": {
+    "path": "landing-candidate-quality-summary.json",
+    "status": "fail",
+    "check_count": 16,
+    "static_pass_count": 12,
+    "failed_groups": [
+      "seo",
+      "summarize-page-duplicates",
+      "summarize-compliance-risks",
+      "summarize-conversion-copy-risks"
+    ],
+    "preserved": true,
+    "overridden": false
+  },
+  "authority": {
+    "specialist_reviews_are_repair_inputs": true,
+    "manual_review_may_reject_semantic_false_positives": true,
+    "manual_review_may_claim_scanner_pass": false,
+    "manual_review_may_override_publication_score_thresholds": false
+  },
+  "real_blockers": [
+    {
+      "kind": "seo_source_shape",
+      "paths": ["route title metadata", "route description metadata", "canonical metadata"],
+      "disposition": "repair_route_source_and_rerun"
+    },
+    {
+      "kind": "quality_score_thresholds",
+      "paths": ["quality_scores.evidence_score", "quality_scores.compliance_score"],
+      "observed": [0, 0],
+      "required_minimums": [70, 80],
+      "disposition": "blocked_no_supported_manual_override"
+    }
+  ],
+  "compliance_findings": [
+    {"path":"hero.risk_reversal","disposition":"false_positive","cause":"unbounded ratings pattern matches operating-system"},
+    {"path":"problem_solution.solution","disposition":"false_positive","cause":"unbounded ratings pattern matches migrating"},
+    {"path":"benefits.3.benefit_description","disposition":"false_positive","cause":"top tier names plan level, not superiority"},
+    {"path":"how_it_works.2.description","disposition":"false_positive","cause":"negated reviewer-testing statement"},
+    {"path":"limitations.0.limitation","disposition":"false_positive","cause":"negated hands-on testing statement"},
+    {"path":"limitations.0.who_it_affects","disposition":"false_positive","cause":"names absent assurance needed by reader"},
+    {"path":"limitations.2.mitigation","disposition":"false_positive","cause":"negated security-assessment statement"},
+    {"path":"cta_blocks.0.supporting_text","disposition":"false_positive","cause":"tested setup refers to buyer evaluation"},
+    {"path":"faq.1.answer","disposition":"false_positive","cause":"tested setup refers to buyer evaluation"},
+    {"path":"faq.2.answer","disposition":"false_positive","cause":"unbounded SSO pattern matches processor"}
+  ],
+  "uniqueness_review": {
+    "status": "pass",
+    "duplicate_groups": 0,
+    "near_duplicate_groups": 0,
+    "artifact_findings": "five repeated regex false positives",
+    "reason": "distinct buyer task, evidence need, limitations and verification action"
+  },
+  "conversion_review": {
+    "status": "pass_pending_visual_confirmation",
+    "generic_hero": "false_positive",
+    "mobile_subheadline_length": "visual_advisory",
+    "high_severity_findings": "four regex false positives",
+    "reason": "direct fit answer, poor-fit guidance, visible disclosure and destination-honest CTA"
+  },
+  "score_policy": {
+    "historical_scores_reused": false,
+    "scores_invented": false,
+    "external_manual_override_found": false,
+    "artifact_fingerprint_changes_when_scores_change": true,
+    "current_editorial_receipt_reusable_after_score_change": false
+  },
+  "recommended_action": "repair_machine_gates_then_rerun",
+  "release_eligible": false
+}

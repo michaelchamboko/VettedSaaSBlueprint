@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "WebCatalogEditorialRevisionTraceV1",
+  "status": "ready_for_independent_review",
+  "contextId": "/root/research_and_draft",
+  "completedAt": "2026-11-29T11:10:26.5719988Z",
+  "revision": "slopmonster-full-rewrite-v2:8bf609edfaeed844f1d03bb6b69f80dc21728c8b",
+  "rewriteMode": "full_article",
+  "baselineReason": "A genuine final-page assessment supplied publication-bound quality judgments. Revision 3 freezes those seven scores before editorial rewriting.",
+  "qualityAssessment": {
+    "path": "quality/page-specific-quality-assessment.json",
+    "scores": {"evidence_score":84,"originality_score":89,"conversion_score":84,"compliance_score":88,"readability_score":84,"seo_safety_score":89,"overall_score":86},
+    "judgmentBoundary": "These numbers are documented assessment judgments, not measurements or fabricated pass marks."
+  },
+  "researchEvidence": {
+    "path": "../../research/research-evidence.json",
+    "byteSha256": "0d715cc28c3312a9a0c86f6bf5128a6142992d55e56b0c0c459535559e09472a",
+    "unchangedInRevision3": true
+  },
+  "artifacts": [
+    {"stage":"before","path":"before.json","byteSha256":"2fc5e0500ef9f644372c48de862df7cb9ead9273c80e45e830683f85d5e2c726","editorialFingerprint":"7f4378d45a1df23cd2c0e530079ecb6379836494b14772b98fe55baa441bc486"},
+    {"stage":"purposeAndStructure","path":"pass1-purpose-structure.json","byteSha256":"cf56b76d34472d7db6106550e177c14466a72be14f4fb997e4c7989a07105dc0","editorialFingerprint":"9b1fca6106f0c04928a38be96d1a69a9c1c0dae0a18b5b9de02ce8ef08c8ec5f"},
+    {"stage":"meaningAndEvidence","path":"pass2-meaning-evidence.json","byteSha256":"46863beaae47b5c17b604073737ff4325d08c0e74ecd01a3861b3a5a08857c10","editorialFingerprint":"77a3de0b6a4ed66ba34ee04d21287dd2f1fff6cb76d6c25d9f1654bb558e0d1b"},
+    {"stage":"wordingAndRhythm","path":"pass3-wording-rhythm.json","byteSha256":"4038cdb5e097f21fc4ec6180ebea054f20c34dcf053c456932b8ec9e9a436b49","editorialFingerprint":"fd77e70d8562d923b9621486be0fb0cc3164a0289c9ead18600a3c1ab51bf0a1"}
+  ],
+  "passes": {
+    "purposeAndStructure": {
+      "completed": true,
+      "input": "before.json",
+      "output": "pass1-purpose-structure.json",
+      "changedEligiblePaths": 32,
+      "findings": ["The score-bound baseline needed a fresh full-field rewrite rather than reuse of the valid revision-2 receipt.","The decision flow needed to keep account identity and grouped context ahead of plan selection.","Each step and benefit needed a direct reader action or consequence."],
+      "judgment": "Rewrote all 32 eligible fields around one bounded context test, explicit account naming, a narrow space boundary, browser decline conditions and demonstrated plan need."
+    },
+    "meaningAndEvidence": {
+      "completed": true,
+      "input": "pass1-purpose-structure.json",
+      "output": "pass2-meaning-evidence.json",
+      "changedEligiblePaths": 8,
+      "findings": ["The hero needed a tighter product definition and documentation boundary.","Profile deletion required the website-account distinction.","Plan, notification and upgrade wording needed to retain captured-date and non-testing limits."],
+      "judgment": "Refined eight factual fields without changing claims, sources, IDs, prices, protected proof text or the compound spaces binding."
+    },
+    "wordingAndRhythm": {
+      "completed": true,
+      "input": "pass2-meaning-evidence.json",
+      "output": "pass3-wording-rhythm.json",
+      "changedEligiblePaths": 13,
+      "findings": ["Several long sentences carried two decisions at once.","The headline needed to state the how-to outcome without repeating the review keyword already retained in metadata.","A few semicolon constructions interrupted scanning."],
+      "judgment": "Shortened the hero, split dense sentences, used concrete verbs and retained every evidence caution. The final checker remained 5/5 CLEAN."
+    }
+  },
+  "verification": {
+    "eligibleProsePaths": 32,
+    "beforeToFinalChangedPaths": 32,
+    "passChangedPathCounts": [32,8,13],
+    "protectedFieldsPreserved": true,
+    "arrayOrderPreserved": true,
+    "meaningPreserved": true,
+    "readerVisibleWordCount": 2000,
+    "finalCheckerPath": "checker-final.txt",
+    "finalCheckerResult": "score 5/5 CLEAN"
+  },
+  "reviewState": {
+    "independentReviewCompleted": false,
+    "finalFidelityReviewCompleted": false,
+    "editorialEvidenceV2Issued": false,
+    "releaseApproved": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "semanticNotes": "The final artifact preserves the conditional recommendation and evidence boundary: WebCatalog fits recurring multi-account or grouped web-app work, Basic is the bounded proof-of-fit setup, Pro is for a tested individual setup beyond Basic, Business is for shared spaces and administration, and the browser remains the lower-change choice for smaller work.",
+  "exceptions": [
+    "Protected proof, limitation, disclosure, metadata, identifier, destination, source-binding, score and presentation fields were not rewritten, but the independent reviewer checked them against ResearchEvidenceV2 and the complete rendered reading experience.",
+    "Four allowed prose fields were refined after the first independent cleanse findings; immutable pass-three bytes remain retained, and the reviewer re-reviewed the exact post-review artifact before this receipt.",
+    "This manual five-argument receipt does not claim an EditorialExecutionV1 automation manifest or publication authority."
+  ],
+  "meaningPreserved": true,
+  "arrayOrderPreserved": true,
+  "rewriteMode": "full_article",
+  "writerModelFamily": "OpenAI Codex GPT-5.6",
+  "cleanseModelFamily": "OpenAI Codex GPT-5.6",
+  "passes": {
+    "purposeAndStructure": true,
+    "meaningAndEvidence": true,
+    "wordingAndRhythm": true,
+    "independentReview": true,
+    "finalFidelityReview": true
+  }
+}

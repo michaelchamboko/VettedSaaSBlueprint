@@ -1,0 +1,187 @@
+{
+  "clustering": {
+    "advisory": "",
+    "clusterCount": 1,
+    "maxClusterSize": 1
+  },
+  "humanBlocks": {
+    "plannedVerification": "[loop] Verification suite\nRunning 4 required repo-aware checks:\n1. agent workflow \u2014 node C:/Users/micha/AppData/Local/npm-cache/_npx/7c49414caf231b7c/node_modules/npm/bin/npm-cli.js run verify:agent-workflow (cwd: .)\n2. lint \u2014 node C:/Users/micha/AppData/Local/npm-cache/_npx/7c49414caf231b7c/node_modules/npm/bin/npm-cli.js run lint (cwd: .)\n3. types \u2014 node C:/Users/micha/AppData/Local/npm-cache/_npx/7c49414caf231b7c/node_modules/npm/bin/npm-cli.js run typecheck (cwd: .)\n4. affected page regressions \u2014 node --import tsx --test --test-concurrency=2 tests/reference-composed-renderer.test.ts tests/review-source-metadata.test.ts tests/landing-page-metadata.test.ts tests/article-hero-renderers.test.ts tests/codex-batch-preview.test.ts tests/approved-article-preview.test.ts tests/scanner-negated-guarantee.test.ts tests/landing-uniqueness-score-advisories.test.ts tests/stage2-pre-review-gate.test.ts (cwd: .)",
+    "profileBlocksProvisional": false,
+    "profileIntro": "[loop] Repo-aware verification profile\nProfile: michaelchamboko/VettedSaaSBlueprint\nChecks:\n1. agent workflow \u2014 node C:/Users/micha/AppData/Local/npm-cache/_npx/7c49414caf231b7c/node_modules/npm/bin/npm-cli.js run verify:agent-workflow (cwd: ., required)\n2. lint \u2014 node C:/Users/micha/AppData/Local/npm-cache/_npx/7c49414caf231b7c/node_modules/npm/bin/npm-cli.js run lint (cwd: ., required)\n3. types \u2014 node C:/Users/micha/AppData/Local/npm-cache/_npx/7c49414caf231b7c/node_modules/npm/bin/npm-cli.js run typecheck (cwd: ., required)\n4. affected page regressions \u2014 node --import tsx --test --test-concurrency=2 tests/reference-composed-renderer.test.ts tests/review-source-metadata.test.ts tests/landing-page-metadata.test.ts tests/article-hero-renderers.test.ts tests/codex-batch-preview.test.ts tests/approved-article-preview.test.ts tests/scanner-negated-guarantee.test.ts tests/landing-uniqueness-score-advisories.test.ts tests/stage2-pre-review-gate.test.ts (cwd: ., required)"
+  },
+  "judgeResults": {},
+  "loopStatus": {
+    "actionableThreadFingerprint": "6e054203df3bad3e0053beca7ef8cf16dfec07ee04eb3125ad891fa0fdad6c9b",
+    "addressedByReplyThreads": 0,
+    "agentLogin": "michaelchamboko",
+    "dryRun": false,
+    "judge": {
+      "mode": "off",
+      "phase": "cycle",
+      "ran": false,
+      "skip_reason": "mode='off' + phase='cycle' \u2192 no-op"
+    },
+    "limitReached": false,
+    "noProgressDetected": true,
+    "pageLimitWarnings": [],
+    "reReviewLimit": 3,
+    "reReviewRequests": 1,
+    "resolvedAddressedByReplyThreads": 0,
+    "resolvedOutdatedThreads": 0,
+    "sessionCycle": 1,
+    "severityCounts": {
+      "medium": 1
+    },
+    "unresolvedOutdatedThreads": 0
+  },
+  "pullRequest": {
+    "baseRepository": {
+      "nameWithOwner": "michaelchamboko/VettedSaaSBlueprint"
+    },
+    "comments": {
+      "nodes": [
+        {
+          "author": {
+            "__typename": "Bot",
+            "login": "vercel"
+          },
+          "body": "[vc]: #D5JmMOUi6N6XtIa3LtIvxoFWDniQIjWFJhRvscEaYBw=:eyJpc01vbm9yZXBvIjp0cnVlLCJ0eXBlIjoiZ2l0aHViIiwicHJvamVjdHMiOlt7Im5hbWUiOiJ2ZXR0ZWQtc2FhLXMtYmx1ZXByaW50IiwicHJvamVjdElkIjoicHJqXzZ5bUtlQXowbHFNczhMWXZwbGtuNEFLTXlhN0oiLCJpbnNwZWN0b3JVcmwiOiJodHRwczovL3ZlcmNlbC5jb20vbWljaGFlbGNoYW1ib2tvLWdyYXZpdHljbGF3L3ZldHRlZC1zYWEtcy1ibHVlcHJpbnQvQTdlN3lYcDRNSDJqN0FYYTl6OVpOMzVId285MiIsInByZXZpZXdVcmwiOiJ2ZXR0ZWQtc2FhLXMtYmx1ZXByaW50LWdpdC1jLWUxZWIzNS1taWNoYWVsY2hhbWJva28tZ3Jhdml0eWNsYXcudmVyY2VsLmFwcCIsIm5leHRDb21taXRTdGF0dXMiOiJERVBMT1lFRCIsImxpdmVGZWVkYmFjayI6eyJyZXNvbHZlZCI6MCwidW5yZXNvbHZlZCI6MCwidG90YWwiOjAsImxpbmsiOiJ2ZXR0ZWQtc2FhLXMtYmx1ZXByaW50LWdpdC1jLWUxZWIzNS1taWNoYWVsY2hhbWJva28tZ3Jhdml0eWNsYXcudmVyY2VsLmFwcCJ9LCJyb290RGlyZWN0b3J5IjpudWxsfV19\nThe latest updates on your projects. Learn more about [Vercel for GitHub](https://vercel.link/github-learn-more).\n\n| Project | Deployment | Actions | Updated |\n| :--- | :----- | :------ | :------ |\n| <a href=\"https://vercel.com/michaelchamboko-gravityclaw/vetted-saa-s-blueprint\"><sup><img src=\"https://vercel.com/api/www/avatar?projectId=prj_6ymKeAz0lqMs8LYvplkn4AKMya7J&teamId=team_0Vjm5yuoHjiIcGq0hoJMm5vC&s=32\" width=\"16\" height=\"16\" align=\"middle\" alt=\"\" /></sup></a> [vetted-saa-s-blueprint](https://vercel.com/michaelchamboko-gravityclaw/vetted-saa-s-blueprint) | ![Ready](https://vercel.com/static/status/ready.svg) [Ready](https://vercel.com/michaelchamboko-gravityclaw/vetted-saa-s-blueprint/A7e7yXp4MH2j7AXa9z9ZN35Hwo92) | [Preview](https://vetted-saa-s-blueprint-git-c-e1eb35-michaelchamboko-gravityclaw.vercel.app) | <relative-time datetime=\"2026-11-29T11:52:28.372Z\">Nov 29, 2026 11:52am UTC</relative-time> |\n\n",
+          "createdAt": "2026-11-29T11:50:19Z",
+          "id": "IC_kwDOS2mdLs8AAAABsHRi1Q",
+          "url": "https://github.com/michaelchamboko/VettedSaaSBlueprint/pull/126#issuecomment-7255384789"
+        },
+        {
+          "author": {
+            "__typename": "User",
+            "login": "michaelchamboko"
+          },
+          "body": "@codex review",
+          "createdAt": "2026-11-29T11:51:01Z",
+          "id": "IC_kwDOS2mdLs8AAAABsHSBKQ",
+          "url": "https://github.com/michaelchamboko/VettedSaaSBlueprint/pull/126#issuecomment-7255392553"
+        },
+        {
+          "author": {
+            "__typename": "Bot",
+            "login": "chatgpt-codex-connector"
+          },
+          "body": "<!-- codex-pull-request-review-summary -->\n<!-- codex-review-state:v1 {\"code_review\":{\"commit_sha\":\"07306bc9e99247d8ff6805d22fcfe8880a60a9fd\",\"has_any_findings\":true,\"has_unresolved_findings\":true,\"status\":\"completed\"},\"security_review\":{\"commit_sha\":\"07306bc9e99247d8ff6805d22fcfe8880a60a9fd\",\"has_any_findings\":null,\"has_unresolved_findings\":null,\"status\":\"completed\"}} -->\n<!-- codex-security-review:v1 {\"blockingSeverityThreshold\":\"P0\",\"headSha\":\"07306bc9e99247d8ff6805d22fcfe8880a60a9fd\",\"mergeGateEnabled\":false,\"pullRequestNumber\":126,\"repository\":\"michaelchamboko/VettedSaaSBlueprint\",\"status\":\"completed\"} -->\n<details>\n<summary><strong>Codex Review Summary</strong>: \u2705 Completed</summary>\n\nThis comment shows the latest Codex review activity on this pull request.\n\n| Review | Status | Commit | Review trigger |\n| --- | --- | --- | --- |\n| \ud83d\udcdd **Code Review** | \u2705 **Completed** <relative-time datetime=\"2026-11-29T11:55:05.494756Z\">2026-11-29T11:55:05.494756Z</relative-time> | `07306bc` | Manual request |\n| \ud83d\udd12 **Security Review** | \u2705 **Completed** <relative-time datetime=\"2026-11-29T11:55:48.544559Z\">2026-11-29T11:55:48.544559Z</relative-time> | `07306bc` | Manual request |\n\n\n\n<details> <summary>\u2139\ufe0f About Codex in GitHub</summary>\n<br/>\n\n[Your team has set up Codex to review pull requests in this repo](https://chatgpt.com/codex/cloud/settings/general). Reviews are triggered when you\n- Open a pull request for review\n- Mark a draft as ready\n- Comment \"@codex review\" or \"@codex security review\".\n\nCodex reacts with \ud83d\udc40 while any review is running, comments if it has suggestions, and reacts with \ud83d\udc4d once all reviews finish with no findings.\n\n</details>\n\n</details>",
+          "createdAt": "2026-11-29T11:51:13Z",
+          "id": "IC_kwDOS2mdLs8AAAABsHSJzA",
+          "url": "https://github.com/michaelchamboko/VettedSaaSBlueprint/pull/126#issuecomment-7255394764"
+        },
+        {
+          "author": {
+            "__typename": "Bot",
+            "login": "chatgpt-codex-connector"
+          },
+          "body": "<!-- codex-review-receipt:v1 -->\n\n### \ud83d\udee1\ufe0f Codex Security Review \u00b7 _Automatically triggered_\n\nSecurity review completed. No security issues were found in this pull request.\n\n**Reviewed commit:** `07306bc9e9`\n\n[View security finding report](https://chatgpt.com/codex/cloud/tasks/task_e_6b0c11ad0bc48330aa85854e7252ee5f)\n\n_Only the user who started this review can view the report in Codex._\n\n<details> <summary>\u2139\ufe0f About Codex security reviews in GitHub</summary>\n<br/>\n\nThis is an experimental Codex feature. Security reviews are triggered when:\n- You comment \"@codex security review\"\n- A regular code review gets triggered (for example, \"@codex review\" or when a PR is opened), and you\u2019re opted in so security review runs alongside code review\n\nOnce complete, Codex will leave suggestions, or a comment if no findings are found.\n\n\n</details>",
+          "createdAt": "2026-11-29T11:55:46Z",
+          "id": "IC_kwDOS2mdLs8AAAABsHVQ7A",
+          "url": "https://github.com/michaelchamboko/VettedSaaSBlueprint/pull/126#issuecomment-7255445740"
+        }
+      ]
+    },
+    "headRefOid": "07306bc9e99247d8ff6805d22fcfe8880a60a9fd",
+    "headRepository": {
+      "nameWithOwner": "michaelchamboko/VettedSaaSBlueprint"
+    },
+    "number": 126,
+    "reviewThreads": {
+      "nodes": [
+        {
+          "comments": {
+            "nodes": [
+              {
+                "author": {
+                  "__typename": "Bot",
+                  "login": "chatgpt-codex-connector"
+                },
+                "body": "**<sub><sub>![P2 Badge](https://img.shields.io/badge/P2-yellow?style=flat)</sub></sub>  Bound buyer-requirement exemptions to the requirement clause**\n\nWhen a field contains a buyer requirement followed by a positive product claim, this exemption can suppress the latter too. For example, `You need tools, WebCatalog's tested workflow saves hours.` returns false from `hasFlaggablePatternMatch` with the compliance scanner's review-basis pattern, whereas it returned true before this change. `claimSegmentBefore` retains comma-separated clauses, and the verb denylist cannot reliably distinguish them, so `scanClaims` silently misses an attestation requiring claim-level evidence. Restrict the exemption to terms within the buyer-requirement clause rather than extending it across a subsequent product assertion.\n\nAGENTS.md reference: [AGENTS.md:L35-L35](https://github.com/michaelchamboko/VettedSaaSBlueprint/blob/07306bc9e99247d8ff6805d22fcfe8880a60a9fd/AGENTS.md#L35-L35)\n\nUseful? React with \ud83d\udc4d\u00a0/ \ud83d\udc4e.\n\n<!-- codex-code-review-finding:v1 -->",
+                "createdAt": "2026-11-29T11:55:03Z",
+                "diffHunk": "@@ -12,6 +12,88 @@ const ALLOWED_BETWEEN_NEGATION_AND_GUARANTEE = new Set([\n   \"be\", \"been\", \"being\", \"a\", \"an\", \"the\", \"any\", \"all\",\n ]);\n \n+const WORD_CHARACTER = /[\\p{L}\\p{N}_]/u;\n+const CLAIM_BOUNDARY = /[.?!;:]/g;\n+const CONTRAST_BOUNDARY = /\\b(?:but|however|yet|although)\\b/gi;\n+\n+function hasWholeTokenBoundaries(value, index, matchedText) {\n+  const first = matchedText[0];\n+  const last = matchedText.at(-1);\n+  if (WORD_CHARACTER.test(first) && index > 0 && WORD_CHARACTER.test(value[index - 1])) return false;\n+  const end = index + matchedText.length;\n+  if (WORD_CHARACTER.test(last) && end < value.length && WORD_CHARACTER.test(value[end])) return false;\n+  return true;\n+}\n+\n+function wholeTokenMatch(value, match) {\n+  const matchedText = match[0];\n+  const needsStrictBoundary = /^(?:ratings?|sso)$/i.test(matchedText);\n+  if (needsStrictBoundary && !hasWholeTokenBoundaries(value, match.index, matchedText)) return null;\n+  return { index: match.index, text: matchedText };\n+}\n+\n+function claimSegmentBefore(value, index) {\n+  const prefix = value.slice(0, index);\n+  let boundary = -1;\n+  for (const match of prefix.matchAll(CLAIM_BOUNDARY)) boundary = Math.max(boundary, match.index ?? -1);\n+  for (const match of prefix.matchAll(CONTRAST_BOUNDARY)) boundary = Math.max(boundary, (match.index ?? -1) + match[0].length - 1);\n+  return prefix.slice(boundary + 1);\n+}\n+\n+function normalizedTokens(value) {\n+  return value.trim().split(/\\s+/).filter(Boolean).map((token) => token.toLowerCase().replace(/[^a-z']/g, \"\"));\n+}\n+\n+function isReviewBoundaryTerm(value, index, matchedText) {\n+  const term = matchedText.trim();\n+  if (/^(?:tested|test|hands[-\\s]?on|our tests?|we tested|our experience)$/i.test(term)) return true;\n+  const following = value.slice(index + matchedText.length);\n+  return /^(?:security|privacy|compliance|independent)$/i.test(term)\n+    && /^\\s+(?:assessment|review|test|testing|audit)\\b/i.test(following);\n+}\n+\n+function isSimpleNegatedClaim(value, index, matchedText) {\n+  const before = claimSegmentBefore(value, index);\n+  const recent = normalizedTokens(before).slice(-6);\n+  let negIndex = -1;\n+  let negationCount = 0;\n+  for (let i = recent.length - 1; i >= 0; i -= 1) {\n+    if (NEGATION_CUES.has(recent[i])) {\n+      negationCount += 1;\n+      if (negIndex === -1) negIndex = i;\n+    }\n+  }\n+  if (negIndex !== -1 && negationCount === 1) {\n+    const between = recent.slice(negIndex + 1);\n+    if (between.every((token) => ALLOWED_BETWEEN_NEGATION_AND_GUARANTEE.has(token))) {\n+      return isReviewBoundaryTerm(value, index, matchedText);\n+    }\n+  }\n+\n+  const following = normalizedTokens(value.slice(index + matchedText.length, index + matchedText.length + 32));\n+  const neitherAfter = following[0] === \"neither\";\n+  const neitherPassiveBefore = /\\bneither\\b(?:\\s+[^\\s,.!?;:]+){0,3}\\s+(?:is|are|was|were|has been|have been)\\s*$/i.test(before);\n+  return (neitherAfter || neitherPassiveBefore) && isReviewBoundaryTerm(value, index, matchedText);\n+}\n+\n+function isBuyerRequirementOrTrialContext(value, index, matchedText) {\n+  const before = claimSegmentBefore(value, index);\n+  const after = value.slice(index + matchedText.length);\n+  const buyerTrial = /^tested$/i.test(matchedText.trim())\n+    && /\\b(?:whose|your|their|buyer(?:'s)?|reader(?:'s)?|person(?:'s)?|user(?:'s)?|team(?:'s)?)\\s*$/i.test(before)\n+    && /^\\s+(?:setup|configuration|trial|evaluation|workflow)\\b/i.test(after);\n+  const requirementCues = [...before.matchAll(/\\b(?:needs?|requires?|seeks?|wants?)\\b/gi)];\n+  const lastRequirement = requirementCues.at(-1);\n+  const requirementSubject = lastRequirement ? before.slice(0, lastRequirement.index ?? 0) : \"\";\n+  const requirementTail = lastRequirement ? before.slice((lastRequirement.index ?? 0) + lastRequirement[0].length) : \"\";\n+  const requirement = Boolean(lastRequirement)\n+    && /\\b(?:anyone|buyers?|readers?|users?|teams?|organizations?|people|you)\\s+(?:(?:who|that)\\s+)?$/i.test(requirementSubject)\n+    && normalizedTokens(requirementTail).length <= 12\n+    && !/\\b(?:offers?|provides?|delivers?|guarantees?|claims?|advertises?|includes?|supports?|is|are|has|have)\\b/i.test(requirementTail)\n+    && /^(?:independent|security|privacy|compliance|audit|assurance|verified|tested)$/i.test(matchedText.trim());",
+                "id": "PRRC_kwDOS2mdLs8AAAABGgF80A",
+                "line": 93,
+                "originalLine": 93,
+                "originalStartLine": 89,
+                "path": "scripts/scanner-negation.mjs",
+                "startLine": 89,
+                "updatedAt": "2026-11-29T11:55:03Z",
+                "url": "https://github.com/michaelchamboko/VettedSaaSBlueprint/pull/126#discussion_r4731272400"
+              }
+            ]
+          },
+          "diffSide": "RIGHT",
+          "id": "PRRT_kwDOS2mdLs69N0re",
+          "isOutdated": false,
+          "isResolved": false,
+          "line": 93,
+          "originalLine": 93,
+          "originalStartLine": 89,
+          "path": "scripts/scanner-negation.mjs",
+          "startLine": 89
+        }
+      ]
+    },
+    "reviews": {
+      "nodes": [
+        {
+          "author": {
+            "__typename": "Bot",
+            "login": "chatgpt-codex-connector"
+          },
+          "body": "<!-- codex-review-receipt:v1 -->\n\n\n### \ud83d\udca1 Codex Review\n\nHere are some automated review suggestions for this pull request.\n\n**Reviewed commit:** `07306bc9e9`\n    \n\n<details> <summary>\u2139\ufe0f About Codex in GitHub</summary>\n<br/>\n\n[Your team has set up Codex to review pull requests in this repo](https://chatgpt.com/codex/cloud/settings/general). Reviews are triggered when you\n- Open a pull request for review\n- Mark a draft as ready\n- Comment \"@codex review\".\n\nIf Codex has suggestions, it will comment; otherwise it will react with \ud83d\udc4d.\n\n\n\n\nCodex can also answer questions or update the PR. Try commenting \"@codex address that feedback\".\n            \n</details>",
+          "id": "PRR_kwDOS2mdLs8AAAABa8Cr5w",
+          "state": "COMMENTED",
+          "submittedAt": "2026-11-29T11:55:03Z",
+          "url": "https://github.com/michaelchamboko/VettedSaaSBlueprint/pull/126#pullrequestreview-6102756327"
+        }
+      ]
+    },
+    "title": "Correct WebCatalog workspace guidance and verified presentation",
+    "url": "https://github.com/michaelchamboko/VettedSaaSBlueprint/pull/126"
+  },
+  "reviewerSelection": {
+    "auto_reviews": false,
+    "candidates_partial": false,
+    "configured": true,
+    "confirmation_required": false,
+    "display_name": "Codex",
+    "login": "chatgpt-codex-connector",
+    "review_trigger": "@codex",
+    "source": "persisted"
+  },
+  "threads": [
+    {
+      "changedSinceLastCycle": false,
+      "comments": [
+        {
+          "author": {
+            "__typename": "Bot",
+            "login": "chatgpt-codex-connector"
+          },
+          "body": "**<sub><sub>![P2 Badge](https://img.shields.io/badge/P2-yellow?style=flat)</sub></sub>  Bound buyer-requirement exemptions to the requirement clause**\n\nWhen a field contains a buyer requirement followed by a positive product claim, this exemption can suppress the latter too. For example, `You need tools, WebCatalog's tested workflow saves hours.` returns false from `hasFlaggablePatternMatch` with the compliance scanner's review-basis pattern, whereas it returned true before this change. `claimSegmentBefore` retains comma-separated clauses, and the verb denylist cannot reliably distinguish them, so `scanClaims` silently misses an attestation requiring claim-level evidence. Restrict the exemption to terms within the buyer-requirement clause rather than extending it across a subsequent product assertion.\n\nAGENTS.md reference: [AGENTS.md:L35-L35](https://github.com/michaelchamboko/VettedSaaSBlueprint/blob/07306bc9e99247d8ff6805d22fcfe8880a60a9fd/AGENTS.md#L35-L35)\n\nUseful? React with \ud83d\udc4d\u00a0/ \ud83d\udc4e.\n\n<!-- codex-code-review-finding:v1 -->",
+          "createdAt": "2026-11-29T11:55:03Z",
+          "diffHunk": "@@ -12,6 +12,88 @@ const ALLOWED_BETWEEN_NEGATION_AND_GUARANTEE = new Set([\n   \"be\", \"been\", \"being\", \"a\", \"an\", \"the\", \"any\", \"all\",\n ]);\n \n+const WORD_CHARACTER = /[\\p{L}\\p{N}_]/u;\n+const CLAIM_BOUNDARY = /[.?!;:]/g;\n+const CONTRAST_BOUNDARY = /\\b(?:but|however|yet|although)\\b/gi;\n+\n+function hasWholeTokenBoundaries(value, index, matchedText) {\n+  const first = matchedText[0];\n+  const last = matchedText.at(-1);\n+  if (WORD_CHARACTER.test(first) && index > 0 && WORD_CHARACTER.test(value[index - 1])) return false;\n+  const end = index + matchedText.length;\n+  if (WORD_CHARACTER.test(last) && end < value.length && WORD_CHARACTER.test(value[end])) return false;\n+  return true;\n+}\n+\n+function wholeTokenMatch(value, match) {\n+  const matchedText = match[0];\n+  const needsStrictBoundary = /^(?:ratings?|sso)$/i.test(matchedText);\n+  if (needsStrictBoundary && !hasWholeTokenBoundaries(value, match.index, matchedText)) return null;\n+  return { index: match.index, text: matchedText };\n+}\n+\n+function claimSegmentBefore(value, index) {\n+  const prefix = value.slice(0, index);\n+  let boundary = -1;\n+  for (const match of prefix.matchAll(CLAIM_BOUNDARY)) boundary = Math.max(boundary, match.index ?? -1);\n+  for (const match of prefix.matchAll(CONTRAST_BOUNDARY)) boundary = Math.max(boundary, (match.index ?? -1) + match[0].length - 1);\n+  return prefix.slice(boundary + 1);\n+}\n+\n+function normalizedTokens(value) {\n+  return value.trim().split(/\\s+/).filter(Boolean).map((token) => token.toLowerCase().replace(/[^a-z']/g, \"\"));\n+}\n+\n+function isReviewBoundaryTerm(value, index, matchedText) {\n+  const term = matchedText.trim();\n+  if (/^(?:tested|test|hands[-\\s]?on|our tests?|we tested|our experience)$/i.test(term)) return true;\n+  const following = value.slice(index + matchedText.length);\n+  return /^(?:security|privacy|compliance|independent)$/i.test(term)\n+    && /^\\s+(?:assessment|review|test|testing|audit)\\b/i.test(following);\n+}\n+\n+function isSimpleNegatedClaim(value, index, matchedText) {\n+  const before = claimSegmentBefore(value, index);\n+  const recent = normalizedTokens(before).slice(-6);\n+  let negIndex = -1;\n+  let negationCount = 0;\n+  for (let i = recent.length - 1; i >= 0; i -= 1) {\n+    if (NEGATION_CUES.has(recent[i])) {\n+      negationCount += 1;\n+      if (negIndex === -1) negIndex = i;\n+    }\n+  }\n+  if (negIndex !== -1 && negationCount === 1) {\n+    const between = recent.slice(negIndex + 1);\n+    if (between.every((token) => ALLOWED_BETWEEN_NEGATION_AND_GUARANTEE.has(token))) {\n+      return isReviewBoundaryTerm(value, index, matchedText);\n+    }\n+  }\n+\n+  const following = normalizedTokens(value.slice(index + matchedText.length, index + matchedText.length + 32));\n+  const neitherAfter = following[0] === \"neither\";\n+  const neitherPassiveBefore = /\\bneither\\b(?:\\s+[^\\s,.!?;:]+){0,3}\\s+(?:is|are|was|were|has been|have been)\\s*$/i.test(before);\n+  return (neitherAfter || neitherPassiveBefore) && isReviewBoundaryTerm(value, index, matchedText);\n+}\n+\n+function isBuyerRequirementOrTrialContext(value, index, matchedText) {\n+  const before = claimSegmentBefore(value, index);\n+  const after = value.slice(index + matchedText.length);\n+  const buyerTrial = /^tested$/i.test(matchedText.trim())\n+    && /\\b(?:whose|your|their|buyer(?:'s)?|reader(?:'s)?|person(?:'s)?|user(?:'s)?|team(?:'s)?)\\s*$/i.test(before)\n+    && /^\\s+(?:setup|configuration|trial|evaluation|workflow)\\b/i.test(after);\n+  const requirementCues = [...before.matchAll(/\\b(?:needs?|requires?|seeks?|wants?)\\b/gi)];\n+  const lastRequirement = requirementCues.at(-1);\n+  const requirementSubject = lastRequirement ? before.slice(0, lastRequirement.index ?? 0) : \"\";\n+  const requirementTail = lastRequirement ? before.slice((lastRequirement.index ?? 0) + lastRequirement[0].length) : \"\";\n+  const requirement = Boolean(lastRequirement)\n+    && /\\b(?:anyone|buyers?|readers?|users?|teams?|organizations?|people|you)\\s+(?:(?:who|that)\\s+)?$/i.test(requirementSubject)\n+    && normalizedTokens(requirementTail).length <= 12\n+    && !/\\b(?:offers?|provides?|delivers?|guarantees?|claims?|advertises?|includes?|supports?|is|are|has|have)\\b/i.test(requirementTail)\n+    && /^(?:independent|security|privacy|compliance|audit|assurance|verified|tested)$/i.test(matchedText.trim());",
+          "id": "PRRC_kwDOS2mdLs8AAAABGgF80A",
+          "line": 93,
+          "originalLine": 93,
+          "originalStartLine": 89,
+          "path": "scripts/scanner-negation.mjs",
+          "startLine": 89,
+          "updatedAt": "2026-11-29T11:55:03Z",
+          "url": "https://github.com/michaelchamboko/VettedSaaSBlueprint/pull/126#discussion_r4731272400"
+        }
+      ],
+      "diffSide": "RIGHT",
+      "id": "PRRT_kwDOS2mdLs69N0re",
+      "isOutdated": false,
+      "isResolved": false,
+      "line": 93,
+      "originalLine": 93,
+      "originalStartLine": 89,
+      "path": "scripts/scanner-negation.mjs",
+      "startLine": 89
+    }
+  ]
+}

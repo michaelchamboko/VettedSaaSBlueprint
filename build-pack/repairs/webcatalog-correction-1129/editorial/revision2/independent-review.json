@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "ManualIndependentEditorialReviewV1",
+  "status": "passed",
+  "reviewerContextId": "/root/independent_editorial_design",
+  "writerContextId": "/root/research_and_draft",
+  "reviewPolicy": "eleanor-cleanse-plus-final-fidelity",
+  "before": {
+    "path": "before.json",
+    "byteSha256": "5c8e5e211e576d3815b8774fd666ecce7d01342de49966193c166c595ae33e36",
+    "editorialFingerprint": "26e8dadaf7898873b91a695b1a4ac03be85e9cabec437851774204072f0925e7"
+  },
+  "immutablePassThree": {
+    "path": "pass3-wording-rhythm.json",
+    "byteSha256": "ea452dd39e3decef3a4c4d0f9e3158fd47e8606bd64e50693d30094d44b33e62",
+    "editorialFingerprint": "cd740fdc8aa554b3bbc2e3ad75e1c90307cde2230fe5f6f0326784167d09e9ec"
+  },
+  "reviewedArtifact": {
+    "path": "post-review-refinement.json",
+    "byteSha256": "ba812527a856c5677d1e4db0dbf7ed438faf9c6486417ba9dee3d649cd7ef2ea",
+    "editorialFingerprint": "c6d50899479a294ebc17843fb208cfa65114759ca992d8565451f3ee63bfe3ee"
+  },
+  "researchEvidence": {
+    "path": "../../research/research-evidence.json",
+    "byteSha256": "0d715cc28c3312a9a0c86f6bf5128a6142992d55e56b0c0c459535559e09472a",
+    "sourceCount": 8,
+    "claimCount": 10,
+    "snapshotHashesVerified": true
+  },
+  "renderer": {
+    "path": "../../../../../src/components/landing/ReferenceComposedReviewPage.tsx",
+    "byteSha256": "9127c12939fee09214dace07e35e6f3ede2a124a8621063e452b98186210ceca",
+    "targetScopedReviewBasis": true,
+    "closingHeading": "The verdict",
+    "destinationLabel": "Vendor site"
+  },
+  "initialFindings": [
+    "problem_solution.solution used an abstract capacity phrase",
+    "how_it_works.0.description could imply a vendor trial",
+    "cta_blocks.0.supporting_text used a strained proves-a-need construction",
+    "faq.0.answer assumed universal browser governance and was syntactically strained",
+    "proof_blocks.2 combined two spaces claims without complete retained claim coverage"
+  ],
+  "postReviewChangedPaths": [
+    "problem_solution.solution",
+    "how_it_works.0.description",
+    "cta_blocks.0.supporting_text",
+    "faq.0.answer"
+  ],
+  "judgments": {
+    "meaningPreserved": true,
+    "arrayOrderPreserved": true,
+    "protectedFieldsPreserved": true,
+    "factualFidelity": true,
+    "affiliateCompliance": "pass",
+    "conversionCopy": "pass",
+    "landingPageUniqueness": "pass",
+    "completeReadingExperience": "pass"
+  },
+  "checkerExpected": "score 5/5 CLEAN",
+  "candidateEditedByReviewer": false,
+  "verdict": "PASS"
+}
+

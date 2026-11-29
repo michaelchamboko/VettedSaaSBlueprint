@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "tool": "summarize-page-duplicates",
+  "input_mode": "draft",
+  "target_dir": "D:\\Backup 4 November 2026\\Antigravity Applications Created\\Vetted SaaS B - Content Strategy and Growth Strategy\\.worktrees\\webcatalog-correction-1129\\src\\generated\\landing-pages",
+  "target": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+  "status": "fail",
+  "report_only": false,
+  "scanned_count": 9,
+  "thresholds": {
+    "short_field_token_similarity": 0.8,
+    "composite_visible_page_similarity": 0.72,
+    "score_delta_max": 5
+  },
+  "duplicate_groups": [],
+  "near_duplicate_groups": [],
+  "composite_fingerprint_groups": [],
+  "semantic_pattern_groups": [],
+  "score_signature_groups": [],
+  "score_delta_groups": [],
+  "artifact_qa_issues": [
+    {
+      "field": "benefits.3.benefit_description",
+      "reason_code": "unsupported_sensitive_claim",
+      "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+      "message": "benefits.3.benefit_description contains claim language that requires claim-level evidence (\\b(best|top|#1|leading|better than|alternative to|vs\\.?|versus)\\b)"
+    },
+    {
+      "field": "how_it_works.2.description",
+      "reason_code": "review_basis_overclaim",
+      "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+      "message": "how_it_works.2.description contains claim language that requires claim-level evidence (\\b(independent|trusted|verified|tested|hands[-\\s]?on|recommended|evidence[-\\s]?backed)\\b)"
+    },
+    {
+      "field": "limitations.0.limitation",
+      "reason_code": "review_basis_overclaim",
+      "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+      "message": "limitations.0.limitation contains claim language that requires claim-level evidence (\\b(independent|trusted|verified|tested|hands[-\\s]?on|recommended|evidence[-\\s]?backed)\\b)"
+    },
+    {
+      "field": "limitations.2.mitigation",
+      "reason_code": "unsupported_sensitive_claim",
+      "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+      "message": "limitations.2.mitigation contains claim language that requires claim-level evidence (\\b(discount|free trial|guarantee|guaranteed|refund|pricing|security|privacy|compliance)\\b)"
+    },
+    {
+      "field": "faq.1.answer",
+      "reason_code": "review_basis_overclaim",
+      "file": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces.json",
+      "message": "faq.1.answer contains claim language that requires claim-level evidence (\\b(independent|trusted|verified|tested|hands[-\\s]?on|recommended|evidence[-\\s]?backed)\\b)"
+    }
+  ],
+  "summary": {
+    "duplicate_group_count": 0,
+    "near_duplicate_group_count": 0,
+    "composite_fingerprint_group_count": 0,
+    "semantic_pattern_group_count": 0,
+    "score_signature_group_count": 0,
+    "score_delta_group_count": 0,
+    "artifact_issue_count": 5,
+    "finding_count": 5
+  }
+}

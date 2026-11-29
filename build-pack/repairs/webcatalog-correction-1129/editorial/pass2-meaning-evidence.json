@@ -1,0 +1,268 @@
+{
+  "metadata": {
+    "product_id": "197e3a28-1a91-480a-8d9f-c6d131d9e7a1",
+    "page_type": "direct_review",
+    "target_keyword": "WebCatalog review",
+    "search_intent": "commercial investigation",
+    "geo_target": null,
+    "category_slug": "productivity",
+    "url_slug": "how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces",
+    "title_tag": "WebCatalog Review: Apps, Profiles, Spaces and Plan Fit",
+    "meta_description": "A documentation-led WebCatalog review with setup steps, account and space guidance, notification limits, and a Basic, Pro, Business or browser verdict.",
+    "canonical_url": "https://vettedsaasblueprint.online/landing-page-builders/how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces",
+    "robots": "index,follow",
+    "reviewed_at": "2026-11-29T10:00:00.000Z",
+    "motion_profile": "gsap_editorial",
+    "design_profile": "reference_composed_v1"
+  },
+  "affiliate_disclosure": {
+    "short_disclosure": "We may earn a commission if you purchase through this link.",
+    "full_disclosure": "This page contains an affiliate link to WebCatalog. We may earn a commission if you purchase through it. The relationship does not change our evaluation questions or limitations.",
+    "placement": "above_first_cta"
+  },
+  "hero": {
+    "headline": "WebCatalog review: when separate apps, account profiles and spaces are worth it",
+    "subheadline": "WebCatalog addresses recurring multi-account work, not ordinary tab clutter. The current Basic plan can model two apps and two profiles in one space. Pro removes those capacity limits for an individual. Business adds shared spaces and team administration. If one or two single-account sites already work in your browser, keep that simpler setup.",
+    "primary_cta_label": "Open WebCatalog's vendor site",
+    "primary_cta_link_id": "35c8a2e7-3847-45c0-ab42-577e246ddf35",
+    "risk_reversal": "Documentation boundary: we did not install or benchmark WebCatalog. The product behavior and plan details below come from WebCatalog's public documentation captured on 29 November 2026. Verify current plans, operating-system support and your organization's installation rules before changing a working setup.",
+    "social_proof_summary": null,
+    "answer_snippet": "Consider WebCatalog when several accounts for the same web service must remain signed in separately, or when a client needs a repeatable group of web apps. Vendor documentation says Basic allows two apps, two profiles and one space; Pro removes those limits; Business adds shared spaces and team controls. Use browser profiles when the job is smaller. We did not test the product.",
+    "visual_asset": null
+  },
+  "problem_solution": {
+    "problem": "A crowded browser is inconvenient; acting through the wrong account can affect a client. The same mail or store service may hold several identities, while one project spans several services. Browser profiles separate broad contexts, but a user may still need a clearer account boundary inside each web app.",
+    "agitation": "Installing WebCatalog without a context model simply moves the confusion into another application. It also creates its own saved sessions, notification controls and update cycle. Managed-device rules may rule it out, while Linux carries a vendor warning about experimental and limited support. The product has to make a recurring context clearer than the browser does today.",
+    "solution": "Build one small context before moving existing work. Following the vendor's documented model, install the required web services, create a plainly named profile for each separate account, then place the relevant app-profile pairs in one space. Use it during an ordinary session and after an interruption. Keep the browser if the active account remains ambiguous or the extra layer creates more noise. Choose a plan only after the model shows how many apps, profiles and spaces are required and whether colleagues need a shared space."
+  },
+  "benefits": [
+    {
+      "benefit_title": "Know what each layer controls",
+      "benefit_description": "WebCatalog's documentation assigns a different job to each layer. A desktop app opens the web version of one service in a site-specific browser window. A profile holds a separate account session, including its cookies and browsing data. A space groups selected apps and profiles for one project or role. This model explains the product; it does not prove that the arrangement will reduce mistakes in your work.",
+      "feature_supporting_it": "Vendor definitions for desktop apps, profiles and spaces",
+      "source_reference_ids": ["c3202295-ff10-42e3-a44c-974d457ac16d", "a1098554-ed4c-45c5-9d2e-77db7c310bbb", "e057a244-880f-4368-b606-43be702b55cb"],
+      "visual_asset": null
+    },
+    {
+      "benefit_title": "Name accounts by the mistake they prevent",
+      "benefit_description": "Profiles distinguish WebCatalog from a bookmark folder. Use names such as Personal or Client North rather than colours that lose meaning. Reuse one profile across apps only when those services belong to the same account context. The vendor says profile deletion removes its local browsing data and signed-in sessions, while leaving the underlying website accounts intact. That makes deletion a local data and sign-in action, not a cosmetic rename.",
+      "feature_supporting_it": "Separate profile sessions and reusable profiles",
+      "source_reference_ids": ["a1098554-ed4c-45c5-9d2e-77db7c310bbb", "b2c0d3aa-34c4-4a30-9422-d7142ab45687"],
+      "visual_asset": null
+    },
+    {
+      "benefit_title": "Make every space answer one working question",
+      "benefit_description": "A useful space has a boundary that fits in one sentence, such as the tools needed for Client North support. Include only the apps and profiles used there. Opening the space should reveal the current context; closing it should put that context away. A space called Work that contains every business app merely rebuilds the browser's original clutter inside a new window.",
+      "feature_supporting_it": "Spaces group apps and account profiles in their own window",
+      "source_reference_ids": ["e057a244-880f-4368-b606-43be702b55cb"],
+      "visual_asset": null
+    },
+    {
+      "benefit_title": "Let the working model choose the plan",
+      "benefit_description": "At the 29 November 2026 capture, Basic allowed two desktop apps, two profiles and one space. Pro removed those limits for an individual. Business added shared spaces, team management and centralized billing. Business is therefore a collaboration decision, not an automatic upgrade. If colleagues do not need the same distributed structure, the plan adds administration without answering a new need. Recheck the vendor table before purchase.",
+      "feature_supporting_it": "Basic limits, Pro unlimited use and Business collaboration features",
+      "source_reference_ids": ["3d6682a0-ad6e-4898-a956-cb86c7c00eb1"],
+      "visual_asset": null
+    }
+  ],
+  "proof_blocks": [
+    {
+      "proof_type": "Official concept and setup documentation",
+      "summary": "WebCatalog describes a desktop app as a site-specific browser for the web version of a service. Find the service in the catalog or paste a website URL, install it, and open it in a separate window. This does not turn the website into purpose-built native software; the vendor says available features still match what the website provides.",
+      "source_reference_id": "c3202295-ff10-42e3-a44c-974d457ac16d",
+      "source_url": "https://webcatalog.io/en/solutions/dedicated-desktop-apps",
+      "evidence_claim_id": "c5402b8e-acde-45f5-b4c1-4cedefafad31",
+      "confidence_score": 0.94
+    },
+    {
+      "proof_type": "Official profile documentation",
+      "summary": "The profile guide says profiles keep cookies, sessions and browsing data separate. Open Profiles, add and name a profile, open an app with it, then sign in to the intended account. A profile may be reused across apps when those services belong to the same account context.",
+      "source_reference_id": "a1098554-ed4c-45c5-9d2e-77db7c310bbb",
+      "source_url": "https://webcatalog.io/en/docs/article/create-and-manage-profiles",
+      "evidence_claim_id": "a2154332-4404-45ae-9aa9-505d50e33cd6",
+      "confidence_score": 0.96
+    },
+    {
+      "proof_type": "Official spaces documentation",
+      "summary": "A space groups apps and profiles for a project or other context and opens in its own window. Name it, add the apps and accounts, then open or close that context as needed. In a shared space, WebCatalog says the structure is distributed while each person's login and browsing data stay on that person's computer.",
+      "source_reference_id": "e057a244-880f-4368-b606-43be702b55cb",
+      "source_url": "https://webcatalog.io/en/solutions/spaces",
+      "evidence_claim_id": "e0f69b0b-e7a6-45aa-9fa2-7a50b68f674a",
+      "confidence_score": 0.95
+    },
+    {
+      "proof_type": "Official settings documentation",
+      "summary": "Settings follow a hierarchy: global, then app or space, then profile where the setting exists. A specific override can change one context without changing the others, while Default inherits from the level above. Not every setting appears at every level, so check the actual control before making it part of a policy.",
+      "source_reference_id": "d449164d-7f6d-41ad-9d5d-e13199f30765",
+      "source_url": "https://webcatalog.io/en/docs/article/setting-inheritance-and-overrides-in-the-webcatalog-desktop-app",
+      "evidence_claim_id": "d78bb11c-750b-4ee0-9ea2-2f9459d6385e",
+      "confidence_score": 0.95
+    },
+    {
+      "proof_type": "Official plan comparison",
+      "summary": "On 29 November 2026, Basic listed two desktop apps, two profiles and one space. Pro removed those limits. Business added shared spaces, team management and centralized billing. Pro was USD 5 per month billed annually and Business was USD 8 per user per month billed annually, before taxes. Confirm current terms before buying.",
+      "source_reference_id": "3d6682a0-ad6e-4898-a956-cb86c7c00eb1",
+      "source_url": "https://webcatalog.io/en/pricing",
+      "evidence_claim_id": "50c6f391-f6b4-453d-893a-1b173a538121",
+      "confidence_score": 0.97
+    },
+    {
+      "proof_type": "Official system requirements",
+      "summary": "The requirements page lists macOS 13 or later, Windows 10 or later, and Linux builds for x64 or ARM64. It calls Linux support experimental and limited. Check the exact operating system and managed-device rules before relying on WebCatalog for daily work.",
+      "source_reference_id": "f25eea49-c980-45a9-adcb-073c661a1922",
+      "source_url": "https://webcatalog.io/en/docs/article/what-are-the-system-requirements-for-the-webcatalog-desktop-app",
+      "evidence_claim_id": "f982afc4-33b4-40bc-8131-1b22e257df1e",
+      "confidence_score": 0.95
+    },
+    {
+      "proof_type": "Official browser-alternative comparison",
+      "summary": "WebCatalog's vendor-authored comparison says browser-installed apps make sense for one or two single-account sites. That is not independent comparative testing, but it identifies the lower-change option. Keep the browser when it already supplies enough separation.",
+      "source_reference_id": "f5b4610c-f31b-4619-92b8-012f785ccf5f",
+      "source_url": "https://webcatalog.io/en/blog/webcatalog-desktop-vs-progressive-web-apps",
+      "evidence_claim_id": "a985ade0-6a15-42b8-a9a8-e9389c9152c2",
+      "confidence_score": 0.9
+    }
+  ],
+  "how_it_works": [
+    {
+      "step_number": 1,
+      "title": "Start with one consequential context",
+      "description": "Choose a client, shop or role where acting through the wrong account would matter. List the smallest set of web apps used in one representative session and the required account for each. Leave occasional tools out. The experiment stays inside Basic when it needs no more than two apps, two profiles and one space."
+    },
+    {
+      "step_number": 2,
+      "title": "Install only services that merit their own window",
+      "description": "The vendor's setup starts by finding a service in its catalog or adding the website URL, then installing it as a separate window. Limit the test to services used in the chosen context. Each result remains the web version inside a site-specific browser, and the vendor says its features match what the website offers. Do not expect the wrapper to supply an absent native feature."
+    },
+    {
+      "step_number": 3,
+      "title": "Turn each persistent sign-in into a named profile",
+      "description": "The profile guide directs users to open Profiles, add and name a profile, then open an app with it and sign in. Repeat only for accounts that need to remain available together. A separate vendor comparison documents click selection and a Cmd or Ctrl plus number shortcut. Those are documentation claims, not our test results, so confirm the active profile before consequential work."
+    },
+    {
+      "step_number": 4,
+      "title": "Assemble the space, then narrow its exceptions",
+      "description": "Name the space for the project or client, then add the chosen apps and profiles in working order. The settings guide describes a hierarchy from global to app or space, then to profile where a control exists. Default inherits from the broader level, while a specific override changes one context. Not every setting exists at every level. Record exceptions that another person may have to maintain."
+    },
+    {
+      "step_number": 5,
+      "title": "Test the interruptions that expose a weak setup",
+      "description": "Use the space during ordinary work on your device. Return after an interruption and identify the active account before acting. Check where external links open. A vendor comparison says notifications, sounds and badges can be muted per account, but we did not test alert delivery or badge accuracy. Compare the same session in your browser. Pay only when the test establishes a need for more capacity or shared-space administration."
+    }
+  ],
+  "limitations": [
+    {
+      "limitation": "This review is based on documentation, not a hands-on test",
+      "who_it_affects": "Anyone who needs measured performance, notification reliability or independent security assurance",
+      "mitigation": "Treat the setup and feature descriptions as a map of vendor-documented behavior. They do not prove memory use, speed, uptime, app compatibility or a reduction in account mistakes. Use Basic to test the exact services, accounts, links and notifications on your device before moving a wider setup. Keep a written list of anything the trial does not establish.",
+      "evidence_claim_id": null
+    },
+    {
+      "limitation": "Another desktop layer may duplicate a browser that already works",
+      "who_it_affects": "People with one or two single-account sites or a browser-profile system they can recognize reliably",
+      "mitigation": "Try the lower-change option first. A browser profile can separate broad work and personal contexts, and a browser-installed app can give a supported site its own window. WebCatalog becomes more defensible when several accounts must stay signed in within the same service or when one project needs a repeatable group of apps and profiles. If those conditions are absent, keep the browser and avoid another updater, settings hierarchy and notification source.",
+      "evidence_claim_id": "a985ade0-6a15-42b8-a9a8-e9389c9152c2"
+    },
+    {
+      "limitation": "Installation and account storage remain an IT decision",
+      "who_it_affects": "Managed devices, regulated teams and anyone handling sensitive client or employee accounts",
+      "mitigation": "The vendor's session separation and app-lock descriptions are not a security assessment. Ask the responsible administrator to review installation, updates, extensions, local browsing data, password-manager behavior, link handling and offboarding. Shared spaces distribute structure rather than saved logins, but that does not settle whether the organization permits those accounts in a third-party desktop container.",
+      "evidence_claim_id": "e0f69b0b-e7a6-45aa-9fa2-7a50b68f674a"
+    },
+    {
+      "limitation": "Linux support carries a vendor warning",
+      "who_it_affects": "Linux users and teams that need predictable support across several distributions",
+      "mitigation": "The requirements page lists x64 and ARM64 Linux but describes support as experimental and limited, with possible distribution-specific problems the vendor cannot always resolve. Verify the exact distribution and desktop environment before relying on WebCatalog for daily work. Keep the browser setup available until updates, notifications, shortcuts and the required web apps have survived a representative work period.",
+      "evidence_claim_id": "f982afc4-33b4-40bc-8131-1b22e257df1e"
+    }
+  ],
+  "objection_handling": [
+    {
+      "objection": "What would make WebCatalog a poor fit?",
+      "response": "Keep the browser when the issue is tab clutter, each site uses one account, or existing profiles make the current context obvious. Reject WebCatalog when another installed app is prohibited, when the vendor's experimental Linux support is unacceptable, or when local session storage lacks organizational approval. A site-specific browser also cannot turn a limited web service into full native software. The extra layer is defensible only for persistent account separation or a useful grouped space.",
+      "source_reference_ids": ["c3202295-ff10-42e3-a44c-974d457ac16d", "f5b4610c-f31b-4619-92b8-012f785ccf5f"]
+    },
+    {
+      "objection": "Will WebCatalog fix noisy or missing notifications?",
+      "response": "The evidence does not support that promise. WebCatalog documents desktop notifications, unread badges and per-account mute controls, while also saying the wrapped app's features depend on the website. Operating-system permissions and the selected settings remain relevant. Test one harmless alert in Basic, then repeat with the mute control. We did not run those checks, so this review cannot establish reliable delivery, accurate counts or less distraction.",
+      "source_reference_ids": ["c3202295-ff10-42e3-a44c-974d457ac16d", "f25eea49-c980-45a9-adcb-073c661a1922"]
+    }
+  ],
+  "cta_blocks": [
+    {
+      "placement": "closing",
+      "label": "Open WebCatalog's vendor site",
+      "supporting_text": "Verdict: test Basic when one service holds several accounts or a project spans several web apps. Pro fits an individual whose proven model exceeds two apps, two profiles or one space. Business fits a team that needs shared spaces and administration. Keep the browser for a smaller job. The vendor site is the place to confirm current limits, prices, system support and downloads. This is an affiliate link, so a purchase may earn us a commission. The commission does not alter the documentation-only boundary or the reasons to decline.",
+      "affiliate_link_id": "35c8a2e7-3847-45c0-ab42-577e246ddf35"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Should I use WebCatalog or keep browser profiles?",
+      "answer": "Stay with browser profiles when a broad Work, Personal or Client boundary is sufficient and each site uses one account. WebCatalog becomes relevant when one service needs several persistent sessions, or a client context should reopen with the same apps and profiles. This recommendation is conditional, not a comparative test result. The browser is already installed and governed, so require a small Basic setup to demonstrate a clearer daily context before replacing it.",
+      "source_reference_ids": ["f5b4610c-f31b-4619-92b8-012f785ccf5f", "b2c0d3aa-34c4-4a30-9422-d7142ab45687"]
+    },
+    {
+      "question": "Which plan should I choose?",
+      "answer": "At the capture date, Basic covered two desktop apps, two profiles and one space. Move to Pro when one person's tested configuration needs more capacity or a documented Pro-only control. Choose Business for shared spaces, team management and centralized billing. Several people using the same services is not enough by itself. These commercial details are volatile, so inspect the current vendor table immediately before purchase.",
+      "source_reference_ids": ["3d6682a0-ad6e-4898-a956-cb86c7c00eb1"]
+    },
+    {
+      "question": "Will WebCatalog use less memory than my browser?",
+      "answer": "This review cannot answer that. We did not measure memory, processor load, battery use or startup time, and the cited vendor pages do not predict your workload. Compare the same apps and account count on your device. Observe resource use after startup and during an ordinary session, including after reopening a closed context. An organizational benefit is not evidence of lower resource use; keep those decisions separate.",
+      "source_reference_ids": ["c3202295-ff10-42e3-a44c-974d457ac16d"]
+    }
+  ],
+  "schema_markup": {
+    "faq_schema": {},
+    "breadcrumb_schema": {}
+  },
+  "quality_scores": {
+    "evidence_score": 0,
+    "originality_score": 0,
+    "conversion_score": 0,
+    "compliance_score": 0,
+    "readability_score": 0,
+    "seo_safety_score": 0,
+    "overall_score": 0
+  },
+  "presentation": {
+    "hero": "media_first_offset",
+    "typography": "dm_serif_instrument_sans",
+    "section_order": [
+      "problem_solution",
+      "benefits",
+      "proof_blocks",
+      "how_it_works",
+      "limitations",
+      "objection_handling",
+      "faq",
+      "closing_cta"
+    ],
+    "section_variants": {
+      "problem_solution": "closing_manifesto",
+      "benefits": "alternating_story",
+      "proof_blocks": "decision_matrix",
+      "how_it_works": "split_editorial",
+      "limitations": "proof_strip",
+      "objection_handling": "process_timeline",
+      "faq": "objection_accordion",
+      "closing_cta": "numbered_ledger"
+    },
+    "cta": "inline_decision",
+    "motion": "split_reveal",
+    "mobile": "copy_first",
+    "design_dials": {
+      "design_variance": 7,
+      "motion_intensity": 6,
+      "visual_density": 4
+    },
+    "reference_ids": [
+      "lp-ref-0002",
+      "lp-ref-0029",
+      "lp-ref-0030"
+    ],
+    "recipe_id": "recipe-af7e9c8af1c28ec6",
+    "fingerprint": "af7e9c8af1c28ec607e2b99703ed7db69c74059aa77542ba2ef4275b3e1ce3d3"
+  }
+}

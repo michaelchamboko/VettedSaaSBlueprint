@@ -1,0 +1,25 @@
+{
+  "schema_version": "ManualArticleHeroConversionV1",
+  "source": {
+    "path": "build-pack/repairs/webcatalog-correction-1129/assets/workspace-concept-final.png",
+    "sha256": "311123fac15dc607fb974a73b35c2dcbb3575d0a19fe91b631977798e9415da2",
+    "width": 1672,
+    "height": 941,
+    "format": "png"
+  },
+  "conversion": {
+    "runtime": "Node.js 24.22.3",
+    "sharp_version": "0.35.5",
+    "command": "node -e \"const path=require('path'),sharp=require('sharp'); const long=p=>'\\\\\\\\?\\\\'+path.resolve(p); sharp(long('build-pack/repairs/webcatalog-correction-1129/assets/workspace-concept-final.png')).resize({width:1600}).webp({quality:88,smartSubsample:true,effort:6}).toFile(long('public/images/direct-review-how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces-hero.webp'))\""
+  },
+  "output": {
+    "path": "public/images/direct-review-how-can-you-organize-multiple-web-apps-into-dedicated-desktop-workspaces-hero.webp",
+    "sha256": "66685a4c69ad61bcbd38153bc652bb5b0148698366bc4f64c687fb167ed88ff6",
+    "width": 1600,
+    "height": 900,
+    "format": "webp",
+    "bytes": 120996
+  },
+  "alt": "Conceptual illustration of app tiles grouped into two workspaces, each paired with separate geometric account markers.",
+  "caption": "Generated illustration, not a WebCatalog screenshot."
+}

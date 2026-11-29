@@ -353,6 +353,22 @@ function collectScoreDeltas(rows) {
   return pairs;
 }
 
+function pairKey(files) {
+  return [...files].sort().join("\u0000");
+}
+
+function groupPairKeys(groups) {
+  const keys = new Set();
+  for (const group of groups) {
+    for (let left = 0; left < group.files.length; left += 1) {
+      for (let right = left + 1; right < group.files.length; right += 1) {
+        keys.add(pairKey([group.files[left], group.files[right]]));
+      }
+    }
+  }
+  return keys;
+}
+
 function findSemanticPairs(rows, compositePairs) {
   const byFile = new Map(rows.map((row) => [row.file, row.data]));
   const pairs = [];
@@ -438,7 +454,7 @@ function buildPairGroups(pairs, options) {
       } else if (options.type === "composite_visible_similarity") {
         group.threshold = THRESHOLDS.composite_visible_page_similarity;
         group.min_similarity = Math.min(...groupPairs.map((pair) => pair.similarity));
-      } else if (options.type === "score_delta_similarity") {
+      } else if (options.type === "score_delta_similarity" || options.type === "score_delta_advisory") {
         group.threshold = THRESHOLDS.score_delta_max;
         group.max_delta = Math.max(...groupPairs.map((pair) => pair.max_delta));
         group.avg_delta = Number((groupPairs.reduce((sum, pair) => sum + pair.avg_delta, 0) / groupPairs.length).toFixed(2));
@@ -621,7 +637,17 @@ function filterPairGroupForTarget(group, target) {
   const pairs = group.pairs.filter((pair) => pair.files.includes(target));
   if (pairs.length === 0) return null;
   const files = [...new Set(pairs.flatMap((pair) => pair.files))].sort();
-  return { ...group, files, pairs };
+  const filtered = { ...group, files, pairs };
+  if (group.type === "score_delta_similarity" || group.type === "score_delta_advisory") {
+    filtered.max_delta = Math.max(...pairs.map((pair) => pair.max_delta));
+    filtered.avg_delta = Number((pairs.reduce((sum, pair) => sum + pair.avg_delta, 0) / pairs.length).toFixed(2));
+  } else if (pairs.every((pair) => Number.isFinite(pair.similarity))) {
+    filtered.min_similarity = Math.min(...pairs.map((pair) => pair.similarity));
+  }
+  if (group.type === "semantic_pattern") {
+    filtered.reason_codes = [...new Set(pairs.flatMap((pair) => pair.reason_codes ?? [pair.reason_code]))].sort();
+  }
+  return filtered;
 }
 
 function filterReport(report, target) {
@@ -642,6 +668,9 @@ function filterReport(report, target) {
     score_delta_groups: report.score_delta_groups
       .map((group) => filterPairGroupForTarget(group, target))
       .filter(Boolean),
+    score_delta_advisories: report.score_delta_advisories
+      .map((group) => filterPairGroupForTarget(group, target))
+      .filter(Boolean),
     artifact_qa_issues: report.artifact_qa_issues.filter((issue) => issue.file === target),
   };
 }
@@ -651,6 +680,7 @@ function summarize(report) {
     report.duplicate_groups.length +
     report.near_duplicate_groups.length +
     report.semantic_pattern_groups.length +
+    report.score_signature_groups.length +
     report.score_delta_groups.length +
     report.artifact_qa_issues.length;
   return {
@@ -660,6 +690,8 @@ function summarize(report) {
     semantic_pattern_group_count: report.semantic_pattern_groups.length,
     score_signature_group_count: report.score_signature_groups.length,
     score_delta_group_count: report.score_delta_groups.length,
+    score_delta_advisory_count: report.score_delta_advisories.length,
+    warning_count: report.score_delta_advisories.length,
     artifact_issue_count: report.artifact_qa_issues.length,
     finding_count: findingCount,
   };
@@ -679,10 +711,10 @@ function buildReport(options) {
     ...groupBy(exactRows, "firstBenefit"),
     ...groupBy(exactRows, "firstLimitation"),
     ...groupBy(exactRows, "firstFaq"),
-    ...groupBy(exactRows, "scores"),
   ];
-  const scoreSignatureGroups = duplicateGroups.filter((group) => group.field === "scores");
-  const shortGroups = buildPairGroups(findNearShortFieldPairs(rows), {
+  const scoreSignatureGroups = groupBy(exactRows, "scores");
+  const shortPairs = findNearShortFieldPairs(rows);
+  const shortGroups = buildPairGroups(shortPairs, {
     type: "short_field_similarity",
     reasonCode: "near_duplicate_copy",
     bucketKey: (pair) => pair.field,
@@ -693,14 +725,32 @@ function buildReport(options) {
     reasonCode: "near_duplicate_copy",
     bucketKey: () => "composite",
   });
-  const semanticGroups = buildPairGroups(findSemanticPairs(rows, compositePairs), {
+  const semanticPairs = findSemanticPairs(rows, compositePairs);
+  const semanticGroups = buildPairGroups(semanticPairs, {
     type: "semantic_pattern",
     reasonCode: "thin_keyword_swap",
     bucketKey: () => "semantic",
   });
-  const scoreDeltaGroups = buildPairGroups(collectScoreDeltas(rows), {
+  const exactScorePairs = groupPairKeys(scoreSignatureGroups);
+  const corroboratedCopyPairs = new Set([
+    ...groupPairKeys(duplicateGroups),
+    ...shortPairs.map((pair) => pairKey(pair.files)),
+    ...compositePairs.map((pair) => pairKey(pair.files)),
+    ...semanticPairs.map((pair) => pairKey(pair.files)),
+  ]);
+  const scoreDeltaPairs = collectScoreDeltas(rows).filter((pair) => !exactScorePairs.has(pairKey(pair.files)));
+  const hardScoreDeltaPairs = scoreDeltaPairs.filter((pair) => corroboratedCopyPairs.has(pairKey(pair.files)));
+  const advisoryScoreDeltaPairs = scoreDeltaPairs
+    .filter((pair) => !corroboratedCopyPairs.has(pairKey(pair.files)))
+    .map((pair) => ({ ...pair, reason_code: "score_proximity_requires_rationale" }));
+  const scoreDeltaGroups = buildPairGroups(hardScoreDeltaPairs, {
     type: "score_delta_similarity",
     reasonCode: "copied_score_signature",
+    bucketKey: () => "quality_scores",
+  });
+  const scoreDeltaAdvisories = buildPairGroups(advisoryScoreDeltaPairs, {
+    type: "score_delta_advisory",
+    reasonCode: "score_proximity_requires_rationale",
     bucketKey: () => "quality_scores",
   });
 
@@ -720,6 +770,7 @@ function buildReport(options) {
     semantic_pattern_groups: semanticGroups,
     score_signature_groups: scoreSignatureGroups,
     score_delta_groups: scoreDeltaGroups,
+    score_delta_advisories: scoreDeltaAdvisories,
     artifact_qa_issues: collectArtifactIssues(rows),
     summary: {},
   }, options.target);
@@ -735,6 +786,9 @@ function printHumanReport(report) {
 
   if (report.status === "pass") {
     console.log("No duplicate hard-gate fields, near-duplicate patterns, copied score patterns, or artifact QA issues found.");
+    if (report.score_delta_advisories.length > 0) {
+      console.log(`Found ${report.score_delta_advisories.length} score-proximity advisory group(s) requiring a recorded rationale.`);
+    }
     return;
   }
 
