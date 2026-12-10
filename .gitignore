@@ -32,3 +32,6 @@ node_modules.incomplete-recovery/
 .codebase-memory/*.db-*
 .codebase-memory/*.lock
 .codebase-memory/cache/
+
+.vercel
+.env*
