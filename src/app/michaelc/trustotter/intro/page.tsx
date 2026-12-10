@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { TrustOtterPlayer } from "./player";
 
 export const metadata: Metadata = {
   title: "TrustOtter Introduction",
@@ -20,25 +21,7 @@ export default function TrustOtterIntroPage() {
         color: "#f4f6f8",
       }}
     >
-      <video
-        controls
-        controlsList="nodownload noplaybackrate"
-        disablePictureInPicture
-        playsInline
-        preload="metadata"
-        onContextMenu={(event) => event.preventDefault()}
-        style={{
-          width: "min(100%, 1100px)",
-          maxHeight: "calc(100dvh - 2rem)",
-          height: "auto",
-          display: "block",
-          background: "#000",
-          borderRadius: "0.5rem",
-        }}
-        src="/michaelc/trustotter/intro.mp4"
-      >
-        Your browser does not support the video tag.
-      </video>
+      <TrustOtterPlayer />
     </main>
   );
 }
