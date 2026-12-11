@@ -1,14 +1,14 @@
 {
   "toolVersion": "0.12.1",
-  "sourceSha": "8c3f9fa2939c441e16db6b54fbe9ba45c43b42f1",
-  "sourceDigest": "ab01df43e9c2b60c0a02b14f5551a12ef405fd6c25df249a3e2e61f7a08bf73c",
+  "sourceSha": "3dfce3128d1558fde53ea2cea09968bb4b98b58a",
+  "sourceDigest": "d773938f482e7af62852a10c223ed4d7c0376d565aa55e5c914b25a84682b023",
   "hashes": {
-    "graph.db.zst": "21a2db8f493cae7949e7823f0628369674afdc943222baeee3842a69bca313f4",
-    "artifact.json": "ed4c481a904f65d8ed99697345c291f9a4645c80e9117f47cc5d8b9e46506e42",
+    "graph.db.zst": "c5abbbbf580570afd466af52e3c93a851808ead58a9e75a81a4fa58373ba7a78",
+    "artifact.json": "26b8c4265ee95cb523042cae1314223e23c72cfd0111696ec6920ff77fcd2a95",
     ".gitattributes": "e9ccd7b5d343bd2ceb7268d460c3215b10511d11988ec76624abfa0cca46bd44"
   },
-  "durationMs": 18331,
-  "indexedFiles": 1338,
+  "durationMs": 13049,
+  "indexedFiles": 1539,
   "excluded": [
     ".codebase-memory/.gitattributes",
     ".codebase-memory/artifact.json",
@@ -123,66 +123,70 @@
     "project": "VettedSaaSBlueprint",
     "excluded": {
       "dirs": [
-        ".git",
         ".codebase-memory",
-        "gate-a-evidence",
+        "gate-b-evidence",
+        ".git",
         ".opencode",
-        "gate-b-evidence"
+        "gate-a-evidence"
       ],
       "count": 6,
       "truncated": true
     },
-    "not_indexed_files_count": 494,
+    "not_indexed_files_count": 575,
     "not_indexed_files": {
       "files": [
         {
-          "path": "src/app/icon.svg",
+          "path": "docs/design-references/landing-pages/captures/lp-ref-0021/mobile.webp",
           "reason": "ignored-suffix"
         },
         {
-          "path": "public/blog/images/abandoned-cart-data-hero.webp",
+          "path": "docs/design-references/landing-pages/captures/lp-ref-0021/desktop.webp",
           "reason": "ignored-suffix"
         },
         {
-          "path": "public/blog/images/creative-experiment-evidence.webp",
+          "path": "docs/design-references/landing-pages/captures/lp-ref-0075/mobile.webp",
           "reason": "ignored-suffix"
         },
         {
-          "path": "public/blog/images/marketplace-profit-audit-hero.webp",
+          "path": "docs/design-references/landing-pages/captures/lp-ref-0075/desktop.webp",
           "reason": "ignored-suffix"
         },
         {
-          "path": "public/blog/images/marketplace-profit-lineage.webp",
+          "path": "docs/design-references/landing-pages/captures/lp-ref-0013/mobile.webp",
           "reason": "ignored-suffix"
         }
       ],
-      "count": 494,
+      "count": 575,
       "truncated": true,
       "note": "Excluded by design (gitignore/.cbmignore/skip-lists); examples only — full list in 'logfile'."
     },
     "skipped_count": 0,
-    "logfile": "/home/runner/.cache/codebase-memory-mcp/logs/VettedSaaSBlueprint-1795556227.log",
-    "parse_partial_count": 2,
+    "logfile": "/home/runner/.cache/codebase-memory-mcp/logs/VettedSaaSBlueprint-1797013178.log",
+    "parse_partial_count": 3,
     "parse_partial": {
       "files": [
+        {
+          "path": "db/article-research-import-bindings-v001.sql",
+          "error_ranges": "19-23,31-31,31-32,33-33,36-36,42-43,44-55,59-60,60-74,75-79,80-80,83-85,101-101,103-112,116-116,118-124,129-133"
+        },
         {
           "path": "scripts/DocumentGraph.psm1",
           "error_ranges": "481-481"
         },
         {
           "path": "src/app/globals.css",
-          "error_ranges": "800-800,803-803"
+          "error_ranges": "833-833,836-836"
         }
       ],
-      "count": 2,
+      "count": 3,
       "truncated": false,
       "note": "Indexed, but constructs in these line ranges may be missing (best-effort signal); examples only — full list via index_status or 'logfile'."
     },
     "parse_unusable_count": 0,
-    "nodes": 20571,
-    "edges": 35427,
-    "expected_nodes": 20571,
-    "expected_edges": 35427,
+    "nodes": 23697,
+    "edges": 43709,
+    "expected_nodes": 23697,
+    "expected_edges": 43709,
     "adr_present": false,
     "adr_hint": "Project indexed. Consider creating an Architecture Decision Record: explore the codebase with get_architecture(aspects=['all']), then use manage_adr(mode='update') to persist architectural insights across sessions.",
     "artifact_present": true,
